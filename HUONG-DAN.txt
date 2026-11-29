@@ -1,8 +1,21 @@
 ﻿﻿﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 26/11/2026 (2026.11.26.16) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 29/11/2026 (2026.11.29) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.11.26.16)
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.11.29) – chuẩn hoá theo quy định mới, bổ sung lệnh thường dùng và lệnh nhiều tờ
+   - Phiếu đo đạc chỉnh lý thửa đất theo Mẫu số 03/CLBĐ ban hành kèm Nghị định 49/2026/NĐ-CP (hiệu lực 31/01/2026),
+     thay mẫu Phụ lục 17 cũ: tên mẫu, các mục 1–9 (mục 9: tọa độ, kích thước cạnh), chữ ký "Đơn vị đo đạc (**)",
+     "Người sử dụng, quản lý đất (***)" và chú thích (*), (**), (***). Tên lệnh, menu đổi theo; gõ tên cũ vẫn chạy.
+     Trích lục bản đồ địa chính vẫn theo Phụ lục 19 Thông tư 26/2024/TT-BTNMT.
+   - Kết xuất → Lập hồ sơ nhiều thửa (in đồng loạt): Phiếu 03/CLBĐ, Trích lục, Trích đo, Sơ đồ GCN cho nhiều thửa (mục 4b.7).
+   - Bản đồ → Gán thông tin thửa từ nhãn · Vẽ nhãn quy chủ · Kiểm tra tiếp biên với tờ bên cạnh ·
+     Kiểm tra, thống kê nhiều tờ bản đồ (mục 4b).
+   - Đăng ký → Nhập thông tin từ Excel (.xlsx, .csv); Hệ thống → Quản lý danh mục (loại đất, giấy tờ, địa chỉ) (mục 4b).
+   - Hộp thoại Bảng lỗi, Thống kê, Thiết lập, Chẩn đoán làm lại cùng kiểu với các hộp thoại khác (nhóm có tiêu đề,
+     nút ở góc phải dưới). Đã rà 107 lệnh trên menu, thanh công cụ và các nút của 25 hộp thoại: nút nào cũng có việc làm.
+   - Lệnh gõ mới: M8PRO HOSONHIEU, GANNHAN, QUYCHU, NHAPEXCEL, TIEPBIEN, NHIEUTO (mục 2).
+
+0--------. BẢN 2026.11.26.16
    - Sửa lỗi tự động: gộp một trang – danh sách level bên trái, tuỳ chọn sửa bên phải.
    - Kết xuất → Sơ đồ thửa đất in trên Giấy chứng nhận: hộp tuỳ chọn (định dạng, khung, tên công trình, nhãn thửa, lệch in) hiện trước, chọn xong mới chạm thửa trên bản đồ và lập ngay. Phiếu đo đạc, trích lục, trích đo vẫn chọn định dạng trước rồi chạm thửa.
 
@@ -416,7 +429,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Menu "Biên tập BĐĐC" của MicroStation: Mở công cụ · Kết nối lại với bản đồ đang mở · Ngắt kết nối ·
      Sửa lỗi tự động · Tìm và sửa lỗi · Tạo thửa · Vẽ nhãn · Chọn thửa · Bảng thông tin thuộc tính ·
      Kết nối tệp thuộc tính · Thiết lập đơn vị hành chính · Mở thư mục hồ sơ · Tách thửa · Hợp thửa ·
-     Bản vẽ tách thửa, hợp thửa đất (Mẫu số 22) · Ảnh vệ tinh nền (bật / tắt) · Phiếu PL17 · Trích lục PL19 ·
+     Bản vẽ tách thửa, hợp thửa đất (Mẫu số 22) · Ảnh vệ tinh nền (bật / tắt) · Phiếu 03/CLBĐ · Trích lục PL19 ·
+     Trích đo · Lập hồ sơ nhiều thửa · Kiểm tra tiếp biên với tờ bên cạnh · Kiểm tra, thống kê nhiều tờ bản đồ ·
      Thiết lập · Chẩn đoán kết nối · Cập nhật phiên bản mới · Đóng.
    - NGẮT KẾT NỐI: đóng các bảng, giải phóng tệp .gtp (hỏi lưu nếu có sửa), thôi làm việc với bản đồ.
      MicroStation và bản đồ không bị ảnh hưởng. Kết nối lại: menu Biên tập BĐĐC → Kết nối lại, hoặc nút
@@ -430,7 +444,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      M8PRO SUALOI    sửa lỗi tự động                   M8PRO KIEMTRA   tìm và sửa lỗi
      M8PRO TAOTHUA   tạo thửa                          M8PRO VENHAN    vẽ nhãn
      M8PRO BANG      bảng thông tin thuộc tính         M8PRO HOSO      mở thư mục hồ sơ
-     M8PRO PHIEU17   phiếu đo đạc chỉnh lý (PL 17)    M8PRO TRICHLUC  trích lục bản đồ (PL 19)
+     M8PRO PHIEU17   phiếu đo đạc chỉnh lý (03/CLBĐ)  M8PRO TRICHLUC  trích lục bản đồ (PL 19)
      M8PRO SODO      sơ đồ thửa đất DGN 4 lớp          M8PRO CHONTHUA  chọn thửa trên bản đồ
      M8PRO NHAN      vẽ nhãn thửa chọn                 M8PRO TACH      tách thửa
      M8PRO HOP       hợp thửa (M8PRO GOP như cũ)       M8PRO THIETLAP  thiết lập
@@ -438,6 +452,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      M8PRO ANHNEN    ảnh vệ tinh nền bật / tắt (mục 6a; M8PRO GOOGLE như cũ)
      M8PRO GTP       kết nối tệp thuộc tính (.gtp)     M8PRO DVHC      thiết lập đơn vị hành chính
      M8PRO CAPNHAT   cập nhật phiên bản mới (mục 1c)
+     M8PRO HOSONHIEU lập hồ sơ nhiều thửa (mục 4b.7)  M8PRO GANNHAN   gán thông tin thửa từ nhãn (4b.1)
+     M8PRO QUYCHU    vẽ nhãn quy chủ (mục 4b.2)        M8PRO NHAPEXCEL nhập thông tin từ Excel (4b.3)
+     M8PRO TIEPBIEN  kiểm tra tiếp biên (mục 4b.5)     M8PRO NHIEUTO   kiểm tra, thống kê nhiều tờ (4b.6)
 
    TẠO MENU CỐ ĐỊNH TRONG THANH MENU MICROSTATION (tuỳ chọn, làm một lần, lưu vĩnh viễn):
      Workspace → Customize → thẻ Menu Bar → chọn tệp dgnlib của bạn (hoặc tạo mới) → New Menu đặt tên
@@ -473,15 +490,18 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính (.gtp) · Kết nối tệp thuộc tính độc lập – mọi tờ,
              không theo bản đồ (mục 7) · Ngắt kết nối tệp thuộc tính ·
              Chuyển số tờ trong tệp thuộc tính theo tên tờ bản đồ · Gộp CSDL bản đồ và thuộc tính toàn xã
-             (mục 7) · Thiết lập đơn vị hành chính · Thiết lập · Màu chủ đề thanh ứng dụng · Mở thư mục hồ sơ ·
+             (mục 7) · Thiết lập đơn vị hành chính · Quản lý danh mục (loại đất, giấy tờ, địa chỉ – mục 4b.4) ·
+             Thiết lập · Màu chủ đề thanh ứng dụng · Mở thư mục hồ sơ ·
              Chẩn đoán · Cập nhật phiên bản mới · Giới thiệu · Đóng.
    BẢN ĐỒ    Sửa lỗi tự động · Tìm và sửa lỗi · Tạo thửa · Vẽ nhãn · Bảng thông tin thuộc tính (mục 4) ·
-             Tách thửa · Hợp thửa · Chia thửa theo diện tích (mục 6b) · Ảnh vệ tinh nền (bật / tắt) ·
+             Gán thông tin thửa từ nhãn · Vẽ nhãn quy chủ · Kiểm tra tiếp biên với tờ bên cạnh ·
+             Kiểm tra, thống kê nhiều tờ bản đồ (mục 4b) · Tách thửa · Hợp thửa · Chia thửa theo diện tích (mục 6b) · Ảnh vệ tinh nền (bật / tắt) ·
              Thiết lập ảnh vệ tinh… · Mở Google Maps tại thửa (trình duyệt) (mục 6a) · Nền màu loại đất
              (bật / tắt) · Bảng màu loại đất (chú giải, đổi màu)… (mục 6c).
    ĐĂNG KÝ   Đơn đăng ký đất đai, tài sản gắn liền với đất (Mẫu số 15) · Danh sách công khai kết quả kiểm
              tra hồ sơ (Mẫu số 06/ĐK) · Kê khai đăng ký (Excel) · Bản mô tả ranh giới, mốc giới thửa đất
-             (Phụ lục 12) · Bảng tổng hợp diện tích, số thửa, số người sử dụng đất (Phụ lục 16).
+             (Phụ lục 12) · Bảng tổng hợp diện tích, số thửa, số người sử dụng đất (Phụ lục 16) ·
+             Nhập thông tin từ Excel (.xlsx, .csv) (mục 4b.3).
    HỒ SƠ     Sổ địa chính (Mẫu số 01/ĐK) · Sổ mục kê đất đai (Phụ lục 18) · Sổ cấp Giấy chứng nhận
              (Mẫu số 02/ĐK) · Sổ đăng ký biến động đất đai · Bảng thống kê tọa độ điểm mốc ranh giới
              (Phụ lục 14a) · Danh sách thửa và thống kê (Excel).
@@ -490,9 +510,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
              Sổ mục kê · Sổ cấp GCN · Sổ đăng ký biến động · Kê khai đăng ký (Excel) · Danh sách công khai ·
              Bảng tổng hợp PL16 · Danh sách thửa và thống kê (Excel) – toàn xã, lập từ tệp .gtp (mục 5b).
    KẾT XUẤT  Bảng hồ sơ thửa đất (các mẫu hồ sơ theo nhóm) · Sơ đồ thửa đất (DGN): ranh thửa lớp 10, số thửa lớp 13, loại đất lớp 2, diện tích lớp 4 ·
-             Phiếu đo đạc chỉnh lý thửa đất (Phụ lục 17) · Trích lục bản đồ địa chính (Phụ lục 19) ·
-             Bản vẽ tách thửa, hợp thửa đất (Mẫu số 22) · Phiếu xác nhận kết quả đo đạc hiện trạng thửa
-             đất (Phụ lục 14) · Sơ đồ thửa đất in trên Giấy chứng nhận · Shapefile (VN-2000) ·
+             Phiếu đo đạc chỉnh lý thửa đất (Mẫu số 03/CLBĐ) · Trích lục bản đồ địa chính (Phụ lục 19) ·
+             Trích đo bản đồ địa chính · Bản vẽ tách thửa, hợp thửa đất (Mẫu số 22) · Phiếu xác nhận kết quả
+             đo đạc hiện trạng thửa đất (Phụ lục 14) · Sơ đồ thửa đất in trên Giấy chứng nhận ·
+             Lập hồ sơ nhiều thửa (in đồng loạt – mục 4b.7) · Shapefile (VN-2000) ·
              GeoJSON (WGS84).
    Đăng ký, Hồ sơ, Kết xuất lập ngay trong công cụ theo bộ mẫu M8 Mobile (mục 5).
 
@@ -605,6 +626,57 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        và gạch lớp 13, diện tích lớp 4). Bật / tắt lớp vẫn ẩn hiện từng phần như nhãn chữ rời.
    4.5 BẢNG THÔNG TIN THUỘC TÍNH: xem mục 7.
 
+4b. LỆNH BỔ SUNG: GÁN THÔNG TIN TỪ NHÃN, NHÃN QUY CHỦ, NHẬP EXCEL, DANH MỤC, TIẾP BIÊN, NHIỀU TỜ, HỒ SƠ NHIỀU THỬA
+   4b.1 GÁN THÔNG TIN THỬA TỪ NHÃN (Bản đồ → Gán thông tin thửa từ nhãn… · M8PRO GANNHAN)
+     - Đọc chữ nằm trong từng thửa trên các level chọn (lọc theo màu, đổi chữ TCVN3 sang Unicode nếu cần) rồi gán vào
+       thửa và tệp thuộc tính: số thửa, loại đất, diện tích pháp lý, tên chủ, năm sinh, địa chỉ.
+     - Hai cách: tự nhận dạng từng dòng chữ (tích loại thông tin cần lấy), hoặc theo thứ tự dòng của nhãn (dòng trên
+       cùng là dòng 1 – chọn mỗi dòng là thông tin gì).
+     - Mặc định giữ thông tin đã có của thửa; tích "Ghi đè thông tin đã có của thửa" mới thay. Xong hiện danh sách thửa
+       đã gán để kiểm tra.
+   4b.2 VẼ NHÃN QUY CHỦ (Bản đồ → Vẽ nhãn quy chủ… · M8PRO QUYCHU)
+     - Ghi lên từng thửa các thông tin chọn theo tệp thuộc tính: số thửa, diện tích, loại đất, tên chủ sử dụng, năm sinh,
+       địa chỉ chủ, địa chỉ thửa – mỗi thông tin một dòng chữ, trên level riêng (mặc định level 20), cao chữ theo mm trên
+       giấy, đặt dưới nhãn thửa hoặc giữa thửa.
+     - Phạm vi: tất cả thửa của tờ hoặc từ thửa … đến thửa …; vẽ lại thì nhãn quy chủ cũ trên level đó trong thửa được thay.
+   4b.3 NHẬP THÔNG TIN TỪ EXCEL (Đăng ký → Nhập thông tin từ Excel (.xlsx, .csv)… · M8PRO NHAPEXCEL)
+     - Chọn tệp (.xlsx đọc trực tiếp, không cần cài Excel; .csv), trang, dòng tiêu đề; ghép cột với thông tin thửa (cột số
+       thửa bắt buộc; có cột số tờ thì có thể chỉ nhập dòng của tờ đang mở); xem trước 30 dòng rồi bấm Nhập.
+     - Năm sinh, địa chỉ chủ ghi vào người sử dụng đất trong tệp thuộc tính (cần kết nối .gtp). Tệp .xls: lưu lại dạng
+       .xlsx hoặc .csv. Nút trên thanh công cụ "Nhập thông tin từ Excel (CSV)" vẫn như cũ.
+   4b.4 QUẢN LÝ DANH MỤC (Hệ thống → Quản lý danh mục (loại đất, giấy tờ, địa chỉ)…)
+     - Loại đất (mã, tên mục đích sử dụng), loại giấy tờ nhân thân, địa chỉ thường dùng (thôn, xứ đồng…): thêm, sửa,
+       xoá dòng, trở về mặc định, Lưu. Danh mục lưu trên máy, không ghi vào tệp .gtp. Ô địa chỉ trong Thông tin thửa
+       gõ vài chữ đầu là hiện gợi ý; ô loại giấy tờ chọn theo danh mục.
+   4b.5 KIỂM TRA TIẾP BIÊN VỚI TỜ BÊN CẠNH (Bản đồ → Kiểm tra tiếp biên với tờ bên cạnh… · M8PRO TIEPBIEN)
+     - Tích các tờ bên cạnh (danh sách sẵn các tờ cùng thư mục; Thêm tệp… để chọn tờ ở thư mục khác). Tờ bên cạnh chỉ
+       được mở ngầm để đọc – không bị sửa.
+     - So đầu đường ranh còn hở và các đỉnh trên biên ngoài của tờ đang mở với đường ranh của tờ bên cạnh; tích "So cả
+       hai chiều" để so thêm điểm ranh của tờ bên cạnh với ranh tờ đang mở.
+     - Thông số: level ranh; "coi là khớp khi lệch không quá" (mặc định theo dung sai bắt nối); hạn sai tiếp biên – mặc
+       định bằng sai số vị trí điểm ranh giới thửa theo tỷ lệ bản đồ (khoản 3 Điều 8 TT 26/2024/TT-BTNMT: 1:500 – 7 cm,
+       1:1000 – 15 cm, 1:2000 – 30 cm), sửa lại theo hạn sai tính tại khoản 5 Điều 15 hoặc theo thiết kế kỹ thuật;
+       bán kính tìm điểm tương ứng.
+     - Kết quả hiện ở Bảng lỗi (bấm dòng để phóng tới): điểm lệch trong hạn sai, vượt hạn sai, đầu hở không có điểm
+       tương ứng. Có điểm lệch trong hạn sai thì hỏi kéo các đỉnh đó của tờ đang mở về đúng điểm của tờ bên cạnh (mọi
+       đường ranh chung đỉnh cùng dời; hoàn tác bằng Undo). Điểm vượt hạn sai giữ nguyên để kiểm tra lại, không tự sửa.
+   4b.6 KIỂM TRA, THỐNG KÊ NHIỀU TỜ BẢN ĐỒ (Bản đồ → Kiểm tra, thống kê nhiều tờ bản đồ… · M8PRO NHIEUTO)
+     - Danh sách sẵn các tờ cùng thư mục với tờ đang mở; Thêm tệp…, Thêm thư mục…, Bỏ khỏi danh sách; tích các tờ cần
+       kiểm tra rồi bấm Chạy kiểm tra (Dừng: dừng sau tờ đang đọc). Mỗi tờ chỉ được mở ngầm để đọc – không tờ nào bị sửa.
+     - Mỗi tờ: số đường ranh, số thửa, thửa chưa có số, số thửa trùng, đầu hở, đoạn vẽ chồng, vùng rất nhỏ, lệch diện
+       tích (ngưỡng % trong Thiết lập); đối chiếu tệp thuộc tính của tờ (tệp đã kết nối cho tờ, không có thì tệp .gtp
+       cùng tên): thửa có trong tệp mà không có trên bản đồ, có trên bản đồ mà chưa có trong tệp, số trên nhãn khác số
+       trong tệp; tiếp biên giữa các tờ được chọn. Rê chuột lên tiêu đề cột để xem tên đầy đủ.
+     - Bấm một tờ để xem chi tiết (có toạ độ X, Y). Xuất bảng (Excel) lưu tệp CSV gồm bảng tổng hợp và danh sách chi
+       tiết. Mở tờ đang chọn (hoặc bấm đúp vào tờ) để mở tờ đó ra sửa.
+     - Level, dung sai lấy theo Thiết lập; các tờ cùng quy cách thì số thửa, đầu hở, đoạn chồng giống lệnh Tạo thửa,
+       Tìm và sửa lỗi của từng tờ.
+   4b.7 LẬP HỒ SƠ NHIỀU THỬA (Kết xuất → Lập hồ sơ nhiều thửa (in đồng loạt)… · M8PRO HOSONHIEU)
+     - Loại hồ sơ: Phiếu đo đạc chỉnh lý (Mẫu số 03/CLBĐ), Trích lục (Phụ lục 19), Trích đo, Sơ đồ thửa đất in trên
+       Giấy chứng nhận. Phạm vi: các thửa ghi (ví dụ 12, 15-20), chọn từng thửa trên bản đồ, hoặc tất cả thửa của tờ.
+     - Định dạng: PDF gộp một tệp để in một lần, hoặc mỗi thửa một tệp (PDF, DGN V8, DGN V7, DXF). Tệp lưu vào thư mục
+       hồ sơ.
+
 5. ĐĂNG KÝ – HỒ SƠ – KẾT XUẤT: LẬP NGAY TRONG CÔNG CỤ (bộ mẫu M8 Mobile chạy ngầm)
    - Bấm một mục trong menu Đăng ký, Hồ sơ hoặc Kết xuất. Mục lập cho một thửa thì thanh trạng thái
      MicroStation nhắc chạm vào thửa: nhấp chuột trái vào trong thửa, nhấp chuột phải để huỷ.
@@ -627,7 +699,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      giây để khởi động; mở menu Đăng ký / Hồ sơ / Kết xuất là công cụ khởi động sẵn và nạp sẵn tờ bản đồ.
    - Hộp chọn của mẫu (phạm vi, định dạng, khổ giấy, cao chữ…) hiện bằng hộp thoại của công cụ. Chọn
      "Một thửa (chạm chọn thửa)" thì chạm thửa trên bản vẽ MicroStation.
-   - Phiếu đo đạc chỉnh lý (PL17), Trích lục (PL19), Bản vẽ tách thửa (Mẫu 22): hỏi định dạng tệp – PDF để
+   - Phiếu đo đạc chỉnh lý (Mẫu 03/CLBĐ), Trích lục (PL19), Bản vẽ tách thửa (Mẫu 22): hỏi định dạng tệp – PDF để
      in, ký; DGN V8 mở bằng MicroStation, đúng toạ độ; DGN V7; DXF (như M8 Mobile).
    - TỆP KẾT QUẢ lưu vào thư mục HoSo cạnh tệp bản đồ (đổi ở Thiết lập → 5. Hồ sơ → Thư mục lưu hồ sơ),
      trùng tên thì thêm (2), (3)…; PDF, Excel mở ngay bằng chương trình mặc định; DGN, DXF, Shapefile thì mở

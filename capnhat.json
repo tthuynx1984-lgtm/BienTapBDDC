@@ -1,11 +1,20 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.11.27.4",
-  "ngay": "27/11/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.11.27.4.exe",
-  "kichthuoc": 2044996,
-  "sha256": "9f0df76b2dd7b28175ae517f12edb2c38cca402092980ceaf4efa7ca5504be8e",
+  "phienban": "2026.11.29",
+  "ngay": "29/11/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.11.29.exe",
+  "kichthuoc": 2072140,
+  "sha256": "760953db58ec80f36a58b28e76ef5a349ec7a2f7f4f61cc45c039093ed94e241",
   "thaydoi": [
-    "Báo lỗi cần sửa: đăng nhập chủ kho bằng cách bấm đúp vào dòng tiêu đề “Quy trình báo lỗi – sửa – cập nhật” (Ctrl+Shift+G bị MicroStation bắt mất, mở bản đồ mới)."
+    "Phiếu đo đạc chỉnh lý thửa đất theo Mẫu số 03/CLBĐ (Nghị định 49/2026/NĐ-CP, hiệu lực 31/01/2026): tên mẫu, các mục, mục 9 tọa độ – kích thước cạnh, chữ ký và chú thích theo mẫu mới; gõ tên lệnh cũ vẫn chạy.",
+    "Kết xuất → Lập hồ sơ nhiều thửa (in đồng loạt): Phiếu 03/CLBĐ, Trích lục, Trích đo, Sơ đồ GCN cho nhiều thửa – PDF gộp một tệp hoặc mỗi thửa một tệp (PDF, DGN, DXF).",
+    "Bản đồ → Gán thông tin thửa từ nhãn: đọc chữ trong thửa (tự nhận dạng hoặc theo thứ tự dòng), gán số thửa, loại đất, diện tích, tên chủ, năm sinh, địa chỉ vào thửa và tệp thuộc tính.",
+    "Bản đồ → Vẽ nhãn quy chủ: ghi số thửa, diện tích, loại đất, tên chủ, năm sinh, địa chỉ theo tệp thuộc tính lên từng thửa, level riêng; vẽ lại thì thay nhãn cũ.",
+    "Bản đồ → Kiểm tra tiếp biên với tờ bên cạnh: so hai chiều đầu hở và đỉnh biên với tờ bên cạnh, báo điểm lệch trong / vượt hạn sai; kéo điểm lệch trong hạn sai về đúng điểm của tờ bên cạnh.",
+    "Bản đồ → Kiểm tra, thống kê nhiều tờ bản đồ: chọn nhiều tờ hoặc cả thư mục (chỉ đọc), báo đầu hở, đoạn chồng, thửa chưa có số, số trùng, lệch diện tích, đối chiếu tệp thuộc tính, tiếp biên; xuất bảng Excel (CSV).",
+    "Đăng ký → Nhập thông tin từ Excel (.xlsx, .csv): chọn trang, dòng tiêu đề, ghép cột, xem trước rồi nhập vào thửa và tệp thuộc tính.",
+    "Hệ thống → Quản lý danh mục loại đất, loại giấy tờ, địa chỉ thường dùng; ô địa chỉ trong Thông tin thửa gợi ý theo danh mục.",
+    "Hộp thoại Bảng lỗi, Thống kê, Thiết lập, Chẩn đoán làm lại cùng kiểu; đã rà 107 lệnh và nút của 25 hộp thoại – nút nào cũng có việc làm.",
+    "Lệnh gõ mới: M8PRO HOSONHIEU, GANNHAN, QUYCHU, NHAPEXCEL, TIEPBIEN, NHIEUTO."
   ]
 }
