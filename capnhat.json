@@ -1,15 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.03.3",
+  "phienban": "2026.12.03.4",
   "ngay": "03/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.03.3.exe",
-  "kichthuoc": 2080650,
-  "sha256": "3b04e64e6fc1960fa5a5d94cf6c28ba3b39d11bdd8f192ec26d5cb42064ec608",
+  "tep": "CaiDat_BienTapBDDC_2026.12.03.4.exe",
+  "kichthuoc": 2083064,
+  "sha256": "00185389f7a2dd3b666571f63219cb1684189d2e12dc1837398d25af77906950",
   "thaydoi": [
-    "Nạp công cụ: nút Biên tập BĐĐC ở cuối hàng menu không còn báo lỗi “Form that is already visible…” mỗi lần mở chương trình bản vẽ.",
-    "Tạo thửa xong vẽ tâm thửa (một điểm nằm trong thửa, trùng tâm ghi vào tệp thuộc tính) vào level 11; thửa đã có điểm trên level đó thì giữ nguyên. Đổi level hoặc tắt ở ô “Vẽ tâm thửa vào level” của hộp Tạo thửa đất; màu, nét ở Thiết lập.",
-    "Tờ bản đồ lớn: khi mở hộp Tạo thửa, kiểm tra lỗi, đọc ranh, đọc nhãn, công cụ dọn bộ nhớ định kỳ để chương trình bản vẽ không dừng đột ngột vì đầy bộ nhớ.",
-    "Tạo thửa ghi từng bước (kèm bộ nhớ đang dùng) vào nhật ký; nếu chương trình bản vẽ còn dừng đột ngột, gửi Báo lỗi cần sửa để biết đúng bước gây lỗi.",
-    "Giữ các điểm mới của bản 2026.12.03: Phụ lục 12, Phụ lục 14 đúng mẫu, sơ đồ như Phiếu đo đạc chỉnh lý; sửa lỗi ghi Thông tin thửa đất."
+    "Sửa lỗi Tạo thửa lần nữa trên tờ đã có thửa: thửa nằm lọt trong thửa khác (khu dân cư giữa vòng đường, ao giữa ruộng, thửa trong khuôn viên…) bị nhận nhầm là phần tách ra của thửa bao quanh – bị đổi số, chép chủ, loại đất của thửa bao quanh và vẽ lại nhãn hàng loạt (dễ làm chương trình bản vẽ dừng đột ngột sau bước liên kết tệp thuộc tính). Nay chỉ thửa thật sự bị đường ranh mới chia ra mới tách.",
+    "Tách thửa khi tạo thửa: số mới cấp sau số lớn nhất của tờ, tính cả tệp thuộc tính (không trùng số đã có); phần chứa tâm thửa ghi trong tệp thuộc tính giữ số cũ.",
+    "Tâm thửa vẽ bằng ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) trên level 11, theo cỡ, màu, nét, kiểu đường của ký hiệu tâm có sẵn trên tờ; thửa đã có ký hiệu tâm hoặc điểm tâm thì giữ nguyên, không vẽ chồng.",
+    "Nhật ký ghi thêm các bước sau khi liên kết tệp thuộc tính; nhật ký quá 2 MB tự chuyển sang log-cu.txt.",
+    "Giữ các điểm mới của bản 2026.12.03.3: nút menu không báo lỗi khi nạp, tạo thửa trên tờ bản đồ lớn, Phụ lục 12, 14 đúng mẫu."
   ]
 }
