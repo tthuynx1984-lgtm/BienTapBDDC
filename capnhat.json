@@ -1,20 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.11.29",
-  "ngay": "29/11/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.11.29.exe",
-  "kichthuoc": 2072140,
-  "sha256": "760953db58ec80f36a58b28e76ef5a349ec7a2f7f4f61cc45c039093ed94e241",
+  "phienban": "2026.12.03",
+  "ngay": "03/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.03.exe",
+  "kichthuoc": 2078989,
+  "sha256": "994abdd8686373975bbd909ac70ac119dfbaf39d440c4237ce2e64658bfd3d91",
   "thaydoi": [
-    "Phiếu đo đạc chỉnh lý thửa đất theo Mẫu số 03/CLBĐ (Nghị định 49/2026/NĐ-CP, hiệu lực 31/01/2026): tên mẫu, các mục, mục 9 tọa độ – kích thước cạnh, chữ ký và chú thích theo mẫu mới; gõ tên lệnh cũ vẫn chạy.",
-    "Kết xuất → Lập hồ sơ nhiều thửa (in đồng loạt): Phiếu 03/CLBĐ, Trích lục, Trích đo, Sơ đồ GCN cho nhiều thửa – PDF gộp một tệp hoặc mỗi thửa một tệp (PDF, DGN, DXF).",
-    "Bản đồ → Gán thông tin thửa từ nhãn: đọc chữ trong thửa (tự nhận dạng hoặc theo thứ tự dòng), gán số thửa, loại đất, diện tích, tên chủ, năm sinh, địa chỉ vào thửa và tệp thuộc tính.",
-    "Bản đồ → Vẽ nhãn quy chủ: ghi số thửa, diện tích, loại đất, tên chủ, năm sinh, địa chỉ theo tệp thuộc tính lên từng thửa, level riêng; vẽ lại thì thay nhãn cũ.",
-    "Bản đồ → Kiểm tra tiếp biên với tờ bên cạnh: so hai chiều đầu hở và đỉnh biên với tờ bên cạnh, báo điểm lệch trong / vượt hạn sai; kéo điểm lệch trong hạn sai về đúng điểm của tờ bên cạnh.",
-    "Bản đồ → Kiểm tra, thống kê nhiều tờ bản đồ: chọn nhiều tờ hoặc cả thư mục (chỉ đọc), báo đầu hở, đoạn chồng, thửa chưa có số, số trùng, lệch diện tích, đối chiếu tệp thuộc tính, tiếp biên; xuất bảng Excel (CSV).",
-    "Đăng ký → Nhập thông tin từ Excel (.xlsx, .csv): chọn trang, dòng tiêu đề, ghép cột, xem trước rồi nhập vào thửa và tệp thuộc tính.",
-    "Hệ thống → Quản lý danh mục loại đất, loại giấy tờ, địa chỉ thường dùng; ô địa chỉ trong Thông tin thửa gợi ý theo danh mục.",
-    "Hộp thoại Bảng lỗi, Thống kê, Thiết lập, Chẩn đoán làm lại cùng kiểu; đã rà 107 lệnh và nút của 25 hộp thoại – nút nào cũng có việc làm.",
-    "Lệnh gõ mới: M8PRO HOSONHIEU, GANNHAN, QUYCHU, NHAPEXCEL, TIEPBIEN, NHIEUTO."
+    "Bản mô tả ranh giới, mốc giới thửa đất (Phụ lục 12) và Phiếu xác nhận kết quả đo đạc hiện trạng thửa đất (Phụ lục 14) lập đúng mẫu Thông tư 26/2024/TT-BTNMT: lời văn, các mục, khung sơ họa, bảng ký xác nhận, chữ ký, ghi chú như mẫu.",
+    "Sơ đồ thửa đất (Phụ lục 14) và sơ họa (Phụ lục 12) vẽ như sơ đồ của Phiếu đo đạc chỉnh lý: ranh thửa, đoạn ranh thửa liền kề, nhãn thửa (loại đất, số thửa / diện tích), mốc đỉnh, số hiệu đỉnh, hướng Bắc.",
+    "Phụ lục 14 ghi số thửa liền kề; Phụ lục 12 ghi tên người sử dụng đất liền kề (chưa có tên thì để dòng chấm ghi tại thực địa), đánh số điểm mốc giới tại chỗ chuyển người liền kề, mô tả chi tiết “Từ điểm 1 đến điểm 2…”.",
+    "Thông tin thửa của bộ mẫu: ô “Đo đạc theo dự án (công trình)” dùng chung cho cả tờ, điền vào mục 7 Phụ lục 14.",
+    "Sửa lỗi Thông tin thửa đất: Ghi thửa đất, Ghi thông tin chủ, Ghi tất cả – họ tên, năm sinh, địa chỉ sửa ở khung chi tiết không còn bị chữ cũ trong danh sách người sử dụng ghi đè; thửa mới thêm người sử dụng đất ghi được ngay; mọi lỗi khi ghi được bắt lại, báo trong hộp và lưu nhật ký.",
+    "Ghi tệp thuộc tính (.gtp): tệp đang bị chương trình khác giữ thì tự thử lại; tệp chỉ đọc hoặc thư mục không cho ghi thì báo rõ lý do."
   ]
 }

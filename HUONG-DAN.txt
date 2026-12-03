@@ -1,8 +1,25 @@
-﻿﻿﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 29/11/2026 (2026.11.29) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
+Phiên bản 03/12/2026 (2026.12.03) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.11.29) – chuẩn hoá theo quy định mới, bổ sung lệnh thường dùng và lệnh nhiều tờ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03) – Phụ lục 12, Phụ lục 14 đúng mẫu; sửa lỗi ghi Thông tin thửa đất
+   - Bản mô tả ranh giới, mốc giới thửa đất (Phụ lục 12) và Phiếu xác nhận kết quả đo đạc hiện trạng thửa đất
+     (Phụ lục 14) lập đúng mẫu Thông tư 26/2024/TT-BTNMT: lời văn, các mục, khung sơ họa, bảng ký xác nhận của người
+     sử dụng đất liền kề, chữ ký, ghi chú (1), (2), (*), (**) như mẫu.
+   - Sơ đồ thửa đất (Phụ lục 14) và sơ họa (Phụ lục 12) vẽ như sơ đồ của Phiếu đo đạc chỉnh lý thửa đất: ranh thửa,
+     đoạn ranh thửa liền kề, nhãn thửa (loại đất, số thửa / diện tích), mốc đỉnh và số hiệu đỉnh, hướng Bắc.
+       • Phụ lục 14: ghi số thửa liền kề; đánh số mọi đỉnh thửa như bảng tọa độ bên cạnh.
+       • Phụ lục 12: ghi tên người sử dụng đất liền kề (chưa có tên thì để dòng chấm để ghi tại thực địa); đánh số
+         điểm mốc giới tại chỗ chuyển từ người sử dụng đất liền kề này sang người khác (điểm 1 gần góc Tây Bắc, theo
+         chiều kim đồng hồ); phần mô tả chi tiết ghi từng đoạn “Từ điểm 1 đến điểm 2 (dài …, giáp …)”.
+   - Thông tin thửa của bộ mẫu: ô “Đo đạc theo dự án (công trình)” dùng chung cho cả tờ, điền vào mục 7 Phụ lục 14.
+   - Sửa lỗi Thông tin thửa đất (Ghi thửa đất, Ghi thông tin chủ, Ghi tất cả): họ tên, năm sinh, địa chỉ sửa ở khung
+     chi tiết không còn bị chữ cũ trong danh sách người sử dụng ghi đè; thửa mới thêm người sử dụng đất ghi được ngay;
+     mọi lỗi khi ghi được bắt lại, báo trong hộp và lưu vào nhật ký (gửi bằng Hệ thống → Báo lỗi cần sửa).
+   - Ghi tệp thuộc tính (.gtp): tệp đang bị chương trình khác giữ thì tự thử lại; tệp chỉ đọc hoặc thư mục không cho
+     ghi thì báo rõ lý do.
+
+0---------. BẢN 2026.11.29 – chuẩn hoá theo quy định mới, bổ sung lệnh thường dùng và lệnh nhiều tờ
    - Phiếu đo đạc chỉnh lý thửa đất theo Mẫu số 03/CLBĐ ban hành kèm Nghị định 49/2026/NĐ-CP (hiệu lực 31/01/2026),
      thay mẫu Phụ lục 17 cũ: tên mẫu, các mục 1–9 (mục 9: tọa độ, kích thước cạnh), chữ ký "Đơn vị đo đạc (**)",
      "Người sử dụng, quản lý đất (***)" và chú thích (*), (**), (***). Tên lệnh, menu đổi theo; gõ tên cũ vẫn chạy.
