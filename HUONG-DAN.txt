@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 03/12/2026 (2026.12.03.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 03/12/2026 (2026.12.03.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.6) – tâm thửa: vẽ lại đúng chỗ trên level 11, xoá ký hiệu cũ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.7) – tâm thửa: xoá ký hiệu cũ rồi vẽ lại; ghi nhật ký lỗi chi tiết
+   - Thứ tự vẽ tâm thửa: thửa chưa có tâm trong tệp thuộc tính được vẽ trước (lúc này chưa xoá gì); sau đó xoá toàn bộ
+     ký hiệu tâm cũ trên level 11 rồi vẽ lại ký hiệu cho các thửa còn lại – không vẽ chồng lên ký hiệu cũ.
+   - Màu, nét của ký hiệu mới lấy theo ký hiệu tâm cũ trên tờ (cả khi không đọc được khung bao của ô cũ).
+   - Nhật ký ghi từng bước con khi vẽ ký hiệu đầu tiên (tạo nét, gom ô, đặt level, đưa ô vào bản vẽ).
+   - Lần trước chương trình bản vẽ dừng ở bước vẽ tâm: lần Tạo thửa sau bỏ qua bước này và chép nhật ký lỗi mà chương
+     trình bản vẽ tự ghi (exception.log mới nhất) vào cuối log.txt – gửi bằng Hệ thống → Báo lỗi cần sửa.
+
+0--------------. BẢN 2026.12.03.6 – tâm thửa: vẽ lại đúng chỗ trên level 11, xoá ký hiệu cũ
    - Tạo thửa xong: vẽ lại ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) cho mọi thửa trên level 11,
      vẽ xong hết thì xoá ký hiệu tâm cũ – không còn hai ký hiệu chồng nhau. Ký hiệu cũ nhận theo các thành phần nằm trên
      level 11 (ô CENTRD có đầu ô ở level 0 cũng nhận được), cả vòng tròn, điểm và vạch rời của ký hiệu đã phá ô. Vẽ mới

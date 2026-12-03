@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.03.6",
+  "phienban": "2026.12.03.7",
   "ngay": "03/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.03.6.exe",
-  "kichthuoc": 2084079,
-  "sha256": "6199dea9b4715e6d7ec005973ff3688f15759894fa2b9085a69906dda5394bf9",
+  "tep": "CaiDat_BienTapBDDC_2026.12.03.7.exe",
+  "kichthuoc": 2085234,
+  "sha256": "a29f467394791855226706bb9da39dead36b7dae4a3e7537eb89be3dbd55ae6f",
   "thaydoi": [
-    "Tâm thửa: tạo thửa xong vẽ lại ký hiệu tâm thửa (ô CENTRD) cho mọi thửa trên level 11, vẽ xong hết thì xoá ký hiệu tâm cũ (nhận được cả ô CENTRD có đầu ô ở level 0); vẽ không trọn vẹn thì giữ ký hiệu cũ.",
-    "Vị trí tâm giữ đúng tâm thửa đang ghi trong tệp thuộc tính nếu còn nằm trong thửa (trùng ký hiệu tâm có sẵn); thửa mới hoặc tâm cũ ra ngoài thửa thì lấy điểm trong thửa. Ghi tệp thuộc tính không còn thay tâm cũ còn hợp lệ.",
-    "Sửa lỗi chương trình bản vẽ dừng đột ngột khi vẽ ký hiệu tâm (bản .4, .5): ký hiệu chỉ dựng từ đoạn thẳng, đường gấp khúc gom thành ô như ô nhãn; cỡ, màu, nét theo ký hiệu tâm có sẵn trên tờ.",
-    "Giữ các điểm mới của bản 2026.12.03.4: tạo thửa lần nữa không nhận nhầm thửa nằm lọt trong thửa khác là tách thửa."
+    "Tâm thửa: thửa chưa có tâm trong tệp thuộc tính vẽ trước; sau đó xoá toàn bộ ký hiệu tâm cũ trên level 11 rồi vẽ lại ký hiệu cho các thửa còn lại (không vẽ chồng lên ký hiệu cũ). Màu, nét theo ký hiệu tâm cũ trên tờ.",
+    "Nhật ký ghi từng bước con khi vẽ ký hiệu tâm đầu tiên; lần trước chương trình bản vẽ dừng ở bước vẽ tâm thì lần sau bỏ qua bước này và chép nhật ký lỗi của chương trình bản vẽ vào log.txt.",
+    "Giữ các điểm mới của bản 2026.12.03.6: tâm giữ đúng vị trí trong tệp thuộc tính, ký hiệu dựng từ đoạn thẳng gom thành ô CENTRD."
   ]
 }
