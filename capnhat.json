@@ -1,15 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.03.4",
+  "phienban": "2026.12.03.5",
   "ngay": "03/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.03.4.exe",
-  "kichthuoc": 2083064,
-  "sha256": "00185389f7a2dd3b666571f63219cb1684189d2e12dc1837398d25af77906950",
+  "tep": "CaiDat_BienTapBDDC_2026.12.03.5.exe",
+  "kichthuoc": 2083335,
+  "sha256": "72c138b6070991414c5eb02001d1cfbf5a0dbd9c015735e29cfb0007bc4be757",
   "thaydoi": [
-    "Sửa lỗi Tạo thửa lần nữa trên tờ đã có thửa: thửa nằm lọt trong thửa khác (khu dân cư giữa vòng đường, ao giữa ruộng, thửa trong khuôn viên…) bị nhận nhầm là phần tách ra của thửa bao quanh – bị đổi số, chép chủ, loại đất của thửa bao quanh và vẽ lại nhãn hàng loạt (dễ làm chương trình bản vẽ dừng đột ngột sau bước liên kết tệp thuộc tính). Nay chỉ thửa thật sự bị đường ranh mới chia ra mới tách.",
-    "Tách thửa khi tạo thửa: số mới cấp sau số lớn nhất của tờ, tính cả tệp thuộc tính (không trùng số đã có); phần chứa tâm thửa ghi trong tệp thuộc tính giữ số cũ.",
-    "Tâm thửa vẽ bằng ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) trên level 11, theo cỡ, màu, nét, kiểu đường của ký hiệu tâm có sẵn trên tờ; thửa đã có ký hiệu tâm hoặc điểm tâm thì giữ nguyên, không vẽ chồng.",
-    "Nhật ký ghi thêm các bước sau khi liên kết tệp thuộc tính; nhật ký quá 2 MB tự chuyển sang log-cu.txt.",
-    "Giữ các điểm mới của bản 2026.12.03.3: nút menu không báo lỗi khi nạp, tạo thửa trên tờ bản đồ lớn, Phụ lục 12, 14 đúng mẫu."
+    "Sửa lỗi chương trình bản vẽ dừng đột ngột ở bước vẽ tâm thửa khi Tạo thửa (bản 2026.12.03.4): tâm có sẵn đọc theo cách đơn giản (ô CENTRD chỉ đọc tên, khung bao), ký hiệu tâm thửa (ô CENTRD) dựng từ vòng tròn và đoạn thẳng.",
+    "Nếu chương trình bản vẽ còn dừng giữa bước vẽ tâm thửa, lần Tạo thửa sau tự bỏ qua bước này để tạo thửa, ghi tệp thuộc tính vẫn xong; nhật ký ghi từng bước vẽ tâm.",
+    "Giữ các điểm mới của bản 2026.12.03.4: tạo thửa lần nữa không nhận nhầm thửa nằm lọt trong thửa khác là tách thửa; số thửa tách không trùng số trong tệp thuộc tính."
   ]
 }

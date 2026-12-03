@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 03/12/2026 (2026.12.03.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 03/12/2026 (2026.12.03.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.4) – sửa lỗi Tạo thửa lần nữa trên tờ đã có thửa; ký hiệu tâm thửa
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.5) – sửa lỗi dừng đột ngột ở bước vẽ tâm thửa
+   - Tạo thửa: bước vẽ tâm thửa của bản 2026.12.03.4 làm chương trình bản vẽ dừng đột ngột trên tờ lớn. Nay tâm có
+     sẵn đọc theo cách đơn giản (ô CENTRD chỉ đọc tên và khung bao, không đọc từng thành phần trong ô; vòng tròn, điểm
+     rời trên level tâm), ký hiệu mới dựng từ vòng tròn và đoạn thẳng gom thành ô CENTRD, màu 3, nét 2 (Thiết lập → 2).
+   - Nếu chương trình bản vẽ vẫn dừng giữa bước vẽ tâm thửa: lần Tạo thửa sau công cụ tự bỏ qua bước này (tạo thửa,
+     ghi tệp thuộc tính vẫn xong) cho đến khi cài bản cập nhật sau. Không muốn vẽ tâm: đặt "Vẽ tâm thửa vào level" = 0.
+   - Nhật ký ghi từng bước vẽ tâm thửa: số tâm có sẵn, số thửa cần vẽ, đang vẽ đến thửa thứ mấy.
+
+0------------. BẢN 2026.12.03.4 – sửa lỗi Tạo thửa lần nữa trên tờ đã có thửa; ký hiệu tâm thửa
    - Sửa lỗi Tạo thửa trên tờ đã có thửa (bấm Tạo thửa lần thứ hai trở đi): thửa nằm lọt trong thửa khác (khu dân
      cư giữa vòng đường, kênh; ao giữa ruộng; thửa trong khuôn viên…) bị nhận nhầm là phần tách ra của thửa bao
      quanh – bị đổi sang số thửa mới, chép chủ sử dụng, loại đất, địa chỉ của thửa bao quanh, rồi vẽ lại nhãn hàng
@@ -14,9 +22,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      trùng số đã có trong tệp); phần giữ số cũ là phần chứa tâm thửa ghi trong tệp thuộc tính (không có thì phần
      chứa điểm nhãn cũ).
    - Tâm thửa vẽ bằng KÝ HIỆU TÂM THỬA (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) trên level 11, như ký hiệu tâm
-     thửa có sẵn trên các tờ bản đồ: theo đúng cỡ, màu, nét, kiểu đường của ký hiệu có sẵn trên tờ; tờ chưa có ký
-     hiệu nào thì màu 3, nét 2, kiểu đường 2, cỡ theo tỷ lệ bản đồ (1:1000: vòng tròn bán kính 0,15 m, vạch tới
-     1,25 m). Thửa đã có tâm trên level đó (ký hiệu tâm, vòng tròn hoặc điểm tâm vẽ từ bản trước) thì giữ nguyên.
+     thửa có sẵn trên các tờ bản đồ (bản 2026.12.03.5 sửa lỗi dừng đột ngột ở bước này – xem mục 0). Thửa đã có tâm
+     trên level đó (ký hiệu tâm, vòng tròn hoặc điểm tâm vẽ từ bản trước) thì giữ nguyên.
    - Nhật ký ghi thêm các bước sau "liên kết tệp thuộc tính" (vẽ nhãn thửa tách, cập nhật bảng, dọn bộ nhớ, vẽ
      tâm, bảng tổng hợp); nhật ký quá 2 MB thì tự chuyển sang log-cu.txt.
 
@@ -643,9 +650,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        để tạo thửa luôn, không hỏi.
      - Tạo thửa không nối, không sửa đoạn ranh nào: các đoạn ranh giữ nguyên như đã vẽ / đã cắt.
      - Tạo xong vẽ tâm thửa: mỗi thửa một ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) trên
-       level tâm thửa (mặc định 11), tại điểm nằm trong thửa trùng tâm thửa ghi vào tệp thuộc tính. Cỡ, màu, nét,
-       kiểu đường theo ký hiệu tâm có sẵn trên tờ; tờ chưa có thì theo Thiết lập → 2 (màu 3, nét 2, kiểu đường 2),
-       cỡ theo tỷ lệ bản đồ. Thửa đã có tâm trên level đó (ký hiệu, vòng tròn hoặc điểm) thì giữ nguyên.
+       level tâm thửa (mặc định 11), tại điểm nằm trong thửa trùng tâm thửa ghi vào tệp thuộc tính. Cỡ theo ô CENTRD
+       có sẵn trên tờ (chưa có thì theo tỷ lệ bản đồ); màu, nét theo Thiết lập → 2 (mặc định màu 3, nét 2). Thửa đã
+       có tâm trên level đó (ô CENTRD, vòng tròn hoặc điểm) thì giữ nguyên. Lần trước chương trình bản vẽ dừng giữa
+       bước vẽ tâm thì lần sau bỏ qua bước này (đến bản cập nhật sau).
      - Tạo lại trên tờ đã có thửa: thửa bị đường ranh mới chia ra thì phần chứa tâm thửa (ghi trong tệp thuộc
        tính) giữ số cũ, phần còn lại nhận số mới (sau số lớn nhất của tờ, tính cả tệp thuộc tính), cùng chủ, loại
        đất, địa chỉ của thửa cũ, rồi vẽ lại nhãn các phần. Thửa nằm lọt trong thửa khác (trong lỗ của thửa bao
