@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 03/12/2026 (2026.12.03) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 03/12/2026 (2026.12.03.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03) – Phụ lục 12, Phụ lục 14 đúng mẫu; sửa lỗi ghi Thông tin thửa đất
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.2) – tâm thửa level 11; tạo thửa trên tờ bản đồ lớn
+   - Tạo thửa xong vẽ TÂM THỬA vào level 11: mỗi thửa một điểm (đoạn thẳng dài 0) nằm trong thửa, trùng tâm thửa
+     ghi vào tệp thuộc tính. Thửa đã có điểm trên level đó (tâm vẽ từ trước) thì giữ nguyên, không vẽ chồng.
+     Đổi level hoặc tắt (0) ở ô "Vẽ tâm thửa vào level" của hộp Tạo thửa đất; màu, nét ở Thiết lập → 2. Level.
+   - Tờ bản đồ lớn: khi mở hộp Tạo thửa (đếm đường theo level), kiểm tra lỗi, đọc ranh, đọc nhãn, công cụ dọn bộ
+     nhớ định kỳ (nhả các phần tử đã đọc xong) để chương trình bản vẽ 32-bit không dừng đột ngột vì đầy bộ nhớ.
+   - Tạo thửa ghi từng bước kèm bộ nhớ đang dùng vào nhật ký (dòng "[bước]"). Nếu chương trình bản vẽ còn dừng
+     đột ngột: mở lại, vào Hệ thống → Báo lỗi cần sửa và gửi – nhật ký cho biết đúng bước gây lỗi.
+
+0----------. BẢN 2026.12.03 – Phụ lục 12, Phụ lục 14 đúng mẫu; sửa lỗi ghi Thông tin thửa đất
    - Bản mô tả ranh giới, mốc giới thửa đất (Phụ lục 12) và Phiếu xác nhận kết quả đo đạc hiện trạng thửa đất
      (Phụ lục 14) lập đúng mẫu Thông tư 26/2024/TT-BTNMT: lời văn, các mục, khung sơ họa, bảng ký xác nhận của người
      sử dụng đất liền kề, chữ ký, ghi chú (1), (2), (*), (**) như mẫu.
@@ -603,7 +612,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        lớp). Bên phải nhóm "Thông tin gán cho thửa": Tờ bản đồ số (mặc định theo tên tờ bản đồ; gõ số khác để
        đặt riêng cho tệp bản đồ này, gõ lại đúng số theo tên là bỏ đặt riêng) · Số lẻ diện tích (0–3) · Bỏ vùng
        có diện tích nhỏ hơn (m²) – vùng khép kín nhỏ hơn không tạo thành thửa (0: chỉ bỏ vùng dưới 0,01 m²) ·
-       Dung sai bắt nối ranh (m) · ô "Ghi vào tệp thuộc tính ngay sau khi tạo thửa" · ô "Hỏi cắt ranh tại giao
+       Dung sai bắt nối ranh (m) · Vẽ tâm thửa vào level (mặc định 11; 0: không vẽ) · ô "Ghi vào tệp thuộc tính
+       ngay sau khi tạo thửa" · ô "Hỏi cắt ranh tại giao
        điểm trước khi tạo thửa". Nhóm "Đọc nhãn thửa": lớp chữ nhãn (số thửa, loại đất đọc từ chữ trên lớp
        này). Bấm Tạo thửa: các giá trị được lưu vào Thiết lập.
      - Chỉ tạo khi KHÔNG còn lỗi treo đỉnh trên các lớp đã chọn; còn lỗi thì công cụ mở "Tìm và sửa lỗi"
@@ -613,6 +623,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        tại giao điểm trước khi tạo thửa" (hoặc Thiết lập → 2 → "Tạo thửa: hỏi cắt ranh tại giao điểm trước")
        để tạo thửa luôn, không hỏi.
      - Tạo thửa không nối, không sửa đoạn ranh nào: các đoạn ranh giữ nguyên như đã vẽ / đã cắt.
+     - Tạo xong vẽ tâm thửa: mỗi thửa một điểm trên level tâm thửa (mặc định 11), tại điểm nằm trong thửa trùng
+       tâm thửa ghi vào tệp thuộc tính; thửa đã có điểm trên level đó thì giữ nguyên. Màu, nét: Thiết lập → 2.
      - Tạo xong hiện bảng tổng hợp sơ bộ: tổng số thửa (số thửa chưa có số), các thửa mới (số thửa, loại
        đất, diện tích) và cộng diện tích thửa mới, tổng diện tích cả tờ (m² và ha), thống kê theo loại
        đất. Tạo lại sau khi tách, gộp: thửa mới là vùng chưa có trước đó.

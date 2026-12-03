@@ -1,16 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.03",
+  "phienban": "2026.12.03.2",
   "ngay": "03/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.03.exe",
-  "kichthuoc": 2078989,
-  "sha256": "994abdd8686373975bbd909ac70ac119dfbaf39d440c4237ce2e64658bfd3d91",
+  "tep": "CaiDat_BienTapBDDC_2026.12.03.2.exe",
+  "kichthuoc": 2080449,
+  "sha256": "f04406fa6c23c09689a3ecef120d267d11e5aa57eea5f5737f4a3c2af2b0f510",
   "thaydoi": [
-    "Bản mô tả ranh giới, mốc giới thửa đất (Phụ lục 12) và Phiếu xác nhận kết quả đo đạc hiện trạng thửa đất (Phụ lục 14) lập đúng mẫu Thông tư 26/2024/TT-BTNMT: lời văn, các mục, khung sơ họa, bảng ký xác nhận, chữ ký, ghi chú như mẫu.",
-    "Sơ đồ thửa đất (Phụ lục 14) và sơ họa (Phụ lục 12) vẽ như sơ đồ của Phiếu đo đạc chỉnh lý: ranh thửa, đoạn ranh thửa liền kề, nhãn thửa (loại đất, số thửa / diện tích), mốc đỉnh, số hiệu đỉnh, hướng Bắc.",
-    "Phụ lục 14 ghi số thửa liền kề; Phụ lục 12 ghi tên người sử dụng đất liền kề (chưa có tên thì để dòng chấm ghi tại thực địa), đánh số điểm mốc giới tại chỗ chuyển người liền kề, mô tả chi tiết “Từ điểm 1 đến điểm 2…”.",
-    "Thông tin thửa của bộ mẫu: ô “Đo đạc theo dự án (công trình)” dùng chung cho cả tờ, điền vào mục 7 Phụ lục 14.",
-    "Sửa lỗi Thông tin thửa đất: Ghi thửa đất, Ghi thông tin chủ, Ghi tất cả – họ tên, năm sinh, địa chỉ sửa ở khung chi tiết không còn bị chữ cũ trong danh sách người sử dụng ghi đè; thửa mới thêm người sử dụng đất ghi được ngay; mọi lỗi khi ghi được bắt lại, báo trong hộp và lưu nhật ký.",
-    "Ghi tệp thuộc tính (.gtp): tệp đang bị chương trình khác giữ thì tự thử lại; tệp chỉ đọc hoặc thư mục không cho ghi thì báo rõ lý do."
+    "Tạo thửa xong vẽ tâm thửa (một điểm nằm trong thửa, trùng tâm ghi vào tệp thuộc tính) vào level 11; thửa đã có điểm trên level đó thì giữ nguyên. Đổi level hoặc tắt ở ô “Vẽ tâm thửa vào level” của hộp Tạo thửa đất; màu, nét ở Thiết lập.",
+    "Tờ bản đồ lớn: khi mở hộp Tạo thửa, kiểm tra lỗi, đọc ranh, đọc nhãn, công cụ dọn bộ nhớ định kỳ để chương trình bản vẽ không dừng đột ngột vì đầy bộ nhớ.",
+    "Tạo thửa ghi từng bước (kèm bộ nhớ đang dùng) vào nhật ký; nếu chương trình bản vẽ còn dừng đột ngột, gửi Báo lỗi cần sửa để biết đúng bước gây lỗi.",
+    "Giữ các điểm mới của bản 2026.12.03: Phụ lục 12, Phụ lục 14 đúng mẫu, sơ đồ như Phiếu đo đạc chỉnh lý; sửa lỗi ghi Thông tin thửa đất."
   ]
 }
