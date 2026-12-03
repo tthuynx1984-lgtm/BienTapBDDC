@@ -1,11 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.03.2",
+  "phienban": "2026.12.03.3",
   "ngay": "03/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.03.2.exe",
-  "kichthuoc": 2080449,
-  "sha256": "f04406fa6c23c09689a3ecef120d267d11e5aa57eea5f5737f4a3c2af2b0f510",
+  "tep": "CaiDat_BienTapBDDC_2026.12.03.3.exe",
+  "kichthuoc": 2080650,
+  "sha256": "3b04e64e6fc1960fa5a5d94cf6c28ba3b39d11bdd8f192ec26d5cb42064ec608",
   "thaydoi": [
+    "Nạp công cụ: nút Biên tập BĐĐC ở cuối hàng menu không còn báo lỗi “Form that is already visible…” mỗi lần mở chương trình bản vẽ.",
     "Tạo thửa xong vẽ tâm thửa (một điểm nằm trong thửa, trùng tâm ghi vào tệp thuộc tính) vào level 11; thửa đã có điểm trên level đó thì giữ nguyên. Đổi level hoặc tắt ở ô “Vẽ tâm thửa vào level” của hộp Tạo thửa đất; màu, nét ở Thiết lập.",
     "Tờ bản đồ lớn: khi mở hộp Tạo thửa, kiểm tra lỗi, đọc ranh, đọc nhãn, công cụ dọn bộ nhớ định kỳ để chương trình bản vẽ không dừng đột ngột vì đầy bộ nhớ.",
     "Tạo thửa ghi từng bước (kèm bộ nhớ đang dùng) vào nhật ký; nếu chương trình bản vẽ còn dừng đột ngột, gửi Báo lỗi cần sửa để biết đúng bước gây lỗi.",

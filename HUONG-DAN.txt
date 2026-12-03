@@ -1,8 +1,10 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 03/12/2026 (2026.12.03.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 03/12/2026 (2026.12.03.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.2) – tâm thửa level 11; tạo thửa trên tờ bản đồ lớn
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.3) – tâm thửa level 11; tạo thửa trên tờ bản đồ lớn
+   - Nạp công cụ: nút Biên tập BĐĐC ở cuối hàng menu không còn ghi lỗi "Form that is already visible…" vào nhật ký
+     mỗi lần mở chương trình bản vẽ (nút vẫn hiện như cũ).
    - Tạo thửa xong vẽ TÂM THỬA vào level 11: mỗi thửa một điểm (đoạn thẳng dài 0) nằm trong thửa, trùng tâm thửa
      ghi vào tệp thuộc tính. Thửa đã có điểm trên level đó (tâm vẽ từ trước) thì giữ nguyên, không vẽ chồng.
      Đổi level hoặc tắt (0) ở ô "Vẽ tâm thửa vào level" của hộp Tạo thửa đất; màu, nét ở Thiết lập → 2. Level.
