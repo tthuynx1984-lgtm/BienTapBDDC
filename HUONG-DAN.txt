@@ -1,8 +1,21 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 03/12/2026 (2026.12.03.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 03/12/2026 (2026.12.03.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.5) – sửa lỗi dừng đột ngột ở bước vẽ tâm thửa
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.6) – tâm thửa: vẽ lại đúng chỗ trên level 11, xoá ký hiệu cũ
+   - Tạo thửa xong: vẽ lại ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) cho mọi thửa trên level 11,
+     vẽ xong hết thì xoá ký hiệu tâm cũ – không còn hai ký hiệu chồng nhau. Ký hiệu cũ nhận theo các thành phần nằm trên
+     level 11 (ô CENTRD có đầu ô ở level 0 cũng nhận được), cả vòng tròn, điểm và vạch rời của ký hiệu đã phá ô. Vẽ mới
+     không trọn vẹn thì giữ nguyên ký hiệu cũ.
+   - Vị trí tâm: giữ đúng tâm thửa đang ghi trong tệp thuộc tính nếu tâm đó còn nằm trong thửa (trùng ký hiệu tâm có
+     sẵn trên bản đồ); thửa mới, thửa chưa có tâm hoặc tâm cũ đã ra ngoài thửa thì lấy điểm nằm trong thửa. Ghi tệp
+     thuộc tính khi tạo thửa không còn thay tâm cũ còn hợp lệ.
+   - Cỡ, màu, nét theo ký hiệu tâm có sẵn trên tờ; tờ chưa có thì cỡ theo tỷ lệ bản đồ, màu 3, nét 2 (Thiết lập → 2).
+   - Sửa lỗi chương trình bản vẽ dừng đột ngột khi vẽ ký hiệu tâm (bản .4, .5): ký hiệu chỉ dựng từ đoạn thẳng và
+     đường gấp khúc gom thành ô (như ô nhãn N_THUA), không dùng phần tử elip trong ô.
+   - Level tâm thửa trùng level ranh hoặc level nhãn thửa thì không vẽ, không xoá gì (báo trong thông báo tạo thửa).
+
+0-------------. BẢN 2026.12.03.5 – sửa lỗi dừng đột ngột ở bước vẽ tâm thửa
    - Tạo thửa: bước vẽ tâm thửa của bản 2026.12.03.4 làm chương trình bản vẽ dừng đột ngột trên tờ lớn. Nay tâm có
      sẵn đọc theo cách đơn giản (ô CENTRD chỉ đọc tên và khung bao, không đọc từng thành phần trong ô; vòng tròn, điểm
      rời trên level tâm), ký hiệu mới dựng từ vòng tròn và đoạn thẳng gom thành ô CENTRD, màu 3, nét 2 (Thiết lập → 2).
@@ -649,11 +662,11 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        tại giao điểm trước khi tạo thửa" (hoặc Thiết lập → 2 → "Tạo thửa: hỏi cắt ranh tại giao điểm trước")
        để tạo thửa luôn, không hỏi.
      - Tạo thửa không nối, không sửa đoạn ranh nào: các đoạn ranh giữ nguyên như đã vẽ / đã cắt.
-     - Tạo xong vẽ tâm thửa: mỗi thửa một ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) trên
-       level tâm thửa (mặc định 11), tại điểm nằm trong thửa trùng tâm thửa ghi vào tệp thuộc tính. Cỡ theo ô CENTRD
-       có sẵn trên tờ (chưa có thì theo tỷ lệ bản đồ); màu, nét theo Thiết lập → 2 (mặc định màu 3, nét 2). Thửa đã
-       có tâm trên level đó (ô CENTRD, vòng tròn hoặc điểm) thì giữ nguyên. Lần trước chương trình bản vẽ dừng giữa
-       bước vẽ tâm thì lần sau bỏ qua bước này (đến bản cập nhật sau).
+     - Tạo xong vẽ lại tâm thửa: mỗi thửa một ký hiệu tâm thửa (ô CENTRD: vòng tròn nhỏ, hình thoi, bốn vạch) trên
+       level tâm thửa (mặc định 11) tại tâm thửa – tâm đang ghi trong tệp thuộc tính nếu còn nằm trong thửa, không thì
+       điểm nằm trong thửa; vẽ xong hết thì xoá ký hiệu tâm cũ trên level đó. Cỡ, màu, nét theo ký hiệu cũ trên tờ
+       (chưa có thì theo tỷ lệ bản đồ và Thiết lập → 2: màu 3, nét 2). Lần trước chương trình bản vẽ dừng giữa bước
+       vẽ tâm thì lần sau bỏ qua bước này (đến bản cập nhật sau).
      - Tạo lại trên tờ đã có thửa: thửa bị đường ranh mới chia ra thì phần chứa tâm thửa (ghi trong tệp thuộc
        tính) giữ số cũ, phần còn lại nhận số mới (sau số lớn nhất của tờ, tính cả tệp thuộc tính), cùng chủ, loại
        đất, địa chỉ của thửa cũ, rồi vẽ lại nhãn các phần. Thửa nằm lọt trong thửa khác (trong lỗ của thửa bao
