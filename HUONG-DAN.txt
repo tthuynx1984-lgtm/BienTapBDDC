@@ -1,8 +1,23 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 04/12/2026 (2026.12.04.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 04/12/2026 (2026.12.04.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.04.2) – Kết xuất: hồ sơ thửa đất theo mẫu DGN (mục 5c)
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.04.3) – Hồ sơ thửa đất theo mẫu: sửa lỗi "Mẫu không có khung sơ đồ thửa đất"
+   - Sửa lỗi bấm "Vẽ hồ sơ thửa đất" báo "Mẫu không có khung sơ đồ thửa đất" dù tệp mẫu có khung sơ đồ (Level 24):
+     công cụ không đọc được phần tử của tệp mẫu trên máy dùng. Cách đọc mẫu làm lại: mở ngầm tệp mẫu (chỉ đọc) và duyệt
+     phần tử như khi đọc bản đồ; không đọc được thì mở bản sao tạm của mẫu ở thư mục đường dẫn không dấu
+     (C:\ProgramData\M8Pro\mau); vẫn không được thì tham chiếu tạm tệp mẫu (trùng toạ độ) vào bản đồ để đọc, đọc xong
+     bỏ tham chiếu ngay. Lúc vẽ, mẫu được đọc lại đúng cách đã đọc được, cùng thứ tự phần tử.
+   - Sửa luôn lỗi ở bước chép mẫu lên bản đồ (bước ngay sau khi đọc mẫu, bản trước cũng sẽ dừng ở đây).
+   - Khung bao phần tử mẫu đọc qua giao diện gắn sớm của thư viện; không đọc được thì tính theo các đỉnh (đường, vùng)
+     hoặc theo gốc chữ.
+   - Nếu vẫn không đọc được mẫu, thông báo ghi rõ số phần tử đọc được, các cách đã thử và lỗi gặp phải – chụp màn hình
+     thông báo đó gửi lại để sửa tiếp. Nhật ký log.txt ghi kết quả đọc mẫu, hệ số chép và cách chép mỗi lần vẽ.
+   - Lưu tệp hồ sơ, xuất hồ sơ / sơ đồ ra tệp DGN riêng: sửa lỗi dừng khi tạo tệp nền trống từ bản sao bản đồ; nếu không
+     đọc / xoá được phần tử của bản sao, công cụ dừng và đề nghị chọn "Tệp nền lưu hồ sơ" (tệp DGN trống cùng hệ toạ độ)
+     thay vì lưu kèm cả bản đồ.
+
+0------------------. BẢN 2026.12.04.2 – Kết xuất: hồ sơ thửa đất theo mẫu DGN (mục 5c)
    - Menu Kết xuất làm lại theo cách lập hồ sơ bằng mẫu DGN + tệp cấu hình (.ini): bảng "Hồ sơ thửa đất theo mẫu"
      chọn tệp mẫu (phiếu đo đạc chỉnh lý, trích lục, trích đo…), tệp cấu hình của mẫu, tỷ lệ sơ đồ; chọn thửa rồi
      "Vẽ hồ sơ thửa đất": chọn tâm khung sơ đồ trên bản đồ (khung đi theo con trỏ, chuột phải: đặt giữa thửa), công cụ

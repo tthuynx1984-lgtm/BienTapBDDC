@@ -1,15 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.04.2",
+  "phienban": "2026.12.04.3",
   "ngay": "04/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.04.2.exe",
-  "kichthuoc": 2122492,
-  "sha256": "bc93fcac596a77e644cbf7b7ad24c7c347edb4221c0ad8d7896aca1581846395",
+  "tep": "CaiDat_BienTapBDDC_2026.12.04.3.exe",
+  "kichthuoc": 2125882,
+  "sha256": "ed8e609a7cc59ce053b925fe3cdb84db9f0c5e6bf28e6c144d30573f90a4dd2b",
   "thaydoi": [
-    "Kết xuất làm lại theo mẫu DGN + tệp cấu hình (.ini): bảng Hồ sơ thửa đất theo mẫu – chọn tệp mẫu (phiếu đo đạc chỉnh lý, trích lục, trích đo…), tệp cấu hình, tỷ lệ sơ đồ (vừa khung, tỷ lệ chuẩn, theo tỷ lệ), lấy sơ đồ nguyên khung.",
-    "Vẽ hồ sơ thửa đất: chọn tâm khung sơ đồ trên bản đồ (khung đi theo con trỏ), công cụ chép mẫu lên bản đồ theo tỷ lệ, điền số thửa, tờ, diện tích, loại đất, chủ, địa chỉ…, bảng toạ độ đỉnh và chiều dài cạnh, vẽ sơ đồ thửa đúng toạ độ: cạnh, râu thửa, mốc, số hiệu đỉnh, nhãn thửa, số thửa liền kề gạch chân.",
-    "Sơ đồ hình thể in Giấy chứng nhận theo mẫu: cấu hình sơ đồ hình thể, xuất sơ đồ hình thể (DGN) và xuất sơ đồ sang tệp ảnh (PNG 300 dpi) vào thư mục sơ đồ hình thể, tên tệp <tờ>-<thửa>.",
-    "Tắt / bật lớp bản đồ, tắt lớp hồ sơ, xoá phần tử hồ sơ đã vẽ, lưu tệp hồ sơ DGN riêng, xuất hồ sơ đồng loạt (từ thửa – đến thửa, danh sách), hồ sơ đã tách thửa, hồ sơ vùng quy hoạch, chèn thêm đỉnh thửa, lấy hình đang chọn làm thửa, tham chiếu bản đồ, ánh xạ nhãn thông tin, cắt sơ đồ vị trí, đồng bộ hình thể.",
-    "Các mục lập bằng bộ mẫu cũ (PDF) vẫn dùng được trong Kết xuất → Mẫu cũ (PDF, bộ mẫu chạy ngầm)."
+    "Sửa lỗi Vẽ hồ sơ thửa đất báo \"Mẫu không có khung sơ đồ thửa đất\" dù mẫu có khung (Level 24): công cụ không đọc được phần tử của tệp mẫu. Đọc mẫu làm lại: mở ngầm tệp mẫu và duyệt phần tử như khi đọc bản đồ; không được thì mở bản sao tạm ở thư mục không dấu; vẫn không được thì tham chiếu tạm tệp mẫu để đọc rồi bỏ tham chiếu ngay.",
+    "Sửa lỗi ở bước chép mẫu lên bản đồ (ngay sau bước đọc mẫu); khung bao phần tử mẫu đọc qua giao diện gắn sớm, không được thì tính theo đỉnh hoặc gốc chữ.",
+    "Nếu vẫn không đọc được mẫu, thông báo ghi rõ số phần tử đọc được, các cách đã thử và lỗi – chụp màn hình thông báo gửi lại để sửa tiếp.",
+    "Lưu tệp hồ sơ / xuất ra DGN riêng: sửa lỗi dừng khi tạo tệp nền trống; không xoá được phần tử của bản sao bản đồ thì đề nghị chọn Tệp nền lưu hồ sơ (DGN trống) thay vì lưu kèm cả bản đồ.",
+    "Giữ các điểm mới của bản 2026.12.04.2: Kết xuất theo mẫu DGN + tệp cấu hình (.ini) – hồ sơ thửa đất theo mẫu, sơ đồ hình thể in Giấy chứng nhận, xuất đồng loạt; các mục bộ mẫu cũ (PDF) ở Kết xuất → Mẫu cũ."
   ]
 }
