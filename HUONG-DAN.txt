@@ -1,8 +1,21 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 03/12/2026 (2026.12.03.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 04/12/2026 (2026.12.04) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.03.8) – tâm thửa: nhân bản ký hiệu tâm có sẵn trên tờ; sửa lỗi dừng đột ngột
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.04) – vẽ nhãn: sửa lỗi dừng đột ngột
+   - Sửa lỗi chương trình bản vẽ dừng đột ngột khi vẽ nhãn (cùng nguyên nhân với lỗi vẽ tâm thửa đã sửa ở bản .8): sau
+     khi gom ô nhãn N_THUA, công cụ không còn duyệt và đặt lại level từng thành phần của ô. Các thành phần giữ đúng
+     level từ lúc gom (số thửa, gạch ngang level 13; loại đất level 2; diện tích level 4), đầu ô ở level 0 như các ô
+     nhãn công cụ đã vẽ trên các tờ trước. Ô nhãn đầu tiên mỗi lần chạy được đọc lại để kiểm tra level; máy nào gom ô
+     làm sai level thì nhãn vẽ thành từng phần tử rời, vẫn đúng level.
+   - Nhãn cũ chuyển sang level 49: ô nhãn cũ được dựng lại từ bản sao các phần tử của nó (co 1/2), gom thành ô mới cùng
+     tên rồi xoá ô cũ – không còn sửa thành phần ngay trong ô. Khối chữ nhiều dòng (trong ô hoặc đứng riêng) tách thành
+     từng dòng chữ trên level 49.
+   - Ghi nhật ký từng bước khi vẽ nhãn, chuyển nhãn cũ (log.txt). Nếu chương trình bản vẽ còn dừng giữa chừng, lần vẽ
+     nhãn sau tự chép nhật ký lỗi của chương trình bản vẽ vào log.txt và báo ở thông báo kết quả – gửi bằng
+     Hệ thống → Báo lỗi cần sửa.
+
+0----------------. BẢN 2026.12.03.8 – tâm thửa: nhân bản ký hiệu tâm có sẵn trên tờ; sửa lỗi dừng đột ngột
    - Sửa lỗi chương trình bản vẽ dừng đột ngột ở bước vẽ tâm thửa (bản .4 đến .7): nhật ký bản .7 cho thấy chương trình
      dừng ở bước duyệt và đặt lại level từng thành phần của ô ký hiệu vừa gom. Cách vẽ mới không còn bước này.
    - Ký hiệu tâm mới là BẢN SAO của ô ký hiệu tâm đang có trên tờ (ô CENTRD), dời tới tâm thửa: giữ nguyên hình (chấm
@@ -719,7 +732,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        (giữ nguyên chữ, màu, vị trí – không xoá); địa danh, ghi chú trong thửa được giữ nguyên. Bỏ tích thì
        nhãn cũ để nguyên. Level nhãn cũ đổi ở Thiết lập → 3 → "Nhãn cũ khi vẽ nhãn mới – lớp" (0: xoá nhãn cũ).
      - Nhãn vẽ thành Ô (cell) N_THUA: các thành phần vẫn ở đúng lớp, màu của chúng (loại đất lớp 2, số thửa
-       và gạch lớp 13, diện tích lớp 4). Bật / tắt lớp vẫn ẩn hiện từng phần như nhãn chữ rời.
+       và gạch lớp 13, diện tích lớp 4), đầu ô lớp 0. Bật / tắt lớp vẫn ẩn hiện từng phần như nhãn chữ rời.
+     - Nhãn cũ dạng ô: dựng lại thành ô mới trên lớp 49 (co 1/2) rồi xoá ô cũ; khối chữ nhiều dòng tách thành
+       từng dòng chữ.
    4.5 BẢNG THÔNG TIN THUỘC TÍNH: xem mục 7.
 
 4b. LỆNH BỔ SUNG: GÁN THÔNG TIN TỪ NHÃN, NHÃN QUY CHỦ, NHẬP EXCEL, DANH MỤC, TIẾP BIÊN, NHIỀU TỜ, HỒ SƠ NHIỀU THỬA

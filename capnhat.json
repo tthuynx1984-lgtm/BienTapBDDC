@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.03.8",
-  "ngay": "03/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.03.8.exe",
-  "kichthuoc": 2087879,
-  "sha256": "0eab620794ea9a0641dfd6f716bebf73db968fc9aacb7e3bfaa13935934d64bd",
+  "phienban": "2026.12.04",
+  "ngay": "04/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.04.exe",
+  "kichthuoc": 2088765,
+  "sha256": "b1d139f66a5dc12be0366b608364428aa66773ddb79edff3bc9b16eb5d6e4b21",
   "thaydoi": [
-    "Sửa lỗi chương trình bản vẽ dừng đột ngột khi vẽ tâm thửa: ký hiệu tâm mới là bản sao ô ký hiệu tâm đang có trên tờ (giữ nguyên hình, cỡ, màu, nét, level), dời tới tâm thửa; không còn bước đặt lại level từng thành phần của ô.",
-    "Thứ tự vẽ tâm thửa: vẽ thử một thửa khi chưa xoá gì, xoá toàn bộ ký hiệu tâm cũ trên level 11 rồi vẽ lại các thửa còn lại; tâm giữ đúng vị trí trong tệp thuộc tính.",
-    "Tờ chưa có ký hiệu tâm: tạo một ô CENTRD mới (chấm tròn tô kín, hình thoi, bốn vạch trên level 11) rồi nhân bản; nếu gom ô mới làm chương trình bản vẽ dừng thì lần sau tự vẽ dạng nét rời."
+    "Sửa lỗi chương trình bản vẽ dừng đột ngột khi vẽ nhãn: sau khi gom ô nhãn N_THUA không còn duyệt, đặt lại level từng thành phần; thành phần giữ đúng level (số thửa, gạch ngang 13; loại đất 2; diện tích 4), đầu ô level 0.",
+    "Nhãn cũ chuyển sang level 49: dựng lại ô từ bản sao các phần tử (co 1/2) rồi xoá ô cũ, không sửa thành phần ngay trong ô; khối chữ nhiều dòng tách thành từng dòng chữ.",
+    "Vẽ nhãn ghi nhật ký từng bước; nếu chương trình bản vẽ còn dừng giữa chừng, lần vẽ nhãn sau tự chép nhật ký lỗi vào log.txt để gửi bằng Báo lỗi cần sửa."
   ]
 }
