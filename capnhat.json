@@ -1,13 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.04",
+  "phienban": "2026.12.04.2",
   "ngay": "04/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.04.exe",
-  "kichthuoc": 2088765,
-  "sha256": "b1d139f66a5dc12be0366b608364428aa66773ddb79edff3bc9b16eb5d6e4b21",
+  "tep": "CaiDat_BienTapBDDC_2026.12.04.2.exe",
+  "kichthuoc": 2122492,
+  "sha256": "bc93fcac596a77e644cbf7b7ad24c7c347edb4221c0ad8d7896aca1581846395",
   "thaydoi": [
-    "Sửa lỗi chương trình bản vẽ dừng đột ngột khi vẽ nhãn: sau khi gom ô nhãn N_THUA không còn duyệt, đặt lại level từng thành phần; thành phần giữ đúng level (số thửa, gạch ngang 13; loại đất 2; diện tích 4), đầu ô level 0.",
-    "Nhãn cũ chuyển sang level 49: dựng lại ô từ bản sao các phần tử (co 1/2) rồi xoá ô cũ, không sửa thành phần ngay trong ô; khối chữ nhiều dòng tách thành từng dòng chữ.",
-    "Vẽ nhãn ghi nhật ký từng bước; nếu chương trình bản vẽ còn dừng giữa chừng, lần vẽ nhãn sau tự chép nhật ký lỗi vào log.txt để gửi bằng Báo lỗi cần sửa."
+    "Kết xuất làm lại theo mẫu DGN + tệp cấu hình (.ini): bảng Hồ sơ thửa đất theo mẫu – chọn tệp mẫu (phiếu đo đạc chỉnh lý, trích lục, trích đo…), tệp cấu hình, tỷ lệ sơ đồ (vừa khung, tỷ lệ chuẩn, theo tỷ lệ), lấy sơ đồ nguyên khung.",
+    "Vẽ hồ sơ thửa đất: chọn tâm khung sơ đồ trên bản đồ (khung đi theo con trỏ), công cụ chép mẫu lên bản đồ theo tỷ lệ, điền số thửa, tờ, diện tích, loại đất, chủ, địa chỉ…, bảng toạ độ đỉnh và chiều dài cạnh, vẽ sơ đồ thửa đúng toạ độ: cạnh, râu thửa, mốc, số hiệu đỉnh, nhãn thửa, số thửa liền kề gạch chân.",
+    "Sơ đồ hình thể in Giấy chứng nhận theo mẫu: cấu hình sơ đồ hình thể, xuất sơ đồ hình thể (DGN) và xuất sơ đồ sang tệp ảnh (PNG 300 dpi) vào thư mục sơ đồ hình thể, tên tệp <tờ>-<thửa>.",
+    "Tắt / bật lớp bản đồ, tắt lớp hồ sơ, xoá phần tử hồ sơ đã vẽ, lưu tệp hồ sơ DGN riêng, xuất hồ sơ đồng loạt (từ thửa – đến thửa, danh sách), hồ sơ đã tách thửa, hồ sơ vùng quy hoạch, chèn thêm đỉnh thửa, lấy hình đang chọn làm thửa, tham chiếu bản đồ, ánh xạ nhãn thông tin, cắt sơ đồ vị trí, đồng bộ hình thể.",
+    "Các mục lập bằng bộ mẫu cũ (PDF) vẫn dùng được trong Kết xuất → Mẫu cũ (PDF, bộ mẫu chạy ngầm)."
   ]
 }
