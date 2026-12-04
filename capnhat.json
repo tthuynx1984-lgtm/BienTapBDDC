@@ -1,15 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.04.3",
-  "ngay": "04/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.04.3.exe",
-  "kichthuoc": 2125882,
-  "sha256": "ed8e609a7cc59ce053b925fe3cdb84db9f0c5e6bf28e6c144d30573f90a4dd2b",
+  "phienban": "2026.12.05",
+  "ngay": "05/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.exe",
+  "kichthuoc": 2128986,
+  "sha256": "aa2dedef9c70a1e8565117d145eacaa3a65885b97052dd687e0dabedc848b466",
   "thaydoi": [
-    "Sửa lỗi Vẽ hồ sơ thửa đất báo \"Mẫu không có khung sơ đồ thửa đất\" dù mẫu có khung (Level 24): công cụ không đọc được phần tử của tệp mẫu. Đọc mẫu làm lại: mở ngầm tệp mẫu và duyệt phần tử như khi đọc bản đồ; không được thì mở bản sao tạm ở thư mục không dấu; vẫn không được thì tham chiếu tạm tệp mẫu để đọc rồi bỏ tham chiếu ngay.",
-    "Sửa lỗi ở bước chép mẫu lên bản đồ (ngay sau bước đọc mẫu); khung bao phần tử mẫu đọc qua giao diện gắn sớm, không được thì tính theo đỉnh hoặc gốc chữ.",
-    "Nếu vẫn không đọc được mẫu, thông báo ghi rõ số phần tử đọc được, các cách đã thử và lỗi – chụp màn hình thông báo gửi lại để sửa tiếp.",
-    "Lưu tệp hồ sơ / xuất ra DGN riêng: sửa lỗi dừng khi tạo tệp nền trống; không xoá được phần tử của bản sao bản đồ thì đề nghị chọn Tệp nền lưu hồ sơ (DGN trống) thay vì lưu kèm cả bản đồ.",
-    "Giữ các điểm mới của bản 2026.12.04.2: Kết xuất theo mẫu DGN + tệp cấu hình (.ini) – hồ sơ thửa đất theo mẫu, sơ đồ hình thể in Giấy chứng nhận, xuất đồng loạt; các mục bộ mẫu cũ (PDF) ở Kết xuất → Mẫu cũ."
+    "Mục mới Hệ thống → Xuất danh sách hàm thư viện bản vẽ (gửi tác giả): ghi ra tệp .txt trong thư mục Tài liệu tên kiểu, tên hàm, kiểu tham số của thư viện lập trình mà công cụ dùng trên máy bạn, để tác giả kiểm tra mã khớp thư viện thật trước khi phát hành (tránh lỗi biên dịch được mà chạy hỏng).",
+    "Tệp không có dữ liệu bản đồ, tên máy, tên người dùng hay đường dẫn thư mục. Máy đã đăng nhập chủ kho: công cụ hỏi gửi thẳng tệp về kho báo cáo riêng; máy khác: gửi tệp cho tác giả.",
+    "Giữ các điểm mới của bản 2026.12.04.3: sửa lỗi \"Mẫu không có khung sơ đồ thửa đất\" (đọc mẫu nhiều cách, sửa bước chép mẫu lên bản đồ, thông báo chẩn đoán khi đọc mẫu không được), sửa lỗi tạo tệp nền khi lưu tệp hồ sơ."
   ]
 }
