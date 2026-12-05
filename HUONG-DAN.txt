@@ -1,8 +1,18 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.9) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.8) – Lớp hồ sơ đang đóng băng vẫn hiện khi lập hồ sơ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.9) – Sơ đồ in Giấy chứng nhận có bảng chiều dài cạnh
+   - Xuất sơ đồ in GCN (DGN, ảnh PNG) có bảng chiều dài cạnh như Giấy chứng nhận đang in: sơ đồ thửa bên trái, bảng hai cột
+     "Đỉnh | Chiều dài (m)" bên phải sơ đồ, mỗi cạnh một dòng 1 - 2, 2 - 3 … n - 1 (số hiệu đỉnh như trên sơ đồ, chiều dài 2
+     số lẻ, dấu chấm thập phân), đỉnh bảng ngang đỉnh thửa, cả cụm sơ đồ và bảng nằm giữa khung. Có bảng thì không ghi chiều
+     dài dọc theo cạnh trên sơ đồ in GCN. Thửa nhiều cạnh hơn chiều cao khung thì bảng chia thành nhiều cột bảng cạnh nhau.
+   - Tỷ lệ "Vừa khung" tính cho phần khung còn lại bên trái bảng.
+   - Bật / tắt bảng: Nội dung sơ đồ thửa… → "Bảng chiều dài cạnh bên phải sơ đồ in GCN". Cỡ bảng (cm trên giấy) đổi được
+     trong mục [SoDoHinhThe] của tệp thông số: BangRongDinh=0.62, BangRongChieuDai=0.9, BangCaoTieuDe=0.52, BangCaoDong=0.22,
+     BangCaoChu=0.1, BangKhoangCach=1 (khoảng cách sơ đồ – bảng).
+
+0---------------------------. BẢN 2026.12.05.8 – Lớp hồ sơ đang đóng băng vẫn hiện khi lập hồ sơ
    - Sửa lỗi: bảng Level Display đóng băng (Global Freeze) mọi lớp trừ lớp đang làm (ví dụ chỉ để 10, 13) thì lập hồ sơ xong
      không thấy hồ sơ – các lớp hồ sơ (24, 56, 60, 61, 62, 37, 38, 30) cũng đang đóng băng. Nay khi lập hồ sơ, các lớp hồ sơ tự
      mở băng và hiện; "lớp đang mở trên bản đồ" là lớp đang hiện thật (không đóng băng): vẽ xong công cụ nhớ đúng các lớp đó
@@ -1061,8 +1071,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      đối chiếu ranh giới; chọn lại tệp đó để bỏ.
    - XUẤT KẾT QUẢ: Xuất hồ sơ ra tệp…: lập hồ sơ tại thửa, lưu ra tệp rồi xoá khỏi bản đồ trong một bước. Lưu hồ sơ đã
      lập…: lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, tên gợi ý <tờ>-<thửa>.dgn. Xuất sơ
-     đồ in GCN: tệp DGN có khung trên level khung sơ đồ ([Levels] LevelKhungSoDoHinhThe); Xuất sơ đồ in GCN (ảnh): PNG 300
-     dpi đúng khổ khung (không viền) để chèn vào phần mềm in Giấy chứng nhận. Tên tệp <tờ>-<thửa>, lưu vào Nơi lưu sơ đồ GCN.
+     đồ in GCN: sơ đồ thửa bên trái, bảng chiều dài cạnh "Đỉnh | Chiều dài (m)" bên phải (bật / tắt ở Nội dung sơ đồ
+     thửa…), tệp DGN có khung trên level khung sơ đồ ([Levels] LevelKhungSoDoHinhThe); Xuất sơ đồ in GCN (ảnh): PNG 300
+     dpi đúng khổ khung (không viền) để chèn vào phần mềm in Giấy chứng nhận. Tên tệp <tờ>-<thửa>, lưu vào Nơi lưu sơ đồ
+     GCN.
    - LẬP CHO NHIỀU THỬA: Từ thửa số … đến … (số thửa) hoặc Danh sách (12, 15, 20-25); Kết quả: Hồ sơ thửa đất (tích "Mỗi
      thửa một tệp riêng" – mỗi thửa một tệp <tờ>-<thửa>.dgn; bỏ tích – vẽ lên bản đồ tại vị trí từng thửa), Sơ đồ in Giấy
      chứng nhận (DGN) hoặc (ảnh PNG) vào Nơi lưu sơ đồ GCN. Bấm Thực hiện; bấm lần nữa (nút Dừng) để dừng.
