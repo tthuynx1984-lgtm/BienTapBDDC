@@ -1,8 +1,31 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.6) – Sơ đồ hồ sơ vẽ đủ trên Level 37, 38, 30
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.7) – Bảng hồ sơ thửa đất theo mẫu: lớp hiển thị, bố cục, tên nút theo nghiệp vụ
+   - Lớp hồ sơ (ô Lớp trang mẫu, Lớp sơ đồ thửa – ví dụ 24,56,60,61,62 và 37,38,30) luôn hiện khi lập hồ sơ: lúc xem trước
+     trang mẫu và khi vẽ, cả khi đang Ẩn hồ sơ hoặc lớp đó bị tắt trong hộp Level Display.
+   - Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ đang mở: vẽ xong bản đồ tự ẩn, công cụ nhớ các lớp đang mở của từng khung
+     nhìn (theo tệp bản đồ, mở lại chương trình bản vẽ vẫn còn); Hiện bản đồ (hoặc Chọn thửa trên bản đồ, Lập hồ sơ thửa
+     đất) hiện lại đúng các lớp đó – lớp bạn đã tắt vẫn tắt, không bật thêm lớp nào. Trước đây Bật lớp bản đồ có lúc bật
+     mọi lớp. Bản đồ bị ẩn từ bản trước (chưa nhớ): Hiện bản đồ bật các lớp có đối tượng, lớp trống không bật.
+   - Bảng xếp lại theo trình tự công việc: Mẫu hồ sơ và thông số → Tỷ lệ sơ đồ thửa đất → Thửa đất lập hồ sơ → Hồ sơ đã
+     lập trên bản đồ → Lớp hiển thị → Xuất kết quả → Lập cho nhiều thửa. Cột nhãn rộng theo chữ dài nhất, ô nhập giãn theo
+     bảng, nút xếp lưới tự đổi 1–3 cột theo bề rộng bảng, chữ dài tự xuống dòng – không bị cắt chữ ở màn hình 100–150 %.
+     Ba cách chọn tỷ lệ là nút chọn một; chọn tỷ lệ trong ô là tự chuyển sang Cố định 1:. Bảng nhớ vị trí, cỡ lần trước;
+     lần đầu cao vừa nội dung. Phím Tab đi theo thứ tự trên xuống.
+   - Tên nút đặt lại theo nghiệp vụ địa chính (mục 5c): Chọn thửa → Chọn thửa trên bản đồ; Vẽ hồ sơ thửa đất → Lập hồ sơ
+     thửa đất; Vẽ hồ sơ đã tách thửa → Lập hồ sơ tách thửa; Vẽ hồ sơ vùng quy hoạch → Lập hồ sơ kèm quy hoạch; Chèn thêm
+     đỉnh thửa → Bổ sung đỉnh trên cạnh; Lấy đối tượng được chọn → Thêm đối tượng vào sơ đồ; Cắt sơ đồ vị trí → Thêm sơ
+     đồ vị trí; Đồng bộ hình thể → Cập nhật theo bản đồ; Bật / Tắt lớp bản đồ → Hiện / Ẩn bản đồ; Tắt lớp hồ sơ → Ẩn hồ
+     sơ; Tham chiếu bản đồ → Gắn bản đồ đối chiếu; Cấu hình sơ đồ hình thể → Nội dung sơ đồ thửa; Ánh xạ nhãn trên bản đồ
+     → Đọc thông tin từ nhãn; Xem mẫu tệp thông tin → Trường thông tin của mẫu; Xuất hồ sơ theo mẫu → Xuất hồ sơ ra tệp;
+     Lưu tệp hồ sơ → Lưu hồ sơ đã lập; Xuất sơ đồ hình thể / sang tệp ảnh → Xuất sơ đồ in GCN / in GCN (ảnh); Xuất hồ
+     sơ đồng loạt → Lập cho nhiều thửa (nút Xuất → Thực hiện); Level hồ sơ / Level sơ đồ → Lớp trang mẫu / Lớp sơ đồ
+     thửa; Tệp cấu hình → Thông số mẫu; Thư mục sơ đồ hình thể → Nơi lưu sơ đồ GCN. Menu Kết xuất: Sơ đồ in Giấy chứng
+     nhận (DGN) · (ảnh PNG) · Lập hồ sơ cho nhiều thửa. Rê chuột lên nút để xem giải thích.
+
+0-------------------------. BẢN 2026.12.05.6 – Sơ đồ hồ sơ vẽ đủ trên Level 37, 38, 30
    - Sửa lỗi: mở bản đồ khác trong cùng phiên làm việc (ví dụ vẽ hồ sơ trên tờ 19 rồi mở tờ 208) thì sơ đồ hồ sơ không có
      đối tượng nào trên Level 37, 38, 30 – công cụ dùng nhầm level đã nhớ của tệp mở trước (log.txt báo "Bad modelRef").
      Nay đổi tệp là công cụ tìm lại level của tệp đang mở.
@@ -708,8 +731,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
              Sổ mục kê · Sổ cấp GCN · Sổ đăng ký biến động · Kê khai đăng ký (Excel) · Danh sách công khai ·
              Bảng tổng hợp PL16 · Danh sách thửa và thống kê (Excel) – toàn xã, lập từ tệp .gtp (mục 5b).
    KẾT XUẤT  Hồ sơ thửa đất theo mẫu… (mục 5c) · Phiếu đo đạc chỉnh lý thửa đất (mẫu DGN) · Trích lục bản đồ
-             địa chính (mẫu DGN) · Trích đo bản đồ địa chính (mẫu DGN) · Xuất sơ đồ hình thể (DGN, in Giấy chứng
-             nhận) · Xuất sơ đồ sang tệp ảnh · Xuất hồ sơ đồng loạt · Shapefile (VN-2000) · GeoJSON (WGS84) ·
+             địa chính (mẫu DGN) · Trích đo bản đồ địa chính (mẫu DGN) · Sơ đồ in Giấy chứng nhận (DGN) · Sơ đồ
+             in Giấy chứng nhận (ảnh PNG) · Lập hồ sơ cho nhiều thửa · Shapefile (VN-2000) · GeoJSON (WGS84) ·
              Mẫu cũ (PDF, bộ mẫu chạy ngầm): Bảng hồ sơ thửa đất, Sơ đồ thửa đất (DGN), Phiếu 03/CLBĐ, Trích lục
              PL19, Trích đo, Bản vẽ tách hợp thửa (Mẫu 22), Phiếu xác nhận hiện trạng (PL14), Sơ đồ in trên GCN,
              Lập hồ sơ nhiều thửa (mục 4b.7).
@@ -964,69 +987,76 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nhẹ, dễ in.
 
 5c. HỒ SƠ THỬA ĐẤT THEO MẪU DGN (Kết xuất → Hồ sơ thửa đất theo mẫu…, nút trên thanh công cụ)
-   Bảng đứng bên cạnh bản vẽ. Hồ sơ vẽ thẳng lên bản đồ đang mở rồi lưu ra tệp DGN riêng để in.
-   - MẪU HỒ SƠ: Tệp mẫu (.dgn) – mẫu phiếu / trích lục / trích đo vẽ ở tỷ lệ 1:100 (1 m trên mẫu = 1 cm trên giấy);
-     Tệp cấu hình (.ini) cùng tên đặt cạnh tệp mẫu thì tự chọn. Tệp nền lưu hồ sơ: tệp DGN trống làm nền khi lưu hồ
-     sơ ra tệp riêng (để trống: dùng bản sao trống của chính bản đồ đang mở – cùng đơn vị, cùng level). Thư mục sơ đồ
-     hình thể: nơi lưu sơ đồ hình thể (DGN, ảnh). Mở bằng Kết xuất → Phiếu đo đạc / Trích lục / Trích đo (mẫu DGN)
-     thì bảng nhớ riêng tệp mẫu, tệp cấu hình đã chọn cho từng loại.
-   - Trong tệp mẫu: khung trang in (level LevelKhung1, LevelKhung2 trong cấu hình – thường 61, 62), khung sơ đồ thửa
-     đất (LevelKhungSoDoHinhThe – thường 24; mẫu trích đo không có khung này thì dùng vùng XMin…YMax trong cấu hình
+   Bảng đứng bên cạnh bản vẽ, xếp theo trình tự công việc (từ trên xuống): Mẫu hồ sơ và thông số → Tỷ lệ sơ đồ thửa đất →
+   Thửa đất lập hồ sơ → Hồ sơ đã lập trên bản đồ → Lớp hiển thị → Xuất kết quả → Lập cho nhiều thửa. Hồ sơ vẽ thẳng lên
+   bản đồ đang mở rồi lưu ra tệp DGN riêng để in. Bảng co giãn được: nút tự xếp 1–3 cột theo bề rộng bảng, chữ dài tự
+   xuống dòng, không bị cắt; bảng nhớ vị trí, cỡ lần trước. Rê chuột lên nút để xem giải thích.
+   - MẪU HỒ SƠ VÀ THÔNG SỐ: Mẫu hồ sơ (.dgn) – mẫu phiếu / trích lục / trích đo vẽ ở tỷ lệ 1:100 (1 m trên mẫu = 1 cm trên
+     giấy); Thông số mẫu (.ini) cùng tên đặt cạnh tệp mẫu thì tự chọn. Tệp nền khi lưu: tệp DGN trống làm nền khi lưu hồ sơ
+     ra tệp riêng (để trống: dùng bản sao trống của chính bản đồ đang mở – cùng đơn vị, cùng level). Nơi lưu sơ đồ GCN:
+     thư mục lưu sơ đồ thửa đất in Giấy chứng nhận (DGN, ảnh). Mở bằng Kết xuất → Phiếu đo đạc / Trích lục / Trích đo (mẫu
+     DGN) thì bảng nhớ riêng mẫu, thông số đã chọn cho từng loại. Nội dung sơ đồ thửa…: chọn nội dung vẽ trên sơ đồ (cạnh,
+     râu thửa, mốc, số hiệu đỉnh, nhãn thửa, số thửa liền kề, chiều dài cạnh, giao thông – thuỷ hệ, lấy cả ranh trong
+     khung) và khung sơ đồ in GCN (cm) – ghi vào mục [SoDoHinhThe] của tệp thông số. Đọc thông tin từ nhãn…: thửa chưa có
+     trong tệp thuộc tính thì lấy số thửa, loại đất, chủ, địa chỉ… từ khối chữ nhãn thông tin trong thửa (level, số dòng
+     từng trường – lưu vào tệp thông số).
+   - Trong tệp mẫu: khung trang in (level LevelKhung1, LevelKhung2 trong tệp thông số – thường 61, 62), khung sơ đồ thửa
+     đất (LevelKhungSoDoHinhThe – thường 24; mẫu trích đo không có khung này thì dùng vùng XMin…YMax trong tệp thông số
      hoặc khung trong), chữ nội dung (LevelNoiDung – thường 56) ghi tên trường: soHieuThua, toBanDo, dienTich, mdsd,
      mucDichChiTiet, hinhThucSuDung, diaChiThua, diaChiThuaXHT, chuSuDung, namSinh, diaChiChu, diaChiChuXHT, gcn,
      tenXa, tyLe, soThua1…/dienTich1…/mdsd1… (thửa tách)… – tên trường đứng một mình hoặc nằm trong câu ("tenXa, ngày
      ..... tháng ..... năm ......"). Bảng toạ độ: mỗi dòng ghi tt (số hiệu đỉnh), tamy (X – toạ độ Bắc), tamx (Y – toạ
-     độ Đông), chữ cd giữa hai dòng là chiều dài cạnh (có thể thêm đuôi kq: ttkq, tamykq…). Nút "Xem mẫu tệp thông
-     tin" liệt kê đủ các trường và giá trị theo thửa đang chọn.
-   - TỶ LỆ SƠ ĐỒ: Tỷ lệ vừa khung (thửa chiếm khoảng 2/3 khung sơ đồ) · Tỷ lệ chuẩn (100, 200, 250, 500, 1000…, lấy
-     tỷ lệ chuẩn nhỏ nhất vừa khung) · Theo tỷ lệ 1/… (ô bên cạnh, lấy theo [TyLe] của cấu hình khi chọn tệp cấu hình).
-     Lấy sơ đồ nguyên khung: vẽ mọi ranh thửa, nhãn các thửa trong khung (như mảnh trích đo); bỏ chọn (nên dùng): chỉ
-     thửa lập hồ sơ – cạnh, mốc, số hiệu đỉnh, râu thửa, số thửa liền kề, nhãn thửa.
-   - CHỌN THỬA → VẼ HỒ SƠ THỬA ĐẤT: chạm thửa trên bản đồ; bấm Vẽ hồ sơ thửa đất: cả trang mẫu (chữ mẫu, bảng, khung)
-     hiện ở đúng tỷ lệ sơ đồ và đi theo con trỏ, tâm khung sơ đồ thửa đất (Level 24) nằm tại con trỏ, bản đồ vẫn hiện bên
-     dưới – di chuyển cho khung sơ đồ ôm thửa rồi bấm chuột trái: công cụ mới lấy nội dung thửa, điền mẫu, vẽ sơ đồ, xong
-     tự tắt lớp bản đồ (chỉ còn hồ sơ). Chuột phải: đặt khung sơ đồ giữa thửa. Lần đầu dùng một mẫu trong phiên làm việc
-     công cụ chuẩn bị trang xem trước vài giây. Lần vẽ đầu trên mỗi bản đồ, nếu các level hồ sơ đã có phần tử khác thì
+     độ Đông), chữ cd giữa hai dòng là chiều dài cạnh (có thể thêm đuôi kq: ttkq, tamykq…). Nút "Trường thông tin
+     của mẫu…" liệt kê đủ các trường và giá trị theo thửa đang chọn.
+   - TỶ LỆ SƠ ĐỒ THỬA ĐẤT: Vừa khung sơ đồ (thửa chiếm khoảng 2/3 khung sơ đồ) · Tỷ lệ chuẩn gần nhất (100, 200, 250, 500,
+     1000…, lấy tỷ lệ chuẩn nhỏ nhất vừa khung) · Cố định 1:… (chọn tỷ lệ trong ô bên cạnh là tự chuyển sang cách này; khi
+     chọn tệp thông số, ô lấy theo [TyLe] của tệp). Vẽ toàn bộ các thửa trong khung sơ đồ: vẽ mọi ranh thửa, nhãn các thửa
+     trong khung (như mảnh trích đo); bỏ chọn (nên dùng): chỉ thửa lập hồ sơ – cạnh, mốc, số hiệu đỉnh, râu thửa, số thửa
+     liền kề, nhãn thửa.
+   - THỬA ĐẤT LẬP HỒ SƠ: bấm Chọn thửa trên bản đồ rồi chạm thửa; bấm Lập hồ sơ thửa đất: các lớp hồ sơ (ô Lớp trang mẫu,
+     Lớp sơ đồ thửa) tự hiện, cả trang mẫu (chữ mẫu, bảng, khung) hiện ở đúng tỷ lệ sơ đồ và đi theo con trỏ, tâm khung sơ
+     đồ thửa đất (Level 24) nằm tại con trỏ, bản đồ vẫn hiện bên dưới – di chuyển cho khung sơ đồ ôm thửa rồi bấm chuột
+     trái: công cụ mới lấy nội dung thửa, điền mẫu, vẽ sơ đồ, xong tự ẩn bản đồ (chỉ còn hồ sơ). Chuột phải: đặt khung sơ đồ giữa thửa. Lần đầu dùng một mẫu trong phiên làm việc
+     công cụ chuẩn bị trang xem trước vài giây. Lần lập đầu trên mỗi bản đồ, nếu các level hồ sơ đã có phần tử khác thì
      công cụ báo trước. Cả tờ hồ sơ được phóng theo tỷ lệ sơ đồ (in vùng khung trang ở tỷ lệ 1:N là đúng khổ giấy của
      mẫu), sơ đồ thửa vẽ đúng toạ độ thật: cạnh thửa trên level CanhThua (37); râu, mốc đỉnh (chấm tròn tô đặc), số hiệu
-     đỉnh, nhãn thửa, số thửa liền kề trên level RauThua (38) khi cấu hình có [Levels] ChuyenLevel=True (phiếu đo đạc
-     chỉnh lý, trích lục) – không vẽ lên level nhãn của bản đồ (6, 7, 3) nên tắt lớp bản đồ là ẩn hết nhãn bản đồ;
-     chiều dài cạnh trên level NhanChieuDaiCanhThua (30). Cấu hình không có ChuyenLevel thì vẽ theo level từng mục.
+     đỉnh, nhãn thửa, số thửa liền kề trên level RauThua (38) khi tệp thông số có [Levels] ChuyenLevel=True (phiếu đo đạc
+     chỉnh lý, trích lục) – không vẽ lên level nhãn của bản đồ (6, 7, 3) nên ẩn bản đồ là ẩn hết nhãn bản đồ;
+     chiều dài cạnh trên level NhanChieuDaiCanhThua (30). Tệp thông số không có ChuyenLevel thì vẽ theo level từng mục.
      Level trùng level ranh / level nhãn của bản đồ (Thiết lập) thì sơ đồ tự vẽ sang level khác để không trùng ranh.
      Đỉnh thửa đánh số theo chiều kim đồng hồ từ đỉnh Tây Bắc; giữ đỉnh gãy và đỉnh có ranh thửa khác đi tới, bỏ điểm
      thẳng hàng. Bảng toạ độ điền bảng trang 1, dài hơn thì điền tiếp các bảng trang 2 (dòng đầu bảng sau nhắc lại
      đỉnh cuối bảng trước để đủ chiều dài cạnh). Chữ dài vượt mép trang tự thu hẹp bề rộng.
-   - VẼ HỒ SƠ ĐÃ TÁCH THỬA: chạm lần lượt các thửa sau tách (thửa đầu là thửa chính), chuột phải để vẽ – sơ đồ có mọi
+   - LẬP HỒ SƠ TÁCH THỬA: chạm lần lượt các thửa sau tách (thửa đầu là thửa chính), chuột phải để lập – sơ đồ có mọi
      thửa, bảng toạ độ từng thửa nối tiếp, các trường soThua1…, dienTich1…, mdsd1… theo thứ tự chạm.
-   - VẼ HỒ SƠ VÙNG QUY HOẠCH: như vẽ hồ sơ, thêm đường quy hoạch (level [QuyHoach] của cấu hình) cắt trong khung sơ đồ.
-   - CHÈN THÊM ĐỈNH THỬA: chạm các điểm trên cạnh thửa (cách cạnh không quá 1 m) để thêm đỉnh vào bảng toạ độ, chuột phải
-     xong rồi vẽ lại hồ sơ. LẤY ĐỐI TƯỢNG ĐƯỢC CHỌN (bổ sung sơ đồ cho đủ): sau khi vẽ hồ sơ, bấm Bật lớp bản đồ, chọn các
-     đối tượng cần đưa vào sơ đồ (ranh cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn
-     của chương trình bản vẽ rồi bấm: đối tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét,
-     kiểu đường), phần vượt khung cắt theo khung; xoá cùng hồ sơ, lưu cùng tệp hồ sơ. Bấm Tắt lớp bản đồ để xem hồ sơ.
-     Chưa vẽ hồ sơ (đối tượng không nằm trong khung sơ đồ nào): vùng / đường khép kín đang chọn làm thửa lập hồ sơ.
-   - LEVEL HỒ SƠ / LEVEL SƠ ĐỒ (mặc định theo cấu hình, ví dụ 24,56,60,61,62 và 37,38,30): nút Xoá xoá phần tử mẫu /
-     phần tử sơ đồ của các hồ sơ công cụ đã vẽ trên bản đồ (công cụ ghi sổ từng phần tử đã vẽ, không đụng phần tử khác
-     trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu tệp hồ sơ. Tắt lớp bản đồ: ẩn mọi lớp bản đồ trong các
-     khung nhìn, chỉ còn các lớp ở ô Level hồ sơ và Level sơ đồ (tự làm sau khi vẽ hồ sơ); Bật lớp bản đồ: hiện lại
-     (tự làm khi bấm Chọn thửa, Vẽ hồ sơ thửa đất); Tắt lớp hồ sơ / Bật lớp hồ sơ. Bật / tắt theo từng khung nhìn như
-     hộp Level Display (View Display) nên vẫn bật / tắt được lớp bằng tay trong hộp đó; lớp bị khoá ẩn do bản trước
-     2026.12.05.5 tắt chung (Global Display) thì bấm Bật lớp bản đồ một lần để mở lại.
-   - LƯU TỆP HỒ SƠ: lưu hồ sơ vừa vẽ (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, tên gợi ý <tờ>-<thửa>.dgn.
-     XUẤT HỒ SƠ THEO MẪU: vẽ hồ sơ tại thửa, lưu ra tệp rồi xoá khỏi bản đồ trong một bước. Danh sách hồ sơ đã vẽ: phóng
-     tới, xoá từng hồ sơ.
-   - XUẤT HỒ SƠ ĐỒNG LOẠT: Từ thửa – Đến thửa (số thửa) hoặc Theo danh sách (12, 15, 20-25); Nội dung: Hồ sơ theo mẫu
-     (tích "Xuất tệp riêng" – mỗi thửa một tệp <tờ>-<thửa>.dgn; bỏ tích – vẽ lên bản đồ tại vị trí từng thửa), Sơ đồ hình
-     thể (DGN) hoặc Sơ đồ sang tệp ảnh (PNG) vào thư mục sơ đồ hình thể. Bấm Xuất lần nữa để dừng.
-   - SƠ ĐỒ HÌNH THỂ (in Giấy chứng nhận): Cấu hình sơ đồ hình thể sửa mục [SoDoHinhThe] của cấu hình: khung (cm), vẽ
-     cạnh, râu, mốc, số hiệu đỉnh, nhãn thửa, số thửa liền kề, chiều dài cạnh, giao thông – thuỷ hệ, lấy cả ranh trong
-     khung. Xuất sơ đồ hình thể: tệp DGN có khung trên level khung sơ đồ hình thể; Xuất sơ đồ sang tệp ảnh: PNG 300 dpi
-     đúng khổ khung (không viền) để chèn vào phần mềm in Giấy chứng nhận.
-   - THAM CHIẾU BẢN ĐỒ: chọn bản đồ khác (bản đồ cũ, bản đồ 299…) để tham chiếu trùng toạ độ, đối chiếu ranh giới; chọn
-     lại tệp đó để bỏ tham chiếu. ÁNH XẠ NHÃN TRÊN BẢN ĐỒ: thửa chưa có trong tệp thuộc tính thì lấy số thửa, loại đất,
-     chủ, địa chỉ… từ khối chữ nhãn thông tin trong thửa (level, số dòng từng trường – lưu vào cấu hình). CẮT SƠ ĐỒ VỊ
-     TRÍ: mẫu có khung sơ đồ vị trí (LevelKhungViTri) thì vẽ ranh các thửa quanh thửa thu nhỏ vào khung. ĐỒNG BỘ HÌNH
-     THỂ: vẽ lại hồ sơ vừa vẽ theo hình thửa hiện tại (giữ vị trí, tỷ lệ).
+   - LẬP HỒ SƠ KÈM QUY HOẠCH: như lập hồ sơ, thêm đường quy hoạch (level [QuyHoach] của tệp thông số) cắt trong khung sơ đồ.
+   - BỔ SUNG ĐỈNH TRÊN CẠNH: chạm các điểm trên cạnh thửa (cách cạnh không quá 1 m) để thêm đỉnh vào bảng toạ độ, chuột
+     phải xong rồi lập lại hồ sơ.
+   - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ: THÊM ĐỐI TƯỢNG VÀO SƠ ĐỒ (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn
+     các đối tượng cần đưa vào sơ đồ (ranh cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn
+     của chương trình bản vẽ rồi bấm: đối tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu
+     đường), phần vượt khung cắt theo khung; xoá cùng hồ sơ, lưu cùng tệp hồ sơ. Bấm Ẩn bản đồ để xem hồ sơ. Chưa lập hồ
+     sơ (đối tượng không nằm trong khung sơ đồ nào): vùng / đường khép kín đang chọn làm thửa lập hồ sơ. THÊM SƠ ĐỒ VỊ
+     TRÍ: mẫu có khung sơ đồ vị trí (LevelKhungViTri) thì vẽ ranh các thửa quanh thửa thu nhỏ vào khung. CẬP NHẬT THEO
+     BẢN ĐỒ: vẽ lại hồ sơ vừa lập theo hình thửa hiện tại (giữ vị trí, tỷ lệ). DANH SÁCH HỒ SƠ ĐÃ LẬP: phóng tới, xoá
+     từng hồ sơ.
+   - LỚP HIỂN THỊ: ô Lớp trang mẫu / Lớp sơ đồ thửa (mặc định theo tệp thông số, ví dụ 24,56,60,61,62 và 37,38,30) – các lớp
+     này luôn hiện khi lập hồ sơ; nút Xoá xoá phần tử mẫu / phần tử sơ đồ của các hồ sơ công cụ đã lập trên bản đồ (công cụ
+     ghi sổ từng phần tử đã vẽ, không đụng phần tử khác trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu hồ sơ đã
+     lập. Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ đang mở: Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp
+     bản đồ – mở lại chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện
+     lại đúng các lớp đã nhớ – lớp bạn đã tắt vẫn tắt, không bật thêm lớp nào (tự làm khi bấm Chọn thửa trên bản đồ, Lập
+     hồ sơ thửa đất); bản đồ bị ẩn từ bản trước 2026.12.05.7 (chưa nhớ) thì Hiện bản đồ bật các lớp có đối tượng. Ẩn hồ
+     sơ / Hiện hồ sơ: ẩn / hiện các lớp hồ sơ. Bật / tắt theo từng khung nhìn như hộp Level Display (View Display) nên vẫn
+     bật / tắt được lớp bằng tay trong hộp đó. GẮN BẢN ĐỒ ĐỐI CHIẾU…: chọn bản đồ khác (bản đồ cũ, bản đồ 299…) để tham
+     chiếu trùng toạ độ, đối chiếu ranh giới; chọn lại tệp đó để bỏ.
+   - XUẤT KẾT QUẢ: Xuất hồ sơ ra tệp…: lập hồ sơ tại thửa, lưu ra tệp rồi xoá khỏi bản đồ trong một bước. Lưu hồ sơ đã
+     lập…: lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, tên gợi ý <tờ>-<thửa>.dgn. Xuất sơ
+     đồ in GCN: tệp DGN có khung trên level khung sơ đồ ([Levels] LevelKhungSoDoHinhThe); Xuất sơ đồ in GCN (ảnh): PNG 300
+     dpi đúng khổ khung (không viền) để chèn vào phần mềm in Giấy chứng nhận. Tên tệp <tờ>-<thửa>, lưu vào Nơi lưu sơ đồ GCN.
+   - LẬP CHO NHIỀU THỬA: Từ thửa số … đến … (số thửa) hoặc Danh sách (12, 15, 20-25); Kết quả: Hồ sơ thửa đất (tích "Mỗi
+     thửa một tệp riêng" – mỗi thửa một tệp <tờ>-<thửa>.dgn; bỏ tích – vẽ lên bản đồ tại vị trí từng thửa), Sơ đồ in Giấy
+     chứng nhận (DGN) hoặc (ảnh PNG) vào Nơi lưu sơ đồ GCN. Bấm Thực hiện; bấm lần nữa (nút Dừng) để dừng.
    - An toàn: công cụ chỉ chép cả phần tử của mẫu (ô, khối chữ giữ nguyên, không sửa thành phần bên trong), đổi chữ của
      chữ rời. Nếu chương trình bản vẽ dừng giữa lúc vẽ hồ sơ, lần sau công cụ tự đổi sang cách chép thứ hai và ghi
      nhật ký vào log.txt (gửi bằng Hệ thống → Báo lỗi cần sửa).

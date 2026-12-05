@@ -1,13 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.6",
+  "phienban": "2026.12.05.7",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.6.exe",
-  "kichthuoc": 2136768,
-  "sha256": "577b4c6a34a21c26d44830b0babe8ba5e45c886e2b40ef8ee404e2444bd27f7c",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.7.exe",
+  "kichthuoc": 2140389,
+  "sha256": "98b43eac5714154f1367d29afee74cad48ef34c54e339ad03c00641be357edb8",
   "thaydoi": [
-    "Sửa lỗi sơ đồ hồ sơ không có đối tượng trên Level 37, 38, 30 khi mở bản đồ khác trong cùng phiên làm việc (công cụ dùng nhầm level của tệp mở trước – báo Bad modelRef).",
-    "Cạnh thửa của sơ đồ vẽ đủ: mỗi cạnh một đường thẳng trên Level 37 như cách quen dùng (trước đây đường nhiều đỉnh bị mất, chỉ còn mốc, số hiệu đỉnh, râu).",
-    "Giữ các điểm mới của bản 2026.12.05.5: xem trước cả trang mẫu khi đặt hồ sơ, sơ đồ trên Level 37/38/30, mốc tô đặc, bật / tắt lớp theo khung nhìn (hết khoá ẩn), lấy đối tượng được chọn vào sơ đồ."
+    "Hồ sơ thửa đất theo mẫu: các lớp hồ sơ (lớp trang mẫu, lớp sơ đồ thửa) luôn hiện khi lập hồ sơ, cả lúc xem trước trang mẫu.",
+    "Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ đang mở: vẽ xong bản đồ tự ẩn và được nhớ; Hiện bản đồ bật lại đúng các lớp đó, không bật thêm lớp nào.",
+    "Bảng hồ sơ xếp lại theo trình tự công việc, nút tự xếp 1–3 cột theo bề rộng bảng, chữ không bị cắt; bảng nhớ vị trí, cỡ lần trước.",
+    "Tên nút đặt lại theo nghiệp vụ địa chính: Lập hồ sơ thửa đất, Hiện / Ẩn bản đồ, Thêm đối tượng vào sơ đồ, Xuất sơ đồ in GCN… (xem Hướng dẫn mục 0).",
+    "Giữ sửa lỗi của bản 2026.12.05.6: sơ đồ hồ sơ vẽ đủ trên Level 37, 38, 30 khi mở bản đồ khác trong cùng phiên làm việc."
   ]
 }
