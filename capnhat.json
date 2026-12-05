@@ -1,12 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.13",
+  "phienban": "2026.12.05.14",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.13.exe",
-  "kichthuoc": 2166103,
-  "sha256": "36875955505af722835f3b449395a80754fece04f68b122a4647171e39d2fe1a",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.14.exe",
+  "kichthuoc": 2166234,
+  "sha256": "8c4cf452ef9e24333503b365d71d4defeadbf5b5ee3b4f21d004bf9e904ff8e7",
   "thaydoi": [
-    "Tiêu đề các mục chính trong mọi hộp thoại luôn màu xanh như trước (không đổi theo màu chủ đề thanh ứng dụng).",
-    "Giữ các điểm mới của bản 2026.12.05.12: bảng Hồ sơ thửa đất theo mẫu hẹp lại, bỏ 9 nút thừa, hồ sơ tách thửa theo mẫu (Chọn thửa chạm nhiều thửa), nhãn ngắn."
+    "Bảng Hồ sơ thửa đất theo mẫu: thanh tiêu đề chỉ còn nút đóng nên tên bảng hiện đủ, không bị cắt.",
+    "Giữ các điểm mới của bản 2026.12.05.13 (tiêu đề các mục chính trong hộp thoại luôn màu xanh) và 2026.12.05.12 (bảng hồ sơ hẹp lại, bỏ 9 nút thừa, hồ sơ tách thửa theo mẫu)."
   ]
 }

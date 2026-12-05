@@ -1,8 +1,13 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.13) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.14) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.13) – Tiêu đề các mục chính trong hộp thoại luôn màu xanh
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.14) – Thanh tiêu đề bảng hồ sơ không bị cắt chữ
+   - Bảng Hồ sơ thửa đất theo mẫu (bảng hẹp) chỉ còn nút đóng ở thanh tiêu đề (bỏ nút thu nhỏ, phóng to) nên tên bảng hiện
+     đủ, không còn "Hồ sơ thửa đất ...".
+   - Giữ mọi điểm mới của bản 2026.12.05.13, 2026.12.05.12 (mục dưới).
+
+0--------------------------------. BẢN 2026.12.05.13 – Tiêu đề các mục chính trong hộp thoại luôn màu xanh
    - Tiêu đề nhóm (các mục chính) trong mọi hộp thoại – chữ, vạch, nền thanh tiêu đề, viền, đầu bảng – luôn màu xanh ngọc
      của công cụ, không đổi theo màu chủ đề thanh ứng dụng (màu chủ đề chỉ đổi thanh menu, thanh công cụ, thanh trạng thái).
    - Giữ mọi điểm mới của bản 2026.12.05.12 (mục dưới).
