@@ -1,15 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.11",
+  "phienban": "2026.12.05.12",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.11.exe",
-  "kichthuoc": 2165905,
-  "sha256": "bef0def86b67f202ad2390ddec21ecbd86449a9f24acec450d8a75f27c2d9e61",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.12.exe",
+  "kichthuoc": 2166433,
+  "sha256": "b4a1ebb14023d65ceb60f472fa35ace4a165c7b6dd9ad6cb0e426b910b743021",
   "thaydoi": [
-    "Bảng các thửa đất chỉnh lý: Đưa vào bảng chỉnh lý giữ đủ các thửa mới chưa có số (trước đây gộp thành một dòng).",
-    "Thông tin tờ bản đồ: phần số thửa, số bỏ trống hiện đủ, không bị cắt dòng cuối (danh sách rất dài thì cuộn trong ô).",
-    "Xuất toạ độ đỉnh thửa: hộp thoại mở ra cao vừa nội dung, không phải cuộn.",
-    "Tìm vị trí theo toạ độ: dán nhiều điểm chép từ trang web, tin nhắn – mỗi điểm hiện một dòng.",
-    "Giữ các điểm mới của bản 2026.12.05.10: bảng Hồ sơ thửa đất dọc gọn không cuộn, sơ đồ ILIS (level 10/13/2/4, nhãn là cell), menu Chỉnh lý, xuất toạ độ CSV/KML."
+    "Bảng Hồ sơ thửa đất theo mẫu hẹp lại: mở ra rộng vừa đúng hàng cần rộng nhất, không cắt chữ, không cuộn; kéo rộng thì ô giãn theo.",
+    "Bỏ 9 nút: Nội dung sơ đồ, Đọc nhãn thửa, Trường thông tin, Hồ sơ tách thửa, Sơ đồ vị trí, Bổ sung đỉnh, Cập nhật theo bản đồ, Danh sách hồ sơ, Bản đồ đối chiếu.",
+    "Hồ sơ tách thửa theo mẫu: mẫu có nhiều thửa (soThua2, dienTich2… như trích đo) thì Chọn thửa cho chạm nhiều thửa, chuột phải để xong rồi Lập hồ sơ.",
+    "Nhãn ngắn (Mẫu hồ sơ, Thông số, Tệp nền, Thư mục ILIS, Tỷ lệ, Trang mẫu, Sơ đồ thửa); ô đường dẫn hiện tên tệp, rê chuột thấy đủ đường dẫn.",
+    "Nội dung sơ đồ, đọc nhãn thửa: sửa trong tệp thông số (.ini) của mẫu – mục [SoDoHinhThe], [ThongTinNhan] (xem Hướng dẫn, mục 0).",
+    "Giữ các điểm mới của bản 2026.12.05.11: bảng chỉnh lý giữ đủ thửa chưa có số, thông tin tờ không cắt chữ, xuất toạ độ cao vừa nội dung."
   ]
 }
