@@ -1,16 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.12",
+  "phienban": "2026.12.05.13",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.12.exe",
-  "kichthuoc": 2166433,
-  "sha256": "b4a1ebb14023d65ceb60f472fa35ace4a165c7b6dd9ad6cb0e426b910b743021",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.13.exe",
+  "kichthuoc": 2166103,
+  "sha256": "36875955505af722835f3b449395a80754fece04f68b122a4647171e39d2fe1a",
   "thaydoi": [
-    "Bảng Hồ sơ thửa đất theo mẫu hẹp lại: mở ra rộng vừa đúng hàng cần rộng nhất, không cắt chữ, không cuộn; kéo rộng thì ô giãn theo.",
-    "Bỏ 9 nút: Nội dung sơ đồ, Đọc nhãn thửa, Trường thông tin, Hồ sơ tách thửa, Sơ đồ vị trí, Bổ sung đỉnh, Cập nhật theo bản đồ, Danh sách hồ sơ, Bản đồ đối chiếu.",
-    "Hồ sơ tách thửa theo mẫu: mẫu có nhiều thửa (soThua2, dienTich2… như trích đo) thì Chọn thửa cho chạm nhiều thửa, chuột phải để xong rồi Lập hồ sơ.",
-    "Nhãn ngắn (Mẫu hồ sơ, Thông số, Tệp nền, Thư mục ILIS, Tỷ lệ, Trang mẫu, Sơ đồ thửa); ô đường dẫn hiện tên tệp, rê chuột thấy đủ đường dẫn.",
-    "Nội dung sơ đồ, đọc nhãn thửa: sửa trong tệp thông số (.ini) của mẫu – mục [SoDoHinhThe], [ThongTinNhan] (xem Hướng dẫn, mục 0).",
-    "Giữ các điểm mới của bản 2026.12.05.11: bảng chỉnh lý giữ đủ thửa chưa có số, thông tin tờ không cắt chữ, xuất toạ độ cao vừa nội dung."
+    "Tiêu đề các mục chính trong mọi hộp thoại luôn màu xanh như trước (không đổi theo màu chủ đề thanh ứng dụng).",
+    "Giữ các điểm mới của bản 2026.12.05.12: bảng Hồ sơ thửa đất theo mẫu hẹp lại, bỏ 9 nút thừa, hồ sơ tách thửa theo mẫu (Chọn thửa chạm nhiều thửa), nhãn ngắn."
   ]
 }
