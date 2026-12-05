@@ -1,14 +1,17 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.4",
+  "phienban": "2026.12.05.5",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.4.exe",
-  "kichthuoc": 2130273,
-  "sha256": "c2d0bd3492e9f4f6f1a69bfa1f79647a078f5a79f402fbd616718edfd2ed8e3e",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.5.exe",
+  "kichthuoc": 2136000,
+  "sha256": "56b98da71e40ae042f446fbf0210aea51638a04ddd63974f4eaf5541985d0ab2",
   "thaydoi": [
-    "Bảng thông tin thuộc tính: sửa lỗi hiện hộp báo lỗi \"rowIndex\" khi gõ vào ô lọc (vd số thửa) rồi bấm vào một dòng.",
-    "Sửa lỗi đọc mã phần tử của bản vẽ (luôn ra 0) làm hỏng ngầm nhiều chức năng: bảng thuộc tính nay theo đúng thửa mỗi lần chọn nhãn / thửa trên bản đồ (trước chỉ theo lần chọn đầu); tách, hợp thửa, cắt ranh ghi được liên kết thửa – đường ranh vào tệp thuộc tính; vẽ nhãn sau tách, hợp thửa tìm thêm được ô nhãn cũ của thửa gốc, mỗi ô nhãn chỉ xử lý một lần.",
-    "Gộp CSDL bản đồ toàn xã: sửa lỗi các tờ sau tờ đầu không chép được phần tử nào (báo \"Could not convert argument 0 for call to CopyElement\"), nên thuộc tính các tờ đó cũng không nối được với bản đồ gộp.",
-    "Giữ các điểm mới của bản 2026.12.05.3: hồ sơ thửa đất theo mẫu ghi sổ đúng, tỷ lệ sơ đồ đúng với mẫu vẽ theo đơn vị khác cm; bản 2026.12.05.2: sửa lỗi CopyElement khi vẽ hồ sơ."
+    "Vẽ hồ sơ thửa đất: cả trang mẫu hiện và đi theo con trỏ (tâm khung sơ đồ Level 24 tại con trỏ, bản đồ vẫn hiện bên dưới); bấm chuột trái mới lấy nội dung, vẽ hồ sơ; vẽ xong tự tắt lớp bản đồ.",
+    "Sơ đồ đúng level như cách quen dùng: cạnh thửa Level 37; râu, mốc, số hiệu đỉnh, nhãn thửa, số thửa liền kề Level 38; chiều dài cạnh Level 30 – không vẽ lên level nhãn của bản đồ nên tắt lớp bản đồ là sơ đồ sạch.",
+    "Mốc đỉnh thửa là chấm tròn tô đặc.",
+    "Bật / tắt lớp bản đồ, lớp hồ sơ theo từng khung nhìn: sửa lỗi các lớp bị khoá ẩn trong hộp Level Display sau khi dùng công cụ (bấm Bật lớp bản đồ một lần để mở lại).",
+    "Lấy đối tượng được chọn: chép các đối tượng đang chọn (ranh cũ, mương, đường, ghi chú…) vào sơ đồ của hồ sơ vừa vẽ, giữ màu nét, cắt theo khung sơ đồ.",
+    "Bỏ chọn \"Lấy sơ đồ nguyên khung\" một lần khi cập nhật (sơ đồ chỉ có thửa lập hồ sơ).",
+    "Giữ các điểm mới của bản 2026.12.05.4: bảng thuộc tính hết lỗi rowIndex, đọc đúng mã phần tử bản vẽ, Gộp CSDL toàn xã chép được mọi tờ."
   ]
 }
