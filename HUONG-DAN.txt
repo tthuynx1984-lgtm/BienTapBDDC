@@ -1,8 +1,20 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.3) – Hồ sơ thửa đất theo mẫu: ghi sổ hồ sơ đã vẽ, tỷ lệ sơ đồ đúng với mọi đơn vị mẫu
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.4) – Bảng thuộc tính, mã phần tử bản vẽ, Gộp CSDL toàn xã
+   - Bảng thông tin thuộc tính: sửa lỗi hiện hộp báo lỗi "rowIndex" (Specified argument was out of the range of valid
+     values) khi gõ vào ô lọc dưới tên cột – vd số thửa – rồi bấm vào một dòng.
+   - Sửa lỗi đọc mã phần tử của bản vẽ: trên máy dùng mã luôn đọc ra 0 nên nhiều chức năng hỏng ngầm, nay chạy đúng:
+     · Bảng thông tin thuộc tính theo đúng thửa mỗi lần chọn nhãn / thửa trên bản đồ (trước chỉ theo lần chọn đầu tiên).
+     · Tách thửa, hợp thửa, cắt ranh tại giao điểm ghi được liên kết thửa – đường ranh (bảng ThuaDatTopo) vào tệp thuộc
+       tính. Thửa đã tách, hợp bằng các bản trước có thể thiếu liên kết này – tạo lại liên kết đường ranh (topology) cho tờ đó.
+     · Vẽ nhãn sau tách, hợp thửa tìm thêm được ô nhãn cũ của thửa gốc; mỗi ô nhãn cũ chỉ chuyển lớp / xoá một lần.
+     · Gộp bản đồ nối được thuộc tính (liên kết đường ranh) của các tờ sau với bản đồ gộp.
+   - Gộp CSDL bản đồ toàn xã: sửa lỗi các tờ sau tờ đầu không chép được phần tử nào (báo "Could not convert argument 0 for
+     call to CopyElement") – cùng kiểu lỗi đã sửa ở hồ sơ thửa đất bản 2026.12.05.2.
+
+0----------------------. BẢN 2026.12.05.3 – Hồ sơ thửa đất theo mẫu: ghi sổ hồ sơ đã vẽ, tỷ lệ sơ đồ đúng với mọi đơn vị mẫu
    - Sửa lỗi vẽ xong báo "0 phần tử": công cụ không đọc được mã các phần tử vừa vẽ nên không ghi sổ hồ sơ – không lưu
      được tệp hồ sơ, không xoá hay vẽ lại được hồ sơ đó. Nay đọc mã phần tử đúng kiểu của thư viện bản vẽ.
    - Sửa tỷ lệ sơ đồ lớn gấp 10 lần (vd 1:3405 thay vì khoảng 1:345) với mẫu vẽ theo đơn vị khác cm (như mẫu

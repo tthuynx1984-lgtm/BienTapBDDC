@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.3",
+  "phienban": "2026.12.05.4",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.3.exe",
-  "kichthuoc": 2130093,
-  "sha256": "ce8015612fd219573b2df41f9cb8bca589450a1c479b4978dcad765c092a046f",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.4.exe",
+  "kichthuoc": 2130273,
+  "sha256": "c2d0bd3492e9f4f6f1a69bfa1f79647a078f5a79f402fbd616718edfd2ed8e3e",
   "thaydoi": [
-    "Vẽ hồ sơ thửa đất theo mẫu: sửa lỗi vẽ xong báo \"0 phần tử\" – công cụ không đọc được mã các phần tử vừa vẽ nên không ghi sổ hồ sơ (không lưu tệp hồ sơ, không xoá hay vẽ lại được); nay đọc mã đúng kiểu của thư viện bản vẽ.",
-    "Sửa tỷ lệ sơ đồ lớn gấp 10 lần (vd 1:3405 thay vì khoảng 1:345) với mẫu vẽ theo đơn vị khác cm như mẫu KetQuaChinhLy: công cụ tự suy đơn vị của tệp mẫu từ khổ trang in, nên số tỷ lệ in trên hồ sơ, cỡ chữ, mốc đỉnh, khoảng cách nhãn trong sơ đồ đúng theo cấu hình.",
-    "Giữ điểm mới của bản 2026.12.05.2: sửa lỗi \"Could not convert argument 0 for call to CopyElement\" khi bấm \"Vẽ hồ sơ thửa đất\"."
+    "Bảng thông tin thuộc tính: sửa lỗi hiện hộp báo lỗi \"rowIndex\" khi gõ vào ô lọc (vd số thửa) rồi bấm vào một dòng.",
+    "Sửa lỗi đọc mã phần tử của bản vẽ (luôn ra 0) làm hỏng ngầm nhiều chức năng: bảng thuộc tính nay theo đúng thửa mỗi lần chọn nhãn / thửa trên bản đồ (trước chỉ theo lần chọn đầu); tách, hợp thửa, cắt ranh ghi được liên kết thửa – đường ranh vào tệp thuộc tính; vẽ nhãn sau tách, hợp thửa tìm thêm được ô nhãn cũ của thửa gốc, mỗi ô nhãn chỉ xử lý một lần.",
+    "Gộp CSDL bản đồ toàn xã: sửa lỗi các tờ sau tờ đầu không chép được phần tử nào (báo \"Could not convert argument 0 for call to CopyElement\"), nên thuộc tính các tờ đó cũng không nối được với bản đồ gộp.",
+    "Giữ các điểm mới của bản 2026.12.05.3: hồ sơ thửa đất theo mẫu ghi sổ đúng, tỷ lệ sơ đồ đúng với mẫu vẽ theo đơn vị khác cm; bản 2026.12.05.2: sửa lỗi CopyElement khi vẽ hồ sơ."
   ]
 }
