@@ -1,14 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.9",
+  "phienban": "2026.12.05.10",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.9.exe",
-  "kichthuoc": 2142497,
-  "sha256": "a98cbd4c81b02a0bbf125dc7f8eb5f96dd6c9cf7300575c154956c28ea692f5c",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.10.exe",
+  "kichthuoc": 2165499,
+  "sha256": "5d9fa467ff70a70978d9d753577971599e71f6be9189926395eee2c9b04ce19c",
   "thaydoi": [
-    "Sơ đồ in Giấy chứng nhận (DGN, ảnh) có bảng chiều dài cạnh như Giấy chứng nhận đang in: sơ đồ bên trái, bảng \"Đỉnh | Chiều dài (m)\" bên phải, mỗi cạnh một dòng 1 - 2, 2 - 3 …",
-    "Bật / tắt bảng ở Nội dung sơ đồ thửa…; cỡ bảng đổi được trong tệp thông số (xem Hướng dẫn mục 0).",
-    "Giữ các điểm mới của bản 2026.12.05.8: lớp hồ sơ đóng băng tự mở băng khi lập hồ sơ; Hiện bản đồ bật lại đúng các lớp đang mở.",
-    "Giữ các điểm mới của bản 2026.12.05.7: bảng hồ sơ xếp theo trình tự công việc, tên nút theo nghiệp vụ (Lập hồ sơ thửa đất, Hiện / Ẩn bản đồ…)."
+    "Bảng Hồ sơ thửa đất theo mẫu gọn thành bảng dọc, hiện hết không cuộn trên màn hình 1366×768: nút vừa chữ, tên ngắn, bỏ nút trùng.",
+    "Xuất một thửa hay nhiều thửa chung nhóm Xuất kết quả (Thửa đang chọn / Số thửa 12, 15, 20-25); Ẩn – Hiện bản đồ một nút; ô tích Vẽ ranh quy hoạch.",
+    "Sơ đồ hình thể đổi tên thành sơ đồ ILIS: ranh thửa level 10, số thửa và gạch ngang level 13, loại đất level 2, diện tích level 4, đúng VN-2000; gạch ngang dài bằng chữ diện tích.",
+    "Nhãn thửa chính và số thửa liền kề trên sơ đồ là cell (N_THUA, N_LIENKE).",
+    "Menu mới Chỉnh lý: Đối chiếu ranh thửa với tệp thuộc tính (tìm thửa biến động), Bảng các thửa đất chỉnh lý, Bảng toạ độ đỉnh thửa trên bản vẽ, Thông tin tờ bản đồ (số thửa mới tiếp theo), Tìm vị trí theo toạ độ (VN-2000, GPS, Google Maps).",
+    "Kết xuất → Toạ độ đỉnh thửa (Excel CSV, Google Earth KML)."
   ]
 }
