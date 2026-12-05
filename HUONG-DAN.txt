@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.2) – Hồ sơ thửa đất theo mẫu: sửa lỗi "Could not convert argument 0 for call to CopyElement"
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.3) – Hồ sơ thửa đất theo mẫu: ghi sổ hồ sơ đã vẽ, tỷ lệ sơ đồ đúng với mọi đơn vị mẫu
+   - Sửa lỗi vẽ xong báo "0 phần tử": công cụ không đọc được mã các phần tử vừa vẽ nên không ghi sổ hồ sơ – không lưu
+     được tệp hồ sơ, không xoá hay vẽ lại được hồ sơ đó. Nay đọc mã phần tử đúng kiểu của thư viện bản vẽ.
+   - Sửa tỷ lệ sơ đồ lớn gấp 10 lần (vd 1:3405 thay vì khoảng 1:345) với mẫu vẽ theo đơn vị khác cm (như mẫu
+     KetQuaChinhLy: trang in rộng khoảng 2,1 đơn vị). Công cụ tự suy số cm giấy ứng với một đơn vị của tệp mẫu từ khổ trang
+     in (Level khung trang, khổ A5…A2), nên số tỷ lệ in trên hồ sơ, cỡ chữ, bán kính mốc đỉnh, khoảng cách nhãn trong sơ đồ
+     (ghi theo cm giấy trong tệp cấu hình .ini) và "Tỷ lệ chuẩn (200, 500, 1000…)" đúng như mong đợi. Mẫu vẽ theo cm giữ nguyên.
+
+0---------------------. BẢN 2026.12.05.2 – Hồ sơ thửa đất theo mẫu: sửa lỗi "Could not convert argument 0 for call to CopyElement"
    - Bấm "Vẽ hồ sơ thửa đất" (Kết xuất → Hồ sơ thửa đất theo mẫu) báo "Could not convert argument 0 for call to
      CopyElement": mẫu đã đọc được (khung sơ đồ thửa đất Level 24 – lỗi "Mẫu không có khung sơ đồ thửa đất" đã hết từ bản
      2026.12.04.3), nhưng lệnh chép phần tử mẫu sang bản vẽ được gọi theo kiểu gọi muộn và bỏ trống một tham số tuỳ chọn,

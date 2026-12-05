@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.2",
+  "phienban": "2026.12.05.3",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.2.exe",
-  "kichthuoc": 2129260,
-  "sha256": "88c1100ebf58bb5c547d7de05e2946efe9722e2661ff1677361f8b8a3dadeefa",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.3.exe",
+  "kichthuoc": 2130093,
+  "sha256": "ce8015612fd219573b2df41f9cb8bca589450a1c479b4978dcad765c092a046f",
   "thaydoi": [
-    "Hồ sơ thửa đất theo mẫu: sửa lỗi \"Could not convert argument 0 for call to CopyElement\" khi bấm \"Vẽ hồ sơ thửa đất\" – mẫu đã đọc được (khung sơ đồ Level 24) nhưng lệnh chép phần tử mẫu sang bản vẽ gọi sai cách, bỏ trống một tham số tuỳ chọn; nay gọi đúng như các lệnh vẽ khác của công cụ.",
-    "Lưu tệp hồ sơ (tệp DGN riêng) và các bước đọc, tìm phần tử của hồ sơ dùng cùng cách gọi mới, tránh gặp lại lỗi trên.",
-    "Giữ các điểm mới của bản 2026.12.05: Hệ thống → Xuất danh sách hàm thư viện bản vẽ (gửi tác giả); bản 2026.12.04.3: sửa lỗi \"Mẫu không có khung sơ đồ thửa đất\"."
+    "Vẽ hồ sơ thửa đất theo mẫu: sửa lỗi vẽ xong báo \"0 phần tử\" – công cụ không đọc được mã các phần tử vừa vẽ nên không ghi sổ hồ sơ (không lưu tệp hồ sơ, không xoá hay vẽ lại được); nay đọc mã đúng kiểu của thư viện bản vẽ.",
+    "Sửa tỷ lệ sơ đồ lớn gấp 10 lần (vd 1:3405 thay vì khoảng 1:345) với mẫu vẽ theo đơn vị khác cm như mẫu KetQuaChinhLy: công cụ tự suy đơn vị của tệp mẫu từ khổ trang in, nên số tỷ lệ in trên hồ sơ, cỡ chữ, mốc đỉnh, khoảng cách nhãn trong sơ đồ đúng theo cấu hình.",
+    "Giữ điểm mới của bản 2026.12.05.2: sửa lỗi \"Could not convert argument 0 for call to CopyElement\" khi bấm \"Vẽ hồ sơ thửa đất\"."
   ]
 }
