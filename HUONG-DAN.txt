@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.10) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.11) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.10) – Menu Chỉnh lý, sơ đồ ILIS, bảng hồ sơ dọc gọn
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.11) – Sửa nhỏ các hộp thoại chỉnh lý (thử trên máy dùng)
+   - Bảng các thửa đất chỉnh lý: Đưa vào bảng chỉnh lý (từ Đối chiếu ranh thửa) giữ đủ các thửa mới chưa có số – trước
+     đây các thửa chưa có số gộp thành một dòng.
+   - Thông tin tờ bản đồ: phần số thửa, số bỏ trống, trùng số, chưa có số hiện đủ, không bị cắt dòng cuối (danh sách số bỏ
+     trống rất dài thì cuộn trong ô; chọn, chép được).
+   - Xuất toạ độ đỉnh thửa: hộp thoại mở ra cao vừa nội dung, không phải cuộn.
+   - Tìm vị trí theo toạ độ: dán nhiều điểm chép từ trang web, tin nhắn (xuống dòng kiểu khác) – mỗi điểm hiện một dòng.
+   - Giữ mọi điểm mới của bản 2026.12.05.10 (mục dưới).
+
+0-----------------------------. BẢN 2026.12.05.10 – Menu Chỉnh lý, sơ đồ ILIS, bảng hồ sơ dọc gọn
    - Bảng Hồ sơ thửa đất theo mẫu gọn lại thành bảng dọc, hiện hết không cuộn trên màn hình 1366×768: nút rộng vừa chữ,
      tên ngắn (rê chuột lên nút để xem giải thích), xếp nối nhau, hết hàng thì xuống hàng; kéo hẹp bảng thì nút và chữ tự
      xuống dòng, không cắt chữ. Bốn nhóm: Mẫu hồ sơ và thông số → Lập hồ sơ thửa đất → Hồ sơ đã lập trên bản đồ → Xuất kết

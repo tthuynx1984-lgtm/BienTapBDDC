@@ -1,16 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.10",
+  "phienban": "2026.12.05.11",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.10.exe",
-  "kichthuoc": 2165499,
-  "sha256": "5d9fa467ff70a70978d9d753577971599e71f6be9189926395eee2c9b04ce19c",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.11.exe",
+  "kichthuoc": 2165905,
+  "sha256": "bef0def86b67f202ad2390ddec21ecbd86449a9f24acec450d8a75f27c2d9e61",
   "thaydoi": [
-    "Bảng Hồ sơ thửa đất theo mẫu gọn thành bảng dọc, hiện hết không cuộn trên màn hình 1366×768: nút vừa chữ, tên ngắn, bỏ nút trùng.",
-    "Xuất một thửa hay nhiều thửa chung nhóm Xuất kết quả (Thửa đang chọn / Số thửa 12, 15, 20-25); Ẩn – Hiện bản đồ một nút; ô tích Vẽ ranh quy hoạch.",
-    "Sơ đồ hình thể đổi tên thành sơ đồ ILIS: ranh thửa level 10, số thửa và gạch ngang level 13, loại đất level 2, diện tích level 4, đúng VN-2000; gạch ngang dài bằng chữ diện tích.",
-    "Nhãn thửa chính và số thửa liền kề trên sơ đồ là cell (N_THUA, N_LIENKE).",
-    "Menu mới Chỉnh lý: Đối chiếu ranh thửa với tệp thuộc tính (tìm thửa biến động), Bảng các thửa đất chỉnh lý, Bảng toạ độ đỉnh thửa trên bản vẽ, Thông tin tờ bản đồ (số thửa mới tiếp theo), Tìm vị trí theo toạ độ (VN-2000, GPS, Google Maps).",
-    "Kết xuất → Toạ độ đỉnh thửa (Excel CSV, Google Earth KML)."
+    "Bảng các thửa đất chỉnh lý: Đưa vào bảng chỉnh lý giữ đủ các thửa mới chưa có số (trước đây gộp thành một dòng).",
+    "Thông tin tờ bản đồ: phần số thửa, số bỏ trống hiện đủ, không bị cắt dòng cuối (danh sách rất dài thì cuộn trong ô).",
+    "Xuất toạ độ đỉnh thửa: hộp thoại mở ra cao vừa nội dung, không phải cuộn.",
+    "Tìm vị trí theo toạ độ: dán nhiều điểm chép từ trang web, tin nhắn – mỗi điểm hiện một dòng.",
+    "Giữ các điểm mới của bản 2026.12.05.10: bảng Hồ sơ thửa đất dọc gọn không cuộn, sơ đồ ILIS (level 10/13/2/4, nhãn là cell), menu Chỉnh lý, xuất toạ độ CSV/KML."
   ]
 }
