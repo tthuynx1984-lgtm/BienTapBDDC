@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05) – Hệ thống: xuất danh sách hàm thư viện bản vẽ để gửi tác giả
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.2) – Hồ sơ thửa đất theo mẫu: sửa lỗi "Could not convert argument 0 for call to CopyElement"
+   - Bấm "Vẽ hồ sơ thửa đất" (Kết xuất → Hồ sơ thửa đất theo mẫu) báo "Could not convert argument 0 for call to
+     CopyElement": mẫu đã đọc được (khung sơ đồ thửa đất Level 24 – lỗi "Mẫu không có khung sơ đồ thửa đất" đã hết từ bản
+     2026.12.04.3), nhưng lệnh chép phần tử mẫu sang bản vẽ được gọi theo kiểu gọi muộn và bỏ trống một tham số tuỳ chọn,
+     chương trình bản vẽ không nhận. Nay gọi gắn sớm như các lệnh vẽ khác của công cụ và truyền đủ tham số.
+   - Lưu tệp hồ sơ (tệp DGN riêng) và các bước đọc, tìm phần tử của hồ sơ dùng cùng cách gọi mới.
+   - Lỗi tìm ra khi chạy thử trực tiếp trên máy dùng, đối chiếu với danh sách hàm thư viện bản vẽ xuất từ chính máy đó
+     (Hệ thống → Xuất danh sách hàm thư viện bản vẽ).
+
+0--------------------. BẢN 2026.12.05 – Hệ thống: xuất danh sách hàm thư viện bản vẽ để gửi tác giả
    - Mục mới Hệ thống → Xuất danh sách hàm thư viện bản vẽ (gửi tác giả): ghi ra tệp ThuVienBanVe_<ngày giờ>.txt trong
      thư mục Tài liệu (Documents) tên kiểu, tên hàm, kiểu tham số của thư viện lập trình mà công cụ dùng để điều khiển
      chương trình bản vẽ – đúng bản thư viện trên máy bạn. Tác giả dùng tệp này kiểm tra mã khớp thư viện thật trước

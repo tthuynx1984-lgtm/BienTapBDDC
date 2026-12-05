@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05",
+  "phienban": "2026.12.05.2",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.exe",
-  "kichthuoc": 2128986,
-  "sha256": "aa2dedef9c70a1e8565117d145eacaa3a65885b97052dd687e0dabedc848b466",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.2.exe",
+  "kichthuoc": 2129260,
+  "sha256": "88c1100ebf58bb5c547d7de05e2946efe9722e2661ff1677361f8b8a3dadeefa",
   "thaydoi": [
-    "Mục mới Hệ thống → Xuất danh sách hàm thư viện bản vẽ (gửi tác giả): ghi ra tệp .txt trong thư mục Tài liệu tên kiểu, tên hàm, kiểu tham số của thư viện lập trình mà công cụ dùng trên máy bạn, để tác giả kiểm tra mã khớp thư viện thật trước khi phát hành (tránh lỗi biên dịch được mà chạy hỏng).",
-    "Tệp không có dữ liệu bản đồ, tên máy, tên người dùng hay đường dẫn thư mục. Máy đã đăng nhập chủ kho: công cụ hỏi gửi thẳng tệp về kho báo cáo riêng; máy khác: gửi tệp cho tác giả.",
-    "Giữ các điểm mới của bản 2026.12.04.3: sửa lỗi \"Mẫu không có khung sơ đồ thửa đất\" (đọc mẫu nhiều cách, sửa bước chép mẫu lên bản đồ, thông báo chẩn đoán khi đọc mẫu không được), sửa lỗi tạo tệp nền khi lưu tệp hồ sơ."
+    "Hồ sơ thửa đất theo mẫu: sửa lỗi \"Could not convert argument 0 for call to CopyElement\" khi bấm \"Vẽ hồ sơ thửa đất\" – mẫu đã đọc được (khung sơ đồ Level 24) nhưng lệnh chép phần tử mẫu sang bản vẽ gọi sai cách, bỏ trống một tham số tuỳ chọn; nay gọi đúng như các lệnh vẽ khác của công cụ.",
+    "Lưu tệp hồ sơ (tệp DGN riêng) và các bước đọc, tìm phần tử của hồ sơ dùng cùng cách gọi mới, tránh gặp lại lỗi trên.",
+    "Giữ các điểm mới của bản 2026.12.05: Hệ thống → Xuất danh sách hàm thư viện bản vẽ (gửi tác giả); bản 2026.12.04.3: sửa lỗi \"Mẫu không có khung sơ đồ thửa đất\"."
   ]
 }
