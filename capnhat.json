@@ -1,11 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.7",
+  "phienban": "2026.12.05.8",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.7.exe",
-  "kichthuoc": 2140389,
-  "sha256": "98b43eac5714154f1367d29afee74cad48ef34c54e339ad03c00641be357edb8",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.8.exe",
+  "kichthuoc": 2141282,
+  "sha256": "f8eb75ed11c052c243e1236124ffc3b892b860aab7713b67e9eca082d35abcfa",
   "thaydoi": [
+    "Sửa lỗi: bảng Level Display đóng băng (Global Freeze) các lớp hồ sơ thì lập hồ sơ xong không thấy hồ sơ – nay lớp hồ sơ tự mở băng và hiện khi lập hồ sơ.",
+    "Lớp đang mở trên bản đồ là lớp đang hiện thật (không đóng băng): vẽ xong công cụ nhớ đúng các lớp đó, Hiện bản đồ bật lại đúng các lớp đó; lớp đóng băng giữ nguyên.",
     "Hồ sơ thửa đất theo mẫu: các lớp hồ sơ (lớp trang mẫu, lớp sơ đồ thửa) luôn hiện khi lập hồ sơ, cả lúc xem trước trang mẫu.",
     "Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ đang mở: vẽ xong bản đồ tự ẩn và được nhớ; Hiện bản đồ bật lại đúng các lớp đó, không bật thêm lớp nào.",
     "Bảng hồ sơ xếp lại theo trình tự công việc, nút tự xếp 1–3 cột theo bề rộng bảng, chữ không bị cắt; bảng nhớ vị trí, cỡ lần trước.",

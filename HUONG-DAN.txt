@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.7) – Bảng hồ sơ thửa đất theo mẫu: lớp hiển thị, bố cục, tên nút theo nghiệp vụ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.8) – Lớp hồ sơ đang đóng băng vẫn hiện khi lập hồ sơ
+   - Sửa lỗi: bảng Level Display đóng băng (Global Freeze) mọi lớp trừ lớp đang làm (ví dụ chỉ để 10, 13) thì lập hồ sơ xong
+     không thấy hồ sơ – các lớp hồ sơ (24, 56, 60, 61, 62, 37, 38, 30) cũng đang đóng băng. Nay khi lập hồ sơ, các lớp hồ sơ tự
+     mở băng và hiện; "lớp đang mở trên bản đồ" là lớp đang hiện thật (không đóng băng): vẽ xong công cụ nhớ đúng các lớp đó
+     (ví dụ 10, 13), Hiện bản đồ bật lại đúng các lớp đó, các lớp bản đồ đang đóng băng giữ nguyên.
+   - Mở bảng hồ sơ: bảng hiện từ trên cùng, nút Lập hồ sơ thửa đất sẵn sàng (trước đây bảng tự cuộn xuống ô Từ thửa số).
+   - Giữ mọi điểm mới của bản 2026.12.05.7 (mục dưới).
+
+0--------------------------. BẢN 2026.12.05.7 – Bảng hồ sơ thửa đất theo mẫu: lớp hiển thị, bố cục, tên nút theo nghiệp vụ
    - Lớp hồ sơ (ô Lớp trang mẫu, Lớp sơ đồ thửa – ví dụ 24,56,60,61,62 và 37,38,30) luôn hiện khi lập hồ sơ: lúc xem trước
      trang mẫu và khi vẽ, cả khi đang Ẩn hồ sơ hoặc lớp đó bị tắt trong hộp Level Display.
    - Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ đang mở: vẽ xong bản đồ tự ẩn, công cụ nhớ các lớp đang mở của từng khung
@@ -1040,16 +1048,17 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      TRÍ: mẫu có khung sơ đồ vị trí (LevelKhungViTri) thì vẽ ranh các thửa quanh thửa thu nhỏ vào khung. CẬP NHẬT THEO
      BẢN ĐỒ: vẽ lại hồ sơ vừa lập theo hình thửa hiện tại (giữ vị trí, tỷ lệ). DANH SÁCH HỒ SƠ ĐÃ LẬP: phóng tới, xoá
      từng hồ sơ.
-   - LỚP HIỂN THỊ: ô Lớp trang mẫu / Lớp sơ đồ thửa (mặc định theo tệp thông số, ví dụ 24,56,60,61,62 và 37,38,30) – các lớp
-     này luôn hiện khi lập hồ sơ; nút Xoá xoá phần tử mẫu / phần tử sơ đồ của các hồ sơ công cụ đã lập trên bản đồ (công cụ
-     ghi sổ từng phần tử đã vẽ, không đụng phần tử khác trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu hồ sơ đã
-     lập. Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ đang mở: Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp
-     bản đồ – mở lại chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện
-     lại đúng các lớp đã nhớ – lớp bạn đã tắt vẫn tắt, không bật thêm lớp nào (tự làm khi bấm Chọn thửa trên bản đồ, Lập
-     hồ sơ thửa đất); bản đồ bị ẩn từ bản trước 2026.12.05.7 (chưa nhớ) thì Hiện bản đồ bật các lớp có đối tượng. Ẩn hồ
-     sơ / Hiện hồ sơ: ẩn / hiện các lớp hồ sơ. Bật / tắt theo từng khung nhìn như hộp Level Display (View Display) nên vẫn
-     bật / tắt được lớp bằng tay trong hộp đó. GẮN BẢN ĐỒ ĐỐI CHIẾU…: chọn bản đồ khác (bản đồ cũ, bản đồ 299…) để tham
-     chiếu trùng toạ độ, đối chiếu ranh giới; chọn lại tệp đó để bỏ.
+   - LỚP HIỂN THỊ: ô Lớp trang mẫu / Lớp sơ đồ thửa (mặc định theo tệp thông số, ví dụ 24,56,60,61,62 và 37,38,30) – các
+     lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút Xoá xoá phần tử mẫu
+     / phần tử sơ đồ của các hồ sơ công cụ đã lập trên bản đồ (công cụ ghi sổ từng phần tử đã vẽ, không đụng phần tử khác
+     trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu hồ sơ đã lập. Công cụ chỉ bật lớp hồ sơ và các lớp bản đồ
+     đang mở (đang hiện, không đóng băng): Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp bản đồ – mở lại
+     chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện lại đúng các lớp
+     đã nhớ – lớp bạn đã tắt vẫn tắt, không bật thêm lớp nào (tự làm khi bấm Chọn thửa trên bản đồ, Lập hồ sơ thửa đất);
+     bản đồ bị ẩn từ bản trước 2026.12.05.7 (chưa nhớ) thì Hiện bản đồ bật các lớp có đối tượng. Ẩn hồ sơ / Hiện hồ sơ: ẩn
+     / hiện các lớp hồ sơ. Bật / tắt theo từng khung nhìn như hộp Level Display (View Display) nên vẫn bật / tắt được lớp
+     bằng tay trong hộp đó. GẮN BẢN ĐỒ ĐỐI CHIẾU…: chọn bản đồ khác (bản đồ cũ, bản đồ 299…) để tham chiếu trùng toạ độ,
+     đối chiếu ranh giới; chọn lại tệp đó để bỏ.
    - XUẤT KẾT QUẢ: Xuất hồ sơ ra tệp…: lập hồ sơ tại thửa, lưu ra tệp rồi xoá khỏi bản đồ trong một bước. Lưu hồ sơ đã
      lập…: lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, tên gợi ý <tờ>-<thửa>.dgn. Xuất sơ
      đồ in GCN: tệp DGN có khung trên level khung sơ đồ ([Levels] LevelKhungSoDoHinhThe); Xuất sơ đồ in GCN (ảnh): PNG 300
