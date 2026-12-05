@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 05/12/2026 (2026.12.05.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 05/12/2026 (2026.12.05.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.5) – Hồ sơ thửa đất theo mẫu làm như cách quen dùng
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.05.6) – Sơ đồ hồ sơ vẽ đủ trên Level 37, 38, 30
+   - Sửa lỗi: mở bản đồ khác trong cùng phiên làm việc (ví dụ vẽ hồ sơ trên tờ 19 rồi mở tờ 208) thì sơ đồ hồ sơ không có
+     đối tượng nào trên Level 37, 38, 30 – công cụ dùng nhầm level đã nhớ của tệp mở trước (log.txt báo "Bad modelRef").
+     Nay đổi tệp là công cụ tìm lại level của tệp đang mở.
+   - Cạnh thửa của sơ đồ vẽ đủ: mỗi cạnh một đường thẳng trên Level 37 (như cách quen dùng). Trước đây cạnh thửa vẽ thành
+     một đường nhiều đỉnh và không còn trên bản vẽ – sơ đồ chỉ có mốc, số hiệu đỉnh, râu, nhãn. Lấy đối tượng được chọn
+     cũng chép đường theo từng đoạn.
+   - Sau mỗi lần vẽ, log.txt ghi số hình sơ đồ đã vẽ theo từng nhóm (cạnh, râu, mốc, số hiệu đỉnh, nhãn, số thửa liền kề).
+
+0------------------------. BẢN 2026.12.05.5 – Hồ sơ thửa đất theo mẫu làm như cách quen dùng
    - Vẽ hồ sơ thửa đất: bấm Vẽ hồ sơ thửa đất thì cả trang mẫu (chữ mẫu, bảng, khung) hiện ở đúng tỷ lệ sơ đồ và đi theo
      con trỏ, tâm khung sơ đồ thửa đất (Level 24) tại con trỏ, bản đồ vẫn hiện bên dưới để căn khung ôm thửa; bấm chuột
      trái mới lấy nội dung thửa, điền mẫu, vẽ sơ đồ; vẽ xong tự tắt lớp bản đồ, chỉ còn hồ sơ (chuột phải: đặt khung sơ

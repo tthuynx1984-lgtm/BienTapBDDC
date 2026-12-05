@@ -1,17 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.5",
+  "phienban": "2026.12.05.6",
   "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.5.exe",
-  "kichthuoc": 2136000,
-  "sha256": "56b98da71e40ae042f446fbf0210aea51638a04ddd63974f4eaf5541985d0ab2",
+  "tep": "CaiDat_BienTapBDDC_2026.12.05.6.exe",
+  "kichthuoc": 2136768,
+  "sha256": "577b4c6a34a21c26d44830b0babe8ba5e45c886e2b40ef8ee404e2444bd27f7c",
   "thaydoi": [
-    "Vẽ hồ sơ thửa đất: cả trang mẫu hiện và đi theo con trỏ (tâm khung sơ đồ Level 24 tại con trỏ, bản đồ vẫn hiện bên dưới); bấm chuột trái mới lấy nội dung, vẽ hồ sơ; vẽ xong tự tắt lớp bản đồ.",
-    "Sơ đồ đúng level như cách quen dùng: cạnh thửa Level 37; râu, mốc, số hiệu đỉnh, nhãn thửa, số thửa liền kề Level 38; chiều dài cạnh Level 30 – không vẽ lên level nhãn của bản đồ nên tắt lớp bản đồ là sơ đồ sạch.",
-    "Mốc đỉnh thửa là chấm tròn tô đặc.",
-    "Bật / tắt lớp bản đồ, lớp hồ sơ theo từng khung nhìn: sửa lỗi các lớp bị khoá ẩn trong hộp Level Display sau khi dùng công cụ (bấm Bật lớp bản đồ một lần để mở lại).",
-    "Lấy đối tượng được chọn: chép các đối tượng đang chọn (ranh cũ, mương, đường, ghi chú…) vào sơ đồ của hồ sơ vừa vẽ, giữ màu nét, cắt theo khung sơ đồ.",
-    "Bỏ chọn \"Lấy sơ đồ nguyên khung\" một lần khi cập nhật (sơ đồ chỉ có thửa lập hồ sơ).",
-    "Giữ các điểm mới của bản 2026.12.05.4: bảng thuộc tính hết lỗi rowIndex, đọc đúng mã phần tử bản vẽ, Gộp CSDL toàn xã chép được mọi tờ."
+    "Sửa lỗi sơ đồ hồ sơ không có đối tượng trên Level 37, 38, 30 khi mở bản đồ khác trong cùng phiên làm việc (công cụ dùng nhầm level của tệp mở trước – báo Bad modelRef).",
+    "Cạnh thửa của sơ đồ vẽ đủ: mỗi cạnh một đường thẳng trên Level 37 như cách quen dùng (trước đây đường nhiều đỉnh bị mất, chỉ còn mốc, số hiệu đỉnh, râu).",
+    "Giữ các điểm mới của bản 2026.12.05.5: xem trước cả trang mẫu khi đặt hồ sơ, sơ đồ trên Level 37/38/30, mốc tô đặc, bật / tắt lớp theo khung nhìn (hết khoá ẩn), lấy đối tượng được chọn vào sơ đồ."
   ]
 }
