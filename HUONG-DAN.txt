@@ -1,8 +1,22 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 06/12/2026 (2026.12.06) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 06/12/2026 (2026.12.06.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06) – Bỏ menu Chỉnh lý
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06.2) – Kiểu giao diện bóng cho cửa sổ chính
+   - Thanh menu dạng thẻ bóng, mỗi thẻ có biểu tượng màu: Hệ thống (nhà), Bản đồ (lớp), Đăng ký (bảng kẹp có dấu tích),
+     Hồ sơ (thư mục), Hồ sơ toàn xã (thư mục có quả địa cầu), Kết xuất (bánh răng); thẻ đang mở xanh đậm, chữ trắng.
+   - Thanh công cụ: mỗi nút là một ô bóng, biểu tượng màu 24 px; nút đang bật (ảnh vệ tinh, nền màu) xanh đậm hơn.
+   - Menu thả: biểu tượng màu 20 px, dòng cao hơn, mục đang chọn tô khối bóng xanh nhạt.
+   - Thanh trạng thái: biểu tượng tờ giấy trước dòng thông báo; "Đã kết nối MicroStation" là viên xanh lá có dấu tích
+     (chưa kết nối: viên xám có dấu x).
+   - Bộ biểu tượng mới tự vẽ, nhiều màu, kiểu bóng – dùng cho cả menu, thanh công cụ và các bảng có thanh nút.
+   - Màu chủ đề (Hệ thống → Màu chủ đề thanh ứng dụng…): chọn màu nào thì kiểu bóng theo sắc màu đó; chưa chọn: xanh dương;
+     Mặc định Windows: trở lại giao diện Windows như cũ (vẫn dùng bộ biểu tượng mới).
+   - Cửa sổ chính mở rộng 1240 px (màn hình 1366) để đủ chỗ cả hàng nút; hẹp hơn thì nút cuối vào mũi tên » như cũ.
+   - Không đổi, thêm, bớt mục menu hay nút lệnh nào; các hộp thoại giữ nguyên.
+   - Giữ mọi điểm mới của bản 2026.12.06 (mục dưới).
+
+0----------------------------------. BẢN 2026.12.06 – Bỏ menu Chỉnh lý
    - Bỏ menu Chỉnh lý trên thanh menu của công cụ (Đối chiếu ranh thửa với tệp thuộc tính, Bảng các thửa đất chỉnh lý,
      Bảng toạ độ đỉnh thửa trên bản vẽ, Thông tin tờ bản đồ, Tìm vị trí theo toạ độ), các mục tương ứng trong menu Biên
      Tập trên thanh menu của chương trình bản vẽ và nút Tìm vị trí trên thanh công cụ.
@@ -548,10 +562,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      đã sửa những gì và lưu lại (bản trước khi sửa giữ ở <tên tệp>.gtp.bak). Sau đó mở bằng phần mềm địa chính gốc là dùng
      bình thường.
    - ĐỔI MÀU CHỦ ĐỀ THANH ỨNG DỤNG: Hệ thống → Màu chủ đề thanh ứng dụng… (hoặc chuột phải lên thanh):
-     17 màu có sẵn, Màu khác… để chọn màu tuỳ ý, Mặc định Windows để trở lại như cũ. Bấm màu là thấy ngay
-     trên thanh menu, thanh công cụ, thanh trạng thái (Windows 11: cả thanh tiêu đề); chữ tự trắng hoặc đen
-     cho rõ, nền tối thì biểu tượng tự đổi sang nét sáng. Màu được nhớ cho lần mở sau. Hộp thoại giữ màu xanh ngọc của công
-     cụ (tiêu đề nhóm, viền, đầu bảng), không đổi theo màu chủ đề.
+     17 màu có sẵn, Màu khác… để chọn màu tuỳ ý, Mặc định Windows để trở lại giao diện Windows như cũ. Bấm màu là
+     thấy ngay kiểu giao diện bóng theo sắc màu đó trên thanh menu, thanh công cụ, thanh trạng thái (Windows 11: cả thanh
+     tiêu đề); chưa chọn màu: kiểu bóng xanh dương (bản 2026.12.06.2). Màu được nhớ cho lần mở sau. Hộp thoại giữ màu
+     xanh ngọc của công cụ (tiêu đề nhóm, viền, đầu bảng), không đổi theo màu chủ đề.
 
 0j. ĐIỂM MỚI CỦA BẢN 18/11/2026 (2026.11.18)
    - ẢNH VỆ TINH NỀN NGAY TRONG MICROSTATION (nút quả địa cầu trên thanh công cụ, Bản đồ → Ảnh vệ tinh nền

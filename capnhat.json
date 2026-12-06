@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.06",
+  "phienban": "2026.12.06.2",
   "ngay": "06/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.06.exe",
-  "kichthuoc": 2165496,
-  "sha256": "10ea5ed3c5634fdbed3e686c8a6f09967fea38f4592af5c7e373f60c793e0887",
+  "tep": "CaiDat_BienTapBDDC_2026.12.06.2.exe",
+  "kichthuoc": 2284263,
+  "sha256": "b57ce7133ee15476b92fb3720d82156a5bdc46ca19a2b87e87856816631c25a4",
   "thaydoi": [
-    "Bỏ menu Chỉnh lý (đối chiếu ranh thửa với tệp thuộc tính, bảng các thửa đất chỉnh lý, bảng toạ độ trên bản vẽ, thông tin tờ, tìm vị trí theo toạ độ).",
-    "Bỏ luôn các mục đó trong menu Biên Tập của chương trình bản vẽ và nút Tìm vị trí trên thanh công cụ; Toạ độ đỉnh thửa (CSV, KML) vẫn ở menu Kết xuất.",
-    "Giữ các điểm mới của bản 2026.12.05.14, .13, .12: bảng hồ sơ thửa đất theo mẫu hẹp lại, tiêu đề các mục chính trong hộp thoại luôn màu xanh."
+    "Kiểu giao diện bóng cho cửa sổ chính: thanh menu dạng thẻ có biểu tượng màu, nút thanh công cụ dạng ô bóng 24 px, menu thả biểu tượng lớn.",
+    "Thanh trạng thái có viên xanh \"Đã kết nối MicroStation\"; bộ biểu tượng mới nhiều màu cho menu, thanh công cụ, các bảng.",
+    "Màu chủ đề đổi sắc kiểu bóng; \"Mặc định Windows\" trở lại giao diện cũ. Không đổi, thêm, bớt mục menu hay nút lệnh nào.",
+    "Giữ các điểm mới của bản 2026.12.06: bỏ menu Chỉnh lý."
   ]
 }
