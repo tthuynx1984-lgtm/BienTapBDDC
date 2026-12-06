@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.06.2",
+  "phienban": "2026.12.06.3",
   "ngay": "06/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.06.2.exe",
-  "kichthuoc": 2284263,
-  "sha256": "b57ce7133ee15476b92fb3720d82156a5bdc46ca19a2b87e87856816631c25a4",
+  "tep": "CaiDat_BienTapBDDC_2026.12.06.3.exe",
+  "kichthuoc": 2284555,
+  "sha256": "7395bb1a4d74a116b093962d88b8867a576269e733df749720a7c30554fa5253",
   "thaydoi": [
-    "Kiểu giao diện bóng cho cửa sổ chính: thanh menu dạng thẻ có biểu tượng màu, nút thanh công cụ dạng ô bóng 24 px, menu thả biểu tượng lớn.",
-    "Thanh trạng thái có viên xanh \"Đã kết nối MicroStation\"; bộ biểu tượng mới nhiều màu cho menu, thanh công cụ, các bảng.",
-    "Màu chủ đề đổi sắc kiểu bóng; \"Mặc định Windows\" trở lại giao diện cũ. Không đổi, thêm, bớt mục menu hay nút lệnh nào.",
-    "Giữ các điểm mới của bản 2026.12.06: bỏ menu Chỉnh lý."
+    "Thanh trạng thái: viên kết nối hiện đúng nền xanh lá có dấu tích (bỏ dấu chấm thừa trước chữ); chưa kết nối: viên xám có dấu x.",
+    "Thanh công cụ: nút cuối (Thiết lập) hiện đủ trên màn hình 1366, không bị dồn vào mũi tên ».",
+    "Giữ các điểm mới của bản 2026.12.06.2: kiểu giao diện bóng (thẻ menu có biểu tượng, nút ô bóng, biểu tượng màu)."
   ]
 }

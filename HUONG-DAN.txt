@@ -1,8 +1,15 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 06/12/2026 (2026.12.06.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 06/12/2026 (2026.12.06.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06.2) – Kiểu giao diện bóng cho cửa sổ chính
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06.3) – Viên trạng thái và hàng nút hiện đúng trên máy dùng
+   - Thanh trạng thái: viên kết nối hiện đúng nền xanh lá có dấu tích (bản trước trên Windows chưa tô nền viên và còn
+     dấu chấm trước chữ); chưa kết nối: viên xám có dấu x.
+   - Thanh công cụ: khoảng cách hai bên vạch ngăn nhóm nút hẹp lại để nút cuối (Thiết lập) hiện đủ trên màn hình 1366,
+     không bị dồn vào mũi tên ».
+   - Giữ mọi điểm mới của bản 2026.12.06.2 (mục dưới).
+
+0-----------------------------------. BẢN 2026.12.06.2 – Kiểu giao diện bóng cho cửa sổ chính
    - Thanh menu dạng thẻ bóng, mỗi thẻ có biểu tượng màu: Hệ thống (nhà), Bản đồ (lớp), Đăng ký (bảng kẹp có dấu tích),
      Hồ sơ (thư mục), Hồ sơ toàn xã (thư mục có quả địa cầu), Kết xuất (bánh răng); thẻ đang mở xanh đậm, chữ trắng.
    - Thanh công cụ: mỗi nút là một ô bóng, biểu tượng màu 24 px; nút đang bật (ảnh vệ tinh, nền màu) xanh đậm hơn.
