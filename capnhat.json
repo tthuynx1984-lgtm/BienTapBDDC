@@ -1,13 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.06.4",
+  "phienban": "2026.12.06.5",
   "ngay": "06/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.06.4.exe",
-  "kichthuoc": 2284637,
-  "sha256": "be6996cefbc69b915686e174863688ad6fdf913edece6c406426fa53cba1a72a",
+  "tep": "CaiDat_BienTapBDDC_2026.12.06.5.exe",
+  "kichthuoc": 2284970,
+  "sha256": "72f73ebb9f7426b325e187beb3f600250101dfc3c3afc2f3db5d1c4246b74bf6",
   "thaydoi": [
-    "Thanh menu: các thẻ Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất chỉ còn tên, bỏ biểu tượng – cửa sổ Biên Tập thấp hơn.",
-    "Kéo hẹp cửa sổ Biên Tập: thẻ menu và nút lệnh tự xuống hàng dưới, cửa sổ tự cao theo số hàng; kéo rộng ra thì gom lại một hàng. Không còn nút bị giấu vào mũi tên ».",
-    "Giữ các điểm mới của bản 2026.12.06.3: viên kết nối xanh có dấu tích, kiểu giao diện bóng."
+    "Thanh menu: các thẻ Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất bỏ ô, chỉ còn chữ; trỏ chuột vào hoặc đang mở menu mới hiện nền vừa khít chữ.",
+    "Giữ các điểm mới của bản 2026.12.06.4: thẻ menu không biểu tượng, cửa sổ hẹp thì thẻ menu và nút tự xuống hàng, cửa sổ cao theo số hàng."
   ]
 }

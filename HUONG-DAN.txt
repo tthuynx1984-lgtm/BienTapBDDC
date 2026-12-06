@@ -1,8 +1,13 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 06/12/2026 (2026.12.06.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 06/12/2026 (2026.12.06.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06.4) – Thanh menu chỉ có tên, cửa sổ hẹp thì tự xuống hàng
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06.5) – Thẻ menu chính chỉ còn chữ
+   - Các thẻ Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất bỏ ô nền, chỉ còn chữ, khoảng cách theo độ dài chữ.
+     Trỏ chuột vào thẻ: nền sáng vừa khít chữ; đang mở menu: nền xanh đậm, chữ trắng.
+   - Giữ mọi điểm mới của bản 2026.12.06.4 (mục dưới).
+
+0-------------------------------------. BẢN 2026.12.06.4 – Thanh menu chỉ có tên, cửa sổ hẹp thì tự xuống hàng
    - Các thẻ Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất chỉ còn tên, bỏ biểu tượng: thanh menu thấp hơn,
      cửa sổ Biên Tập gọn hơn. Mục trong menu thả và nút trên thanh công cụ vẫn giữ biểu tượng.
    - Kéo hẹp cửa sổ Biên Tập (kéo cạnh trái hoặc phải): thẻ menu và nút lệnh tự xuống hàng dưới, cửa sổ tự cao theo số
@@ -817,7 +822,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      in sổ sách và in trên các mẫu hồ sơ (ô Đơn vị hành chính, Cơ quan).
 
 3. THANH MENU CỦA CÔNG CỤ
-   (Thẻ menu chỉ có tên. Kéo hẹp cửa sổ Biên Tập thì thẻ menu và nút lệnh tự xuống hàng, cửa sổ cao theo số hàng.)
+   (Thẻ menu chỉ có chữ, không ô, không biểu tượng. Kéo hẹp cửa sổ Biên Tập thì thẻ menu và nút lệnh tự xuống hàng, cửa sổ
+    cao theo số hàng.)
    HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính (.gtp) · Kết nối tệp thuộc tính độc lập – mọi tờ,
              không theo bản đồ (mục 7) · Ngắt kết nối tệp thuộc tính ·
              Chuyển số tờ trong tệp thuộc tính theo tên tờ bản đồ · Gộp CSDL bản đồ và thuộc tính toàn xã
