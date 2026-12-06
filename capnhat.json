@@ -1,12 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.05.14",
-  "ngay": "05/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.05.14.exe",
-  "kichthuoc": 2166234,
-  "sha256": "8c4cf452ef9e24333503b365d71d4defeadbf5b5ee3b4f21d004bf9e904ff8e7",
+  "phienban": "2026.12.06",
+  "ngay": "06/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.06.exe",
+  "kichthuoc": 2165496,
+  "sha256": "10ea5ed3c5634fdbed3e686c8a6f09967fea38f4592af5c7e373f60c793e0887",
   "thaydoi": [
-    "Bảng Hồ sơ thửa đất theo mẫu: thanh tiêu đề chỉ còn nút đóng nên tên bảng hiện đủ, không bị cắt.",
-    "Giữ các điểm mới của bản 2026.12.05.13 (tiêu đề các mục chính trong hộp thoại luôn màu xanh) và 2026.12.05.12 (bảng hồ sơ hẹp lại, bỏ 9 nút thừa, hồ sơ tách thửa theo mẫu)."
+    "Bỏ menu Chỉnh lý (đối chiếu ranh thửa với tệp thuộc tính, bảng các thửa đất chỉnh lý, bảng toạ độ trên bản vẽ, thông tin tờ, tìm vị trí theo toạ độ).",
+    "Bỏ luôn các mục đó trong menu Biên Tập của chương trình bản vẽ và nút Tìm vị trí trên thanh công cụ; Toạ độ đỉnh thửa (CSV, KML) vẫn ở menu Kết xuất.",
+    "Giữ các điểm mới của bản 2026.12.05.14, .13, .12: bảng hồ sơ thửa đất theo mẫu hẹp lại, tiêu đề các mục chính trong hộp thoại luôn màu xanh."
   ]
 }
