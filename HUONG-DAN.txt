@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.16) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 08/12/2026 (2026.12.08) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.16) – Thanh ứng dụng gọn: rộng vừa một hàng nút, bỏ dòng thông báo
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08) – Chọn chức năng hiện trên thanh nút nhanh
+   - Hệ thống → Thiết lập (nút bánh răng) có thêm thẻ "Thanh nút nhanh": cây các nhóm menu (Hệ thống, Bản đồ, Đăng ký,
+     Hồ sơ, Hồ sơ toàn xã, Kết xuất) và nhóm "Chỉ có trên thanh nút", mỗi chức năng một ô tích có biểu tượng – tích thì
+     chức năng hiện thành nút trên hàng nút dưới menu, bỏ tích thì ẩn; bấm ô của nhóm: đổi cả nhóm.
+   - Nút thêm xếp sau 21 nút sẵn có, theo thứ tự menu, mỗi nhóm cách một vạch. Nút "Mặc định": trở lại như khi cài.
+   - Đóng hộp Thiết lập là lưu; thanh nút cập nhật ngay, cửa sổ Biên Tập rộng vừa một hàng nút (lần mở sau cũng vậy).
+   - Giữ các điểm mới của bản 2026.12.07.16 (mục dưới): cửa sổ rộng vừa một hàng nút, bỏ dòng thông báo.
+
+0---------------------------------------------------. BẢN 2026.12.07.16 – Thanh ứng dụng gọn: rộng vừa một hàng nút, bỏ dòng thông báo
    - Mở cửa sổ Biên Tập: rộng vừa đủ để thanh menu và cả 21 nút nằm trên một hàng (không xuống hàng, không thừa chỗ trống
      bên phải); mép trái giữ chỗ cũ. Kéo hẹp hơn thì menu, nút tự xuống hàng; lần mở sau lại về bề rộng này.
    - Bỏ dòng dưới cùng của cửa sổ Biên Tập (dòng thông báo lệnh đang chạy và chữ "Đã kết nối MicroStation") – các thông báo
@@ -1440,6 +1448,12 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    Các lệnh đã bỏ nút từ bản 2026.12.07.9 vẫn ở menu: Kết nối / Ngắt (Hệ thống, chữ "Đã / Chưa kết nối" dưới thanh
    trạng thái) · Tách thửa · Hợp thửa · Chia thửa theo diện tích (Bản đồ) · Mẫu số 22 bộ mẫu cũ (Kết xuất → Mẫu cũ) ·
    Kết nối tệp thuộc tính (Hệ thống).
+   CHỌN NÚT TRÊN THANH (từ bản 2026.12.08): Hệ thống → Thiết lập (hoặc nút bánh răng) → thẻ "Thanh nút nhanh": cây các
+   nhóm menu (Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất) và nhóm "Chỉ có trên thanh nút", mỗi chức năng
+   một ô tích – tích: hiện thành nút trên hàng nút dưới menu, bỏ tích: ẩn; bấm ô của nhóm: đổi cả nhóm; tên nhóm kèm số
+   nút đang hiện. Nút thêm xếp sau các nút sẵn có, theo thứ tự menu, mỗi nhóm cách một vạch. "Mặc định": trở lại 21 nút
+   như khi cài. Đóng hộp Thiết lập là lưu, thanh nút cập nhật ngay, cửa sổ rộng vừa một hàng nút. Chức năng chỉ có trên
+   thanh nút mà ẩn đi thì vẫn gọi được bằng lệnh gõ M8PRO.
    CHỈ ĐƯỜNG TỚI THỬA: thửa đang chọn (chưa chọn thì chạm thửa) → Google Maps chỉ đường tới thửa.
    ĐO ĐẠC
    - Triển điểm đo từ tệp toạ độ: tệp .txt/.csv mỗi dòng "tên X Y H" (cách nhau dấu cách, tab, phẩy hoặc

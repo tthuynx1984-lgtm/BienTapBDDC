@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.16",
-  "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.16.exe",
-  "kichthuoc": 2344638,
-  "sha256": "b61ae7c505eba83dc85584323b62b9e182be63f24c22a694a0a05118ed162f9a",
+  "phienban": "2026.12.08",
+  "ngay": "08/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.08.exe",
+  "kichthuoc": 2346643,
+  "sha256": "a22098c2856a3d9d1d757850732494ce4fe332809dd32284faf4a9a04fc3b4b0",
   "thaydoi": [
-    "Cửa sổ Biên Tập mở ra rộng vừa đủ để thanh menu và cả 21 nút nằm trên một hàng (không xuống hàng); kéo hẹp hơn thì tự xuống hàng, lần mở sau lại về bề rộng này.",
-    "Bỏ dòng thông báo dưới cùng cửa sổ Biên Tập (lệnh đang chạy, \"Đã kết nối MicroStation\") – thông báo đã hiện ở thanh trạng thái của MicroStation; cửa sổ thấp hơn một hàng.",
-    "Kết nối / ngắt kết nối MicroStation ở menu Hệ thống; đang kết nối thì tên tệp bản đồ hiện trên tiêu đề cửa sổ.",
-    "Giữ các điểm mới của bản 2026.12.07.14: chữ có dấu của khung bản đồ theo đúng phông Times New Roman."
+    "Thiết lập (nút bánh răng) có thêm thẻ \"Thanh nút nhanh\": tích chức năng của các nhóm menu để hiện thành nút trên hàng nút dưới menu, bỏ tích để ẩn nút.",
+    "Nút thêm xếp sau các nút sẵn có theo thứ tự menu; nút \"Mặc định\" trở lại 21 nút như khi cài; đóng hộp là lưu, thanh nút cập nhật ngay.",
+    "Giữ các điểm mới của bản 2026.12.07.16: cửa sổ Biên Tập rộng vừa một hàng nút, bỏ dòng thông báo (đã có ở thanh trạng thái MicroStation)."
   ]
 }
