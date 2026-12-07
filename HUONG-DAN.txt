@@ -1,13 +1,15 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.15) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.16) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.15) – Thanh ứng dụng gọn: bỏ dòng thông báo dưới thanh nút
-   - Theo yêu cầu của người dùng: bỏ dòng dưới cùng của cửa sổ Biên Tập (dòng thông báo lệnh đang chạy và chữ "Đã kết nối
-     MicroStation") – các thông báo này đã hiện ở thanh trạng thái dưới cùng của MicroStation. Cửa sổ Biên Tập thấp hơn
-     một hàng; thu hẹp hết cỡ thì menu và các nút tự xuống hàng, không còn chữ bị cắt.
-   - Kết nối / ngắt kết nối MicroStation: menu Hệ thống; đang kết nối thì tên tệp bản đồ hiện trên tiêu đề cửa sổ Biên Tập.
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.16) – Thanh ứng dụng gọn: rộng vừa một hàng nút, bỏ dòng thông báo
+   - Mở cửa sổ Biên Tập: rộng vừa đủ để thanh menu và cả 21 nút nằm trên một hàng (không xuống hàng, không thừa chỗ trống
+     bên phải); mép trái giữ chỗ cũ. Kéo hẹp hơn thì menu, nút tự xuống hàng; lần mở sau lại về bề rộng này.
+   - Bỏ dòng dưới cùng của cửa sổ Biên Tập (dòng thông báo lệnh đang chạy và chữ "Đã kết nối MicroStation") – các thông báo
+     này đã hiện ở thanh trạng thái dưới cùng của MicroStation. Cửa sổ Biên Tập thấp hơn một hàng; thu hẹp hết cỡ không còn
+     chữ bị cắt. Kết nối / ngắt kết nối MicroStation: menu Hệ thống; đang kết nối thì tên tệp bản đồ hiện trên tiêu đề.
    - Giữ các điểm mới của bản 2026.12.07.14 (mục dưới): chữ có dấu của khung bản đồ theo đúng phông Times New Roman.
+   - Bản 2026.12.07.15 (chỉ bỏ dòng thông báo) được thay bằng bản này.
 
 0--------------------------------------------------. BẢN 2026.12.07.14 – Vẽ khung: chữ có dấu theo đúng phông Times New Roman
    - Lỗi (thử bản 2026.12.07.13 trên bản sao tờ 23): khung vẽ đủ, phông Times New Roman tìm được, nhưng báo "63 chữ theo
