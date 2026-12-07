@@ -1,11 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.11",
+  "phienban": "2026.12.07.12",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.11.exe",
-  "kichthuoc": 2342341,
-  "sha256": "f66602f427048d736b12830b8789c784577120381d58d4bebadce5a359005640",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.12.exe",
+  "kichthuoc": 2342466,
+  "sha256": "6be284f945ede7bd57cf318d2a83ab667a341bc38be5c73c17f0b6f435a98115",
   "thaydoi": [
+    "Sửa lỗi bản 2026.12.07.11 không dựng được trên máy (biên dịch) – nội dung như dưới.",
     "Vẽ khung: sửa lỗi \"Object reference not set…\" thiếu tên bản đồ, hệ toạ độ, các dòng ký khi công cụ dùng bảng mã TCVN3 – chữ khung nay là chữ Unicode phông Times New Roman, in hoa có dấu đúng (chọn được Arial, Tahoma hoặc phông đang dùng).",
     "Ghi chữ TCVN3 có ị, ý, õ, ồ… không còn lỗi trên Windows tiếng Việt (tạo lại theo bảng mã của máy).",
     "Vẽ khung xong tự bật level khung nếu đang tắt; hỏi xoá khung cũ mặc định là Huỷ; xoá khung cũ nhận cả ô (cell) của khung.",
