@@ -1,15 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.4",
+  "phienban": "2026.12.07.5",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.4.exe",
-  "kichthuoc": 2317729,
-  "sha256": "e13d5454fd7a2ac72b91f47a6d435c76cb7e7fcaaf27ac54620ab1fa05756408",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.5.exe",
+  "kichthuoc": 2318525,
+  "sha256": "0926ff360c04318de3dc9777487adb53a7ae3f9a9cabe647bfc8f28e5123f5ea",
   "thaydoi": [
-    "Bản vẽ tách thửa, hợp thửa – mục II (thửa đất gốc): các dòng cách đều nhau, mục thửa và mục con thẳng lề theo từng mục (không còn chỗ thò ra, thụt vào); trường chưa có số liệu ghi dòng chấm để viết tay.",
-    "Hợp thửa: mỗi thửa gốc một khối như thửa thứ nhất (2. Thửa đất thứ hai, 2.1, 2.2, 2.3…).",
-    "Mục III.3: bỏ chữ \"Diện tích\", chi tiết trong ngoặc – Thửa thứ nhất (123-1): 400,0 m² (ONT: 100,0 m²; CLN: 300,0 m²); từ 3 thửa xếp hai cột.",
-    "Hộp Thông tin bản vẽ tách / hợp: thửa sau tách, sau hợp điền như hộp Thông tin thửa đất – số thửa, diện tích, bảng mục đích sử dụng (thêm, xoá mục đích, Chia đủ DT, chọn ký hiệu loại đất, mục đích chính).",
-    "Giữ các điểm mới của bản 2026.12.07.3: hộp sửa thông tin trước khi vẽ, số thửa tạm 123-1, căn lề như mẫu, tô sáng nhãn thửa."
+    "Sửa lỗi bản vẽ tách thửa, hợp thửa: các dòng mục II (thửa đất gốc), III.1 (mô tả), III.3 (các thửa sau tách, hợp) đã vẽ nhưng không hiện – chữ có dấu tạo mới bị lưu thành chữ rỗng; nay tạo từ bản sao chữ mẫu nên hiện đủ chữ.",
+    "Áp dụng cho mọi chữ có dấu tiếng Việt công cụ viết thêm lên bản vẽ hồ sơ (dòng sau của thông tin Giấy chứng nhận, bảng…).",
+    "Giữ các điểm mới của bản 2026.12.07.4: mục II các dòng cách đều, thẳng lề theo mục; mục III.3 hai cột, bỏ chữ \"Diện tích\"; hộp điền thửa sau tách, hợp như hộp Thông tin thửa đất."
   ]
 }

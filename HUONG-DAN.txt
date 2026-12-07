@@ -1,8 +1,20 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.4) – Bản vẽ tách thửa, hợp thửa: mục II các dòng cách đều, thẳng lề theo mục; mục III.3 hai cột; hộp điền thửa như Thông tin thửa đất
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.5) – Sửa lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng viết thêm (mục II, III.1, III.3)
+   - Lỗi: lập bản vẽ tách thửa, hợp thửa thì trang 1 chỉ còn tiêu đề các mục – các dòng thông tin thửa đất gốc (mục II), mô
+     tả (III.1), các thửa sau tách / hợp (III.3) không hiện, dù nhật ký ghi đã vẽ đủ ("bang 21/21").
+   - Nguyên nhân (đọc tệp bản vẽ DC208 trên máy): chữ viết thêm có dấu tiếng Việt (ử, ấ, đ…) tạo mới thì chương trình bản vẽ lưu
+     theo bảng mã 8 bit của máy, đổi không được nên lưu chữ rỗng – phần tử chữ vẫn có, đúng vị trí, nhưng không có chữ nào;
+     dòng chỉ có dấu chấm thì vẫn hiện. Lỗi này có từ bản 2026.12.07.2 (thông tin thửa đất thứ hai, mục III.3 không hiện).
+   - Sửa: chữ có dấu viết thêm được tạo bằng cách nhân bản chữ mẫu (dòng 1.1 của mẫu) rồi gán chữ – như cách thay tên trường
+     của mẫu đang hiện đúng – nên lưu chữ Unicode; tạo xong đọc lại kiểm tra. Áp dụng cho mọi chữ có dấu tiếng Việt Unicode
+     công cụ viết thêm lên bản vẽ (các dòng sau của thông tin Giấy chứng nhận, bảng…).
+   - Nhật ký của công cụ (gửi kèm khi báo lỗi) ghi thêm "chữ có dấu n (…) – đọc lại đúng" sau mỗi lần vẽ hồ sơ để kiểm tra.
+   - Giữ mọi điểm mới của bản 2026.12.07.4 (mục dưới).
+
+0------------------------------------------. BẢN 2026.12.07.4 – Bản vẽ tách thửa, hợp thửa: mục II các dòng cách đều, thẳng lề theo mục; mục III.3 hai cột; hộp điền thửa như Thông tin thửa đất
    - Mục II (thửa đất gốc) trên trang 1 viết lại cả mục: các dòng cách đều nhau từ dòng "II. Thửa đất gốc" tới dòng "III.";
      mục thửa (1. Thửa đất thứ nhất, 2. Thửa đất thứ hai…) cùng một lề; mục con (1.1, Giấy chứng nhận, 1.2, 1.3) và các
      dòng tiếp theo của mục (địa chỉ thửa đất, cấp ngày, địa chỉ người sử dụng, phần sau của 1.3) cùng một lề, lùi vào so
