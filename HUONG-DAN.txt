@@ -1,8 +1,22 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.10) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.11) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.10) – Vẽ khung bản đồ địa chính theo Thông tư 26: ba kiểu khung, biểu tượng mới
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.11) – Vẽ khung: sửa lỗi chữ không vẽ được trên máy dùng bảng mã TCVN3
+   - Lỗi (thử bản 2026.12.07.10 trên bản sao tờ 23): vẽ khung báo "11 phần tử lỗi: chữ … Object reference not set to an
+     instance of an object" – thiếu tên bản đồ, hệ toạ độ, các dòng ký, tên bảng…; chữ in hoa có dấu thành chữ thường (TỉNH
+     PHú THọ). Nguyên nhân: công cụ đang dùng bảng mã TCVN3, chữ đổi sang TCVN3 có các ký tự (ị, ý, õ, ồ…) mà bảng mã 8 bit
+     của Windows tiếng Việt không có – chương trình bản vẽ không tạo được chữ; TCVN3 không có mã chữ in hoa có dấu.
+   - Sửa: chữ của khung vẽ bằng chữ Unicode phông Times New Roman (như mẫu khung) – in hoa có dấu đúng, không phụ thuộc bảng
+     mã; chọn phông khác ở thẻ "Nội dung khung" (Times New Roman, Arial, Tahoma, hoặc "Phông đang dùng của công cụ"). Chữ
+     nào không ghi được thì tự tạo lại theo phông đang dùng. Chung cho mọi lệnh ghi chữ TCVN3: chữ có ị, ý, õ, ồ… không còn lỗi
+     (tạo lại theo bảng mã của máy, chương trình bản vẽ lưu đúng mã TCVN3).
+   - Vẽ khung xong mà level khung đang tắt trong khung nhìn thì tự bật để thấy khung ngay.
+   - Hỏi "Xoá khung cũ rồi vẽ khung mới?": nút mặc định là Huỷ (lỡ bấm Enter không xoá nhầm khung cũ). Xoá khung cũ của
+     chương trình khác nhận cả các ô (cell) của khung đó (bảng chắp, bảng…).
+   - Giữ mọi điểm mới của bản 2026.12.07.10 (mục dưới): vẽ khung bản đồ địa chính theo Thông tư 26, ba kiểu khung.
+
+0------------------------------------------------. BẢN 2026.12.07.10 – Vẽ khung bản đồ địa chính theo Thông tư 26: ba kiểu khung, biểu tượng mới
    - Nút / lệnh "Vẽ khung bản đồ địa chính" có biểu tượng mới (khung đôi có dấu chữ thập lưới km – không còn trùng biểu
      tượng Hồ sơ thửa đất theo mẫu) và mở hộp thoại hai thẻ: chọn vị trí tờ (chạm trên bản đồ hoặc theo các thửa trên tờ)
      → phiên hiệu mảnh, bảng chắp tự tính → kiểm tra số tờ, phá khung, nội dung ký → bấm "Vẽ khung" (mục 6d).
@@ -1567,12 +1581,14 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      cấp tỉnh duyệt (để trống: Sở Nông nghiệp và Môi trường + tên tỉnh); tháng năm đo vẽ bản đồ gốc; lần, tháng năm đo
      bổ sung / biên tập lại; các thành phần: bảng ghi chú các thửa đất nhỏ, bảng các thửa đất chỉnh lý (lấy danh sách đã
      lập ở Chỉnh lý → Bảng các thửa đất chỉnh lý của tờ này; chưa có thì kẻ 6 dòng trống), hệ toạ độ, "TỜ SỐ" ở khung
-     ngoài phía Đông (hướng ra ngoài), thước tỷ lệ; level (mặc định 63), màu.
+     ngoài phía Đông (hướng ra ngoài), thước tỷ lệ; level (mặc định 63), màu; phông chữ khung: Times New Roman (mặc định),
+     Arial, Tahoma – chữ Unicode, in hoa có dấu đúng – hoặc "Phông đang dùng của công cụ" (theo bảng mã TCVN3 / Unicode đang
+     chọn; TCVN3 không có mã chữ in hoa có dấu nên chữ in hoa có dấu hiện thành chữ thường).
    - Khung vẽ ra: khung trong (nét mảnh), khung ngoài cách 1 cm (nét đậm); vạch lưới km giữa hai khung và dấu chữ thập
      1 cm trong khung, mỗi 10 cm trên giấy; số toạ độ (số km nhỏ, ba số mét lớn) theo hướng Bắc. Phía trên: "BẢN ĐỒ ĐỊA
      CHÍNH XÃ …", phiên hiệu mảnh và "TỜ SỐ …", tỉnh, hệ toạ độ, bảng chắp. Phía dưới: tỷ lệ, "1 cm trên bản đồ bằng … m
-     trên thực địa", thước tỷ lệ, các ô ký xác nhận, chừa chỗ ký, rồi các bảng. Chữ dùng phông, bảng mã đang chọn của
-     công cụ (Unicode hoặc TCVN3). Ngày ký, tên người ký để chấm – ghi tay hoặc sửa chữ trên bản vẽ.
+     trên thực địa", thước tỷ lệ, các ô ký xác nhận, chừa chỗ ký, rồi các bảng. Ngày ký, tên người ký để chấm – ghi tay
+     hoặc sửa chữ trên bản vẽ. Vẽ xong: level khung đang tắt trong khung nhìn thì tự bật.
    - Mảnh đã có khung: bấm Vẽ khung thì hỏi xoá khung cũ rồi vẽ lại (Không: vẽ thêm, giữ khung cũ). Mọi phần tử của một
      khung chung một nhóm hình (graphic group): bật khoá nhóm hình (Graphic Group Lock) của chương trình bản vẽ thì chọn
      một nét là chọn cả khung để di chuyển; sửa chữ bằng lệnh sửa chữ như thường.

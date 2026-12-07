@@ -1,16 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.10",
+  "phienban": "2026.12.07.11",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.10.exe",
-  "kichthuoc": 2340832,
-  "sha256": "9017458fe7835c65e0c461942b47cb2a70b6309d0717e0fc3012ff10bb4d7562",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.11.exe",
+  "kichthuoc": 2342341,
+  "sha256": "f66602f427048d736b12830b8789c784577120381d58d4bebadce5a359005640",
   "thaydoi": [
-    "Vẽ khung bản đồ địa chính theo Thông tư 26: hộp thoại mới, chỉ ba kiểu khung – Đo mới (Thông tư 26), Đo đạc bổ sung, Biên tập lại; biểu tượng nút mới (khung đôi có dấu chữ thập).",
-    "Chọn vị trí tờ trên bản đồ (khung mảnh đi theo con trỏ) hoặc theo các thửa trên tờ (tự tính phá khung 10 / 20 cm); phiên hiệu mảnh và bảng chắp tự tính theo Điều 5 (1:200 … 1:10000).",
-    "Khung đúng Điều 4: khung trong 50 × 50 cm (60 × 60 cm với 1:5000, 1:10000), khung ngoài cách 1 cm, lưới km mỗi 10 cm, số toạ độ theo hướng Bắc; ký xác nhận phía Nam đúng thành phần từng kiểu khung (Điều 23).",
-    "Áp dụng Thông tư 23/2025: mẫu khung không ghi huyện, chỉ xã và tỉnh; cơ quan duyệt là Sở Nông nghiệp và Môi trường.",
-    "Xoá khung của mảnh đang chọn (khung do công cụ vẽ hoặc khung cũ); vẽ lại khi đã có khung thì hỏi xoá khung cũ.",
-    "Giữ các điểm mới của bản 2026.12.07.9: thanh công cụ gọn còn 21 nút."
+    "Vẽ khung: sửa lỗi \"Object reference not set…\" thiếu tên bản đồ, hệ toạ độ, các dòng ký khi công cụ dùng bảng mã TCVN3 – chữ khung nay là chữ Unicode phông Times New Roman, in hoa có dấu đúng (chọn được Arial, Tahoma hoặc phông đang dùng).",
+    "Ghi chữ TCVN3 có ị, ý, õ, ồ… không còn lỗi trên Windows tiếng Việt (tạo lại theo bảng mã của máy).",
+    "Vẽ khung xong tự bật level khung nếu đang tắt; hỏi xoá khung cũ mặc định là Huỷ; xoá khung cũ nhận cả ô (cell) của khung.",
+    "Giữ các điểm mới của bản 2026.12.07.10: vẽ khung bản đồ địa chính theo Thông tư 26 – đo mới, đo đạc bổ sung, biên tập lại; phiên hiệu mảnh, bảng chắp tự tính."
   ]
 }
