@@ -1,13 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.9",
+  "phienban": "2026.12.07.10",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.9.exe",
-  "kichthuoc": 2324574,
-  "sha256": "0ed9c2f4f2a530a322f576e289f9ae5ce157608d066b45a525b0f2e3a096f28b",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.10.exe",
+  "kichthuoc": 2340832,
+  "sha256": "9017458fe7835c65e0c461942b47cb2a70b6309d0717e0fc3012ff10bb4d7562",
   "thaydoi": [
-    "Thanh công cụ gọn còn 21 nút: bỏ Kết nối, Thông tin thửa đất, Tách thửa, Hợp thửa, Chia thửa theo diện tích, Bản vẽ tách thửa, hợp thửa (Mẫu số 22 – bộ mẫu cũ), Ghi kích thước cạnh, Đánh số hiệu đỉnh thửa, Cập nhật lại nhãn theo tệp thuộc tính, Thửa chênh lệch diện tích, Mở tệp thuộc tính, Lưu tệp thuộc tính.",
-    "Các lệnh này vẫn ở menu: Kết nối / Ngắt (Hệ thống), Tách thửa, Hợp thửa, Chia thửa theo diện tích (Bản đồ), Kết nối tệp thuộc tính (Hệ thống), Mẫu số 22 bộ mẫu cũ (Kết xuất → Mẫu cũ).",
-    "Giữ các điểm mới của bản 2026.12.07.8: ranh thửa luôn nằm trên nền màu loại đất; bỏ nút Tô màu theo loại đất."
+    "Vẽ khung bản đồ địa chính theo Thông tư 26: hộp thoại mới, chỉ ba kiểu khung – Đo mới (Thông tư 26), Đo đạc bổ sung, Biên tập lại; biểu tượng nút mới (khung đôi có dấu chữ thập).",
+    "Chọn vị trí tờ trên bản đồ (khung mảnh đi theo con trỏ) hoặc theo các thửa trên tờ (tự tính phá khung 10 / 20 cm); phiên hiệu mảnh và bảng chắp tự tính theo Điều 5 (1:200 … 1:10000).",
+    "Khung đúng Điều 4: khung trong 50 × 50 cm (60 × 60 cm với 1:5000, 1:10000), khung ngoài cách 1 cm, lưới km mỗi 10 cm, số toạ độ theo hướng Bắc; ký xác nhận phía Nam đúng thành phần từng kiểu khung (Điều 23).",
+    "Áp dụng Thông tư 23/2025: mẫu khung không ghi huyện, chỉ xã và tỉnh; cơ quan duyệt là Sở Nông nghiệp và Môi trường.",
+    "Xoá khung của mảnh đang chọn (khung do công cụ vẽ hoặc khung cũ); vẽ lại khi đã có khung thì hỏi xoá khung cũ.",
+    "Giữ các điểm mới của bản 2026.12.07.9: thanh công cụ gọn còn 21 nút."
   ]
 }

@@ -1,8 +1,23 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.9) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.10) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.9) – Thanh công cụ gọn: bỏ 12 nút
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.10) – Vẽ khung bản đồ địa chính theo Thông tư 26: ba kiểu khung, biểu tượng mới
+   - Nút / lệnh "Vẽ khung bản đồ địa chính" có biểu tượng mới (khung đôi có dấu chữ thập lưới km – không còn trùng biểu
+     tượng Hồ sơ thửa đất theo mẫu) và mở hộp thoại hai thẻ: chọn vị trí tờ (chạm trên bản đồ hoặc theo các thửa trên tờ)
+     → phiên hiệu mảnh, bảng chắp tự tính → kiểm tra số tờ, phá khung, nội dung ký → bấm "Vẽ khung" (mục 6d).
+   - Chỉ ba kiểu khung theo Phụ lục 22 mục III Thông tư 26/2024/TT-BTNMT: Đo mới (Thông tư 26), Đo đạc bổ sung, Biên tập
+     lại. Áp dụng sửa đổi của Thông tư 23/2025/TT-BNNMT (hiệu lực 01/7/2025): mẫu khung không ghi huyện – chỉ xã và tỉnh;
+     cơ quan cấp tỉnh là Sở Nông nghiệp và Môi trường. Thông tư 33/2017 chỉ sửa mẫu khung của Thông tư 25/2014, thông tư
+     này đã được Thông tư 26 thay thế.
+   - Theo Thông tư 26: chia mảnh, phiên hiệu mảnh (Điều 5, tỷ lệ 1:200 … 1:10000); khung trong 50 × 50 cm (60 × 60 cm với
+     1:5000, 1:10000), khung ngoài cách 1 cm, phá khung 10 / 20 cm, lưới km mỗi 10 cm trên giấy, số toạ độ theo hướng Bắc,
+     chữ thêm ở khung phía Đông hướng ra ngoài (Điều 4); ký xác nhận ngoài khung phía Nam đúng thành phần của từng kiểu khung
+     (Điều 23 khoản 1).
+   - Bỏ cách vẽ khung cũ (khung bao quanh các thửa, ghi huyện).
+   - Giữ mọi điểm mới của bản 2026.12.07.9 (mục dưới): thanh công cụ gọn, bỏ 12 nút.
+
+0-----------------------------------------------. BẢN 2026.12.07.9 – Thanh công cụ gọn: bỏ 12 nút
    - Bỏ khỏi thanh công cụ (theo lựa chọn của người dùng): Kết nối / Ngắt kết nối (công cụ tự kết nối khi mở bản đồ) ·
      Thông tin thửa đất (trùng Chọn thửa) · Tách thửa · Hợp thửa · Chia thửa theo diện tích · Bản vẽ tách thửa, hợp thửa
      đất (Mẫu số 22 – bộ mẫu cũ) · Ghi kích thước cạnh · Đánh số hiệu đỉnh thửa · Cập nhật lại nhãn theo tệp thuộc tính ·
@@ -1380,7 +1395,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
 
 6. NÚT ĐỘC LẬP TRÊN THANH CÔNG CỤ (rê chuột lên nút để xem tên)
    Chọn thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
-   Vẽ khung bản đồ · Ghi tên chủ · Triển điểm đo · Nối điểm thành ranh · Ảnh vệ tinh nền (bật / tắt, nút quả địa
+   Vẽ khung bản đồ (mục 6d) · Ghi tên chủ · Triển điểm đo · Nối điểm thành ranh · Ảnh vệ tinh nền (bật / tắt, nút quả địa
    cầu – mục 6a) · Nền màu loại đất (bật / tắt, nút ô thửa nhiều màu – mục 6c) · Chỉ đường tới thửa · Đối chiếu nhãn
    với .gtp · Diện tích trong / ngoài quy hoạch · Diện tích theo loại đất · Cập nhật từ bản đồ vào tệp thuộc tính ·
    Xuất / Nhập Excel (CSV) · Đổi phông TCVN3 ↔ Unicode · Tìm và thay chữ · Thiết lập (21 nút).
@@ -1527,6 +1542,43 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nền đè lên đường nét: gửi tệp C:\ProgramData\M8Pro\NenMau_ChanDoan.txt cho tác giả.
    - Lệnh "Tô màu theo loại đất" (vẽ vùng tô thật vào lớp 63) đã bỏ từ bản 2026.12.07.8 – chỉ dùng nền màu loại đất
      (bật / tắt); gõ tên lệnh cũ thì bật / tắt nền màu.
+
+6d. VẼ KHUNG BẢN ĐỒ ĐỊA CHÍNH THEO THÔNG TƯ 26 (nút khung đôi có dấu chữ thập · Bản đồ → Vẽ khung bản đồ địa chính)
+   - Ba kiểu khung (Phụ lục 22 mục III Thông tư 26/2024/TT-BTNMT, sửa đổi bởi Thông tư 23/2025/TT-BNNMT):
+       • Đo mới (Thông tư 26): ký đơn vị đo đạc (ngày đo vẽ xong), đơn vị kiểm tra (ngày kiểm tra), Ủy ban nhân dân xã
+         xác nhận, cơ quan cấp tỉnh duyệt.
+       • Đo đạc bổ sung: dưới tên bản đồ ghi "ĐO ĐẠC BỔ SUNG LẦN … (THÁNG … NĂM …)"; ký như đo mới.
+       • Biên tập lại: dưới tên bản đồ ghi "BIÊN TẬP LẠI LẦN … (THÁNG … NĂM …)"; bên trái ghi tờ số, tháng năm đo vẽ và
+         đơn vị đo vẽ của bản đồ gốc, tổng số thửa khi in lại (đếm các thửa có tâm trong khung); ký đơn vị thực hiện biên
+         tập, đơn vị kiểm tra, cơ quan cấp tỉnh duyệt (không có UBND xã – Điều 23 khoản 1 điểm c).
+   - Thẻ "Tạo khung":
+       • Kiểu khung, tỷ lệ (1:200 … 1:10000). Vị trí tờ: "Chọn vị trí trên bản đồ…" – chạm một điểm, khung mảnh chuẩn
+         chứa điểm đó đi theo con trỏ; hoặc "Theo các thửa trên tờ" – mảnh chứa tâm các thửa, tự tính phá khung 10 / 20 cm
+         để chứa hết thửa (thửa vượt khung quá 20 cm thì báo – chọn tỷ lệ nhỏ hơn hoặc chia tờ). Mở hộp lần sau: nhớ vị
+         trí tờ, phá khung, bảng chắp của từng tệp bản đồ; tệp chưa vẽ khung lần nào thì tự lấy theo các thửa trên tờ.
+       • Góc Tây Bắc, Đông Nam (X bắc, Y đông), phiên hiệu mảnh tự điền; gõ tay góc trùng mảnh chuẩn thì phiên hiệu tự
+         tính, không trùng thì ghi phiên hiệu bằng tay. Phiên hiệu theo Điều 5: 1:10000 "10-XXX YYY", 1:5000 "XXX YYY" (số
+         km chẵn của X, Y góc Tây Bắc), 1:2000 thêm "-1" … "-9", 1:1000 "-a" … "-d", 1:500 "-(1)" … "-(16)", 1:200
+         "-1" … "-100". Tờ số: số tờ của tờ đang mở, sửa được (nhớ cho tờ này).
+       • Phá khung trên / dưới / trái / phải: 0, 10 hoặc 20 cm (Điều 4).
+       • Bảng chắp: ghi số tờ của 8 mảnh xung quanh (rê chuột lên ô để xem phiên hiệu mảnh đó, để trống thì không ghi);
+         ô giữa là tờ này – gạch chéo trên bảng chắp.
+   - Thẻ "Nội dung khung": xã / phường, tỉnh (không ghi huyện); đơn vị đo đạc, đơn vị kiểm tra, đơn vị biên tập, cơ quan
+     cấp tỉnh duyệt (để trống: Sở Nông nghiệp và Môi trường + tên tỉnh); tháng năm đo vẽ bản đồ gốc; lần, tháng năm đo
+     bổ sung / biên tập lại; các thành phần: bảng ghi chú các thửa đất nhỏ, bảng các thửa đất chỉnh lý (lấy danh sách đã
+     lập ở Chỉnh lý → Bảng các thửa đất chỉnh lý của tờ này; chưa có thì kẻ 6 dòng trống), hệ toạ độ, "TỜ SỐ" ở khung
+     ngoài phía Đông (hướng ra ngoài), thước tỷ lệ; level (mặc định 63), màu.
+   - Khung vẽ ra: khung trong (nét mảnh), khung ngoài cách 1 cm (nét đậm); vạch lưới km giữa hai khung và dấu chữ thập
+     1 cm trong khung, mỗi 10 cm trên giấy; số toạ độ (số km nhỏ, ba số mét lớn) theo hướng Bắc. Phía trên: "BẢN ĐỒ ĐỊA
+     CHÍNH XÃ …", phiên hiệu mảnh và "TỜ SỐ …", tỉnh, hệ toạ độ, bảng chắp. Phía dưới: tỷ lệ, "1 cm trên bản đồ bằng … m
+     trên thực địa", thước tỷ lệ, các ô ký xác nhận, chừa chỗ ký, rồi các bảng. Chữ dùng phông, bảng mã đang chọn của
+     công cụ (Unicode hoặc TCVN3). Ngày ký, tên người ký để chấm – ghi tay hoặc sửa chữ trên bản vẽ.
+   - Mảnh đã có khung: bấm Vẽ khung thì hỏi xoá khung cũ rồi vẽ lại (Không: vẽ thêm, giữ khung cũ). Mọi phần tử của một
+     khung chung một nhóm hình (graphic group): bật khoá nhóm hình (Graphic Group Lock) của chương trình bản vẽ thì chọn
+     một nét là chọn cả khung để di chuyển; sửa chữ bằng lệnh sửa chữ như thường.
+   - Xoá khung: xoá khung của mảnh đang chọn trên level khung – khung vẽ bằng công cụ (theo nhóm hình), hoặc khung cũ vẽ
+     bằng chương trình khác / bản trước (nhận theo khung trong chứa tâm mảnh và vùng quanh khung); báo số phần tử và hỏi
+     trước khi xoá. Xoá nhầm: Undo (Ctrl+Z) của chương trình bản vẽ.
 
 7. TỆP THUỘC TÍNH .GTP – KẾT NỐI TRỰC TIẾP, LƯU THẲNG
    - Mở bản đồ DC208.dgn: hiện bảng kết nối, chọn sẵn DC208.gtp nếu có cùng thư mục (mục 2b); số tờ lấy
