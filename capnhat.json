@@ -1,19 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07",
+  "phienban": "2026.12.07.2",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.exe",
-  "kichthuoc": 2295500,
-  "sha256": "656af591aee9b6d3047858bb1275b74dbe15b299b4410ff6dfbcaa5b1dc067ed",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.2.exe",
+  "kichthuoc": 2300662,
+  "sha256": "2e3479873d6999898e60bec2e12823c6b49a7401108b53755b636d5e9d23fb23",
   "thaydoi": [
-    "Kết xuất → Bản vẽ tách thửa, hợp thửa đất (mẫu DGN) và Giấy chứng nhận (mẫu DGN): dùng mẫu Nghị định 101 như trích lục, trích đo – tách / hợp vẽ hai sơ đồ trước, sau (dấu phẩy 1', 2'…), bảng độ dài cạnh.",
-    "Gửi nhiều báo cáo lên GitHub không còn báo lỗi 422 (nhật ký gom một lần, bỏ dòng trùng, quá dài tự bớt).",
-    "Thanh menu, thanh công cụ gọn hơn (ô nút 25 px, biểu tượng 20 px).",
-    "Hồ sơ đã lập: nút Xoá xoá luôn, không hỏi lại.",
-    "Trích đo: sơ đồ vẽ trên level hồ sơ như trích lục; Ẩn bản đồ không còn tắt level hồ sơ đã vẽ.",
-    "Ẩn bản đồ dùng đóng băng (Global Freeze): hộp Level Display chế độ Global Freeze chọn hết lớp là hiện lại.",
-    "Mảnh trích đo: tên xã dòng trên cùng viết in hoa.",
-    "Tô sáng thửa: nét mảnh, đánh dấu cả nhãn thửa khi dịch tới thửa, tự tắt khi hết lệnh.",
-    "Tạo thửa: ghi tệp thuộc tính nhanh (trước gần một phút với tờ 634 thửa)."
+    "Bản vẽ tách thửa, hợp thửa: tên trường trong ô của mẫu (số phát hành GCN, ngày cấp, người sử dụng đất, giấy tờ, địa chỉ) tự điền theo thửa đất gốc.",
+    "Hợp thửa: mục II ghi riêng từng thửa gốc (thửa thứ nhất, thửa thứ hai…) như bản vẽ chạy ngầm.",
+    "Mục III.3: tự ghi \"Tách thửa số … thành 0N thửa như sau:\" / \"Hợp các thửa số … thành 01 thửa như sau:\" và mỗi thửa sau tách, hợp một dòng (diện tích, loại đất).",
+    "Ẩn bản đồ không đóng băng lớp nữa: hộp Level Display chế độ View Display bật lại được từng lớp (không còn màu xám).",
+    "Tên nút, mục menu không ghi đuôi .gtp (Kết nối tệp thuộc tính…, Mở tệp thuộc tính, Chọn tệp thuộc tính toàn xã…).",
+    "Giữ các điểm mới của bản 2026.12.07: bản vẽ tách thửa, hợp thửa và Giấy chứng nhận theo mẫu DGN, gửi nhiều báo cáo lên GitHub không lỗi 422, thanh công cụ gọn, tạo thửa ghi tệp thuộc tính nhanh."
   ]
 }

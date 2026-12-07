@@ -1,8 +1,31 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07) – Bản vẽ tách thửa, hợp thửa, Giấy chứng nhận theo mẫu Nghị định 101; sửa 9 lỗi báo
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.2) – Sửa 3 lỗi báo: bản vẽ tách hợp trang 1, bảng quản lý level, tên nút chức năng
+   - Bản vẽ tách thửa, hợp thửa (mẫu DGN), trang 1 điền như bản vẽ chạy ngầm (Mẫu số 22):
+     • Tên trường nằm trong ô (cell) của mẫu – soPhatHanhCu, ngayCapGCN, chuSuDung, soGiayTo, diaChiChu… – nay được thay
+       bằng dữ liệu thửa đất gốc (ô đó tách thành chữ rời trên bản vẽ, giữ level, phông chữ, vị trí); trường chưa có số liệu
+       thì bỏ trống.
+     • Hợp thửa: mục II ghi riêng từng thửa gốc – 1. Thửa đất thứ nhất là thửa đầu tiên (số thửa, tờ, diện tích, loại đất,
+       địa chỉ, Giấy chứng nhận, người sử dụng đất của chính thửa đó); 2. Thửa đất thứ hai (3. thứ ba…) ghi vào chỗ "(ghi như
+       thửa thứ nhất)" và các dòng chấm: 2.1 số thửa, tờ, diện tích, loại đất, địa chỉ; Giấy chứng nhận (số phát hành, ngày
+       cấp); 2.2 người sử dụng đất; 2.3 tình hình sử dụng đất. Số liệu chưa có thì để dòng chấm ghi tay.
+     • Mục III.3 "Tách thửa đất/ hợp thửa đất:" tự ghi "Tách thửa số 120 tờ số 15 thành 03 thửa như sau:" hoặc "Hợp các
+       thửa số 306, 307 tờ số 208 thành 01 thửa như sau:"; các dòng chấm bên dưới ghi mỗi thửa sau tách / hợp một dòng
+       "Thửa thứ nhất (121): 140,3 m² đất ở tại nông thôn" (nhiều mục đích có diện tích: "…, trong đó: đất ở tại nông thôn
+       80,0 m², đất trồng cây lâu năm 60,3 m²"); nhiều thửa thì dồn dòng, chia hai cột cho vừa trang.
+     • Diện tích ở mục II ghi dấu phẩy thập phân (699,5).
+   - Ẩn bản đồ (tự làm sau khi lập hồ sơ) không đóng băng lớp nữa: các lớp bản đồ tắt theo từng khung nhìn – hộp Level
+     Display ở chế độ View Display bấm vào lớp là bật lại, lớp không còn màu xám. Lớp bản đồ bản 2026.12.07 đã đóng băng:
+     bấm Hiện bản đồ, hoặc lập hồ sơ lần nữa – công cụ mở băng các lớp đó. Lưu ý: chế độ Global Freeze của hộp Level Display
+     chỉ bật / tắt đóng băng – lớp do công cụ ẩn bật lại bằng chế độ View Display hoặc nút Hiện bản đồ.
+   - Tên nút, mục menu không ghi đuôi tệp .gtp: Kết nối tệp thuộc tính…, Kết nối tệp thuộc tính độc lập – mọi tờ, không theo
+     bản đồ…, Mở tệp thuộc tính, Chọn tệp thuộc tính toàn xã…, Tạo thửa theo hình trong tệp thuộc tính; hộp Kết nối tệp
+     thuộc tính; ô tích Gộp thuộc tính, Đối chiếu tệp thuộc tính của từng tờ (lệnh gõ tên cũ vẫn chạy).
+   - Giữ mọi điểm mới của bản 2026.12.07 (mục dưới).
+
+0---------------------------------------. BẢN 2026.12.07 – Bản vẽ tách thửa, hợp thửa, Giấy chứng nhận theo mẫu Nghị định 101; sửa 9 lỗi báo
    - Kết xuất → Bản vẽ tách thửa, hợp thửa đất (mẫu DGN)… và Giấy chứng nhận (mẫu DGN)…: mở bảng Hồ sơ thửa đất theo mẫu
      như Phiếu đo đạc / Trích lục / Trích đo, nhớ riêng mẫu của từng loại (chọn mẫu trong thư mục HoSoThuaDat-NghiDinh101:
      trichDoTachThua…, trichDoHopThua…, GiayChungNhan…).
@@ -853,7 +876,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
 3. THANH MENU CỦA CÔNG CỤ
    (Thẻ menu chỉ có chữ, không ô, không biểu tượng. Kéo hẹp cửa sổ Biên Tập thì thẻ menu và nút lệnh tự xuống hàng, cửa sổ
     cao theo số hàng.)
-   HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính (.gtp) · Kết nối tệp thuộc tính độc lập – mọi tờ,
+   HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính · Kết nối tệp thuộc tính độc lập – mọi tờ,
              không theo bản đồ (mục 7) · Ngắt kết nối tệp thuộc tính ·
              Chuyển số tờ trong tệp thuộc tính theo tên tờ bản đồ · Gộp CSDL bản đồ và thuộc tính toàn xã
              (mục 7) · Thiết lập đơn vị hành chính · Quản lý danh mục (loại đất, giấy tờ, địa chỉ – mục 4b.4) ·
@@ -872,7 +895,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    HỒ SƠ     Sổ địa chính (Mẫu số 01/ĐK) · Sổ mục kê đất đai (Phụ lục 18) · Sổ cấp Giấy chứng nhận
              (Mẫu số 02/ĐK) · Sổ đăng ký biến động đất đai · Bảng thống kê tọa độ điểm mốc ranh giới
              (Phụ lục 14a) · Danh sách thửa và thống kê (Excel).
-   HỒ SƠ TOÀN XÃ  Gộp CSDL bản đồ và thuộc tính toàn xã · Chọn tệp thuộc tính toàn xã (.gtp) · Bảng thuộc tính
+   HỒ SƠ TOÀN XÃ  Gộp CSDL bản đồ và thuộc tính toàn xã · Chọn tệp thuộc tính toàn xã · Bảng thuộc tính
              toàn xã (kết nối độc lập, mọi tờ, mọi thửa – mục 7) · Sổ địa chính ·
              Sổ mục kê · Sổ cấp GCN · Sổ đăng ký biến động · Kê khai đăng ký (Excel) · Danh sách công khai ·
              Bảng tổng hợp PL16 · Danh sách thửa và thống kê (Excel) – toàn xã, lập từ tệp .gtp (mục 5b).
@@ -1121,7 +1144,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
 
 5b. HỒ SƠ TOÀN XÃ (menu Hồ sơ toàn xã) – LẬP TỪ TỆP THUỘC TÍNH TOÀN XÃ (.gtp), KHÔNG CẦN BẢN ĐỒ
    - TỆP THUỘC TÍNH TOÀN XÃ: tệp .gtp gộp từ các tờ (Hồ sơ toàn xã / Hệ thống → Gộp CSDL bản đồ và thuộc tính
-     toàn xã – mục 7) hoặc tệp toàn xã có sẵn. Chọn tệp: Hồ sơ toàn xã → Chọn tệp thuộc tính toàn xã (.gtp)…
+     toàn xã – mục 7) hoặc tệp toàn xã có sẵn. Chọn tệp: Hồ sơ toàn xã → Chọn tệp thuộc tính toàn xã…
      (công cụ nhớ cho lần sau). Đang kết nối tệp .gtp có từ 2 tờ trở lên thì dùng luôn tệp đó; gộp xong thì
      tệp toàn xã vừa gộp được chọn sẵn.
    - CÁC MẪU: Sổ địa chính (Mẫu số 01/ĐK – mỗi tờ một tệp PDF) · Sổ mục kê đất đai (Phụ lục 18 – mỗi tờ một
@@ -1208,8 +1231,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      đồ đang mở (đang hiện, không đóng băng) – Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp bản đồ – mở lại
      chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện lại đúng các lớp
      đã nhớ – lớp bạn đã tắt vẫn tắt, không bật thêm lớp nào (tự làm khi bấm Chọn thửa, Lập hồ sơ); bản đồ bị ẩn từ bản
-     trước 2026.12.05.7 (chưa nhớ) thì nút bật các lớp có đối tượng. Ẩn bản đồ đóng băng các lớp bản đồ (Global Freeze) –
-     hộp Level Display ở chế độ Global Freeze chọn hết lớp là hiện lại; lớp hồ sơ gồm cả mọi level có phần tử hồ sơ đã vẽ
+     trước 2026.12.05.7 (chưa nhớ) thì nút bật các lớp có đối tượng. Ẩn bản đồ tắt các lớp bản đồ theo từng khung nhìn,
+     không đóng băng – hộp Level Display ở chế độ View Display bấm vào lớp là bật lại; lớp hồ sơ gồm cả mọi level có phần tử hồ sơ đã vẽ
      trên bản đồ mà không có phần tử bản đồ (khung trong, khung ngoài, level tên riêng của mẫu trích đo…). Ẩn hồ sơ / Hiện
      hồ sơ: ẩn / hiện các lớp hồ sơ theo từng khung nhìn (như hộp Level Display chế độ View Display).
    - XUẤT KẾT QUẢ (một thửa hay nhiều thửa chung một chỗ): Kết quả – Hồ sơ thửa đất (DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS
@@ -1386,7 +1409,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Tạo thửa từ ranh trên bản đồ rồi tự liên kết với tệp theo tâm thửa / số thửa. Nếu chưa đọc được ranh:
      thửa được dựng theo hình trong tệp (vẫn chọn thửa, phóng tới, trích lục, sơ đồ… được).
    - KẾT NỐI ĐỘC LẬP (tệp toàn xã đã gộp, hoặc tệp bất kỳ – không cần tờ bản đồ ứng với tệp): Hệ thống → "Kết nối
-     tệp thuộc tính độc lập – mọi tờ, không theo bản đồ (.gtp)…", hoặc Hồ sơ toàn xã → "Bảng thuộc tính toàn xã"
+     tệp thuộc tính độc lập – mọi tờ, không theo bản đồ…", hoặc Hồ sơ toàn xã → "Bảng thuộc tính toàn xã"
      (mở tệp toàn xã đã chọn / vừa gộp); gộp CSDL toàn xã xong công cụ hỏi kết nối độc lập luôn.
        • Bảng thông tin thuộc tính hiện đủ mọi tờ, mọi thửa trong tệp, xếp theo tờ rồi số thửa (bấm tiêu đề cột
          Số tờ / Số thửa để đảo chiều). Nút "Mọi tờ": chọn một tờ để lọc, hoặc chuyển sang kết nối tệp theo tờ
@@ -1397,7 +1420,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
          → CSV: xuất đúng các dòng đang hiện (mọi tờ).
        • Không liên kết thửa trên bản đồ và KHÔNG GHI GÌ TỪ BẢN ĐỒ VÀO TỆP: tạo thửa, cập nhật từ bản đồ, đối chiếu
          nhãn, tách / hợp thửa, cắt ranh đều không chạm vào tệp đang kết nối độc lập (công cụ báo rõ). Mở tờ bản đồ
-         khác vẫn giữ kết nối độc lập. Muốn làm việc theo tờ: Hệ thống → Kết nối tệp thuộc tính (.gtp).
+         khác vẫn giữ kết nối độc lập. Muốn làm việc theo tờ: Hệ thống → Kết nối tệp thuộc tính…
        • Hồ sơ toàn xã dùng luôn tệp đang kết nối độc lập (tệp có từ 2 tờ trở lên).
    - SỬA ĐẾN ĐÂU LƯU THẲNG VÀO TỆP .GTP ĐẾN ĐÓ (giữ nguyên mã hoá như tệp gốc). Bản gốc trước khi sửa được
      giữ lại một lần mỗi lần mở: DC208.gtp.bak. Tắt tự lưu: Thiết lập → 7 → "Lưu thẳng…" (khi đó, lúc lập
