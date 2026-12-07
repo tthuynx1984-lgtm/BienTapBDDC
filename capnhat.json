@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.7",
+  "phienban": "2026.12.07.8",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.7.exe",
-  "kichthuoc": 2324536,
-  "sha256": "868e247b870d53d3b838508aeafe161e6f115405e934ee958aa0b8301f364fed",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.8.exe",
+  "kichthuoc": 2323964,
+  "sha256": "29074f1b303ad8def7387fef83f520ad78b3d7bd0d323e6f888550efd8c4fd76",
   "thaydoi": [
-    "Tạo thửa: phần tách ra từ một thửa tự lấy số mới = số lớn nhất của tờ trong tệp thuộc tính + 1, không còn trùng số thửa gốc (kể cả khi thửa đã được dựng lại trước lúc bấm Tạo thửa); phần chứa tâm cũ giữ số cũ.",
-    "Tâm thửa: tạo thửa xong xoá ký hiệu tâm cũ, vẽ lại tâm mọi thửa đúng vị trí theo ranh thửa (trọng tâm hình thửa) và ghi tâm mới vào tệp thuộc tính.",
-    "Giữ các điểm mới của bản 2026.12.07.6: chữ có dấu viết thêm lên bản vẽ tách thửa, hợp thửa hiện đủ (chép từ chữ của tệp mẫu, đọc lại từng chữ)."
+    "Nền màu loại đất nằm dưới mọi đường nét: vùng tô đặt mức ưu tiên hiển thị thấp nhất (-500), ranh thửa level 10, 23, 31, 32, nhãn, chữ luôn hiện trên màu nền, đúng màu, nét của từng level.",
+    "Bỏ đường viền một màu vẽ thêm theo ranh từng thửa (đè mất màu riêng của ranh level 23, 31, 32).",
+    "Bỏ nút \"Tô màu theo loại đất\" (vẽ vùng tô thật vào level 63): chỉ còn nút \"Nền màu loại đất (bật / tắt)\"; gõ tên lệnh cũ thì bật / tắt nền màu.",
+    "Giữ các điểm mới của bản 2026.12.07.7: Tạo thửa – phần tách tự lấy số mới lớn nhất + 1, tâm thửa vẽ lại theo ranh thửa."
   ]
 }

@@ -1,8 +1,22 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.7) – Tạo thửa: thửa tách ra tự lấy số mới; tâm thửa vẽ lại đúng theo ranh thửa
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.8) – Ranh thửa luôn nằm trên nền màu loại đất; bỏ nút Tô màu theo loại đất
+   - NỀN MÀU LOẠI ĐẤT NẰM DƯỚI MỌI ĐƯỜNG NÉT: vùng tô của nền đặt mức ưu tiên hiển thị (Priority) thấp nhất của bản vẽ 2D
+     (-500), nên đường ranh thửa level 10, 23, 31, 32 – cùng nhãn, chữ và mọi đường khác của bản đồ – luôn hiện trên màu
+     nền, đúng màu, nét, kiểu đường của từng level. Bản trước nền cùng mức ưu tiên 0 với đường nét nên có thể đè lên ranh
+     (nhất là khi bật hiển thị trong suốt hoặc bật cùng ảnh vệ tinh nền).
+   - Bỏ đường viền vẽ thêm theo ranh từng thửa bằng một màu, một nét (màu hay dùng của level 10): viền này đè lên ranh của
+     các level khác, làm mất màu riêng của ranh level 23, 31, 32. Nay ranh hiện đúng như trên bản đồ.
+   - BỎ NÚT "TÔ MÀU THEO LOẠI ĐẤT" trên thanh công cụ (lệnh vẽ vùng tô thật vào level 63 của bản đồ, vùng tô nằm đè lên
+     ranh). Chỉ còn nút "Nền màu loại đất (bật / tắt)" (nút ô thửa nhiều màu, Bản đồ → Nền màu loại đất) – nền chỉ hiển
+     thị, không vẽ gì vào tệp DGN. Gõ tên lệnh cũ thì bật / tắt nền màu. Ô "Tô màu loại đất – level" trong Thiết lập cũng
+     bỏ. Vùng tô đã vẽ bằng nút cũ (nếu có) vẫn nằm trên level 63 của tệp: xoá các vùng tô đó bằng lệnh của chương trình
+     bản vẽ nếu không cần.
+   - Giữ mọi điểm mới của bản 2026.12.07.7 (mục dưới): Tạo thửa – thửa tách ra tự lấy số mới, tâm thửa vẽ lại theo ranh.
+
+0---------------------------------------------. BẢN 2026.12.07.7 – Tạo thửa: thửa tách ra tự lấy số mới; tâm thửa vẽ lại đúng theo ranh thửa
    - Lỗi: vẽ đường ranh chia một thửa rồi bấm Tạo thửa, phần tách ra mang trùng số thửa gốc (thửa 459 tờ 208 – bảng thuộc
      tính báo "Số thửa 459 đã có trong tờ 208", phần đó không ghi được vào tệp thuộc tính). Nguyên nhân: sau khi vẽ ranh, bảng
      thuộc tính đang mở (hoặc chọn thửa…) đã dựng lại thửa trước, nên lúc bấm Tạo thửa không còn thửa cũ để so; phần mang nhãn
@@ -1356,7 +1370,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    Kết nối / Ngắt · Chọn thửa · Thông tin thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Tách thửa · Hợp thửa ·
    Chia thửa theo diện tích ·
    Bản vẽ tách thửa, hợp thửa đất (Mẫu số 22) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
-   Ghi kích thước cạnh · Đánh số hiệu đỉnh · Vẽ khung bản đồ · Tô màu theo loại đất · Ghi tên chủ ·
+   Ghi kích thước cạnh · Đánh số hiệu đỉnh · Vẽ khung bản đồ · Ghi tên chủ ·
    Triển điểm đo · Nối điểm thành ranh · Đối chiếu nhãn với .gtp · Cập nhật lại nhãn theo .gtp ·
    Thửa chênh lệch diện tích · Diện tích trong / ngoài quy hoạch · Diện tích theo loại đất ·
    Mở / Cập nhật / Lưu tệp thuộc tính · Xuất / Nhập Excel (CSV) · Đổi phông TCVN3 ↔ Unicode ·
@@ -1477,8 +1491,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      TẮT: bấm nút lần nữa.
    - LỚP HIỂN THỊ: nền gán lớp Default (đổi ở Thiết lập → 4 → "Nền màu loại đất – lớp hiển thị"; tên lớp không có
      trong bản vẽ thì dùng Default). Nền chỉ hiển thị, không tạo lớp mới, không vẽ phần tử nào vào bản đồ.
-   - KHÔNG ẢNH HƯỞNG BẢN ĐỒ: nền là lớp hiển thị tạm trên khung nhìn, vẽ trước mọi đối tượng – đường ranh,
-     nhãn, chữ luôn nằm trên nền. Nền không phải phần tử của bản vẽ: không thêm, sửa, xoá phần tử nào trong tệp
+   - KHÔNG ẢNH HƯỞNG BẢN ĐỒ: nền là lớp hiển thị tạm trên khung nhìn, vẽ trước mọi đối tượng và đặt mức ưu tiên
+     hiển thị thấp nhất (-500) – đường ranh thửa (level 10, 23, 31, 32…), nhãn, chữ luôn nằm trên nền, đúng màu, nét,
+     kiểu đường của từng level. Nền không phải phần tử của bản vẽ: không thêm, sửa, xoá phần tử nào trong tệp
      DGN, không vào Undo, không chọn, không bắt điểm, không tính vào Fit View, không in. Vẽ, sửa, Undo trên bản
      đồ không làm mất hay xê dịch nền. Tự gỡ khi tắt, ngắt kết nối, đóng công cụ, đóng / đổi tệp bản đồ (tệp
      mới tự tạo thửa và tô lại nếu nền còn bật).
@@ -1499,7 +1514,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      công cụ dùng màu gần nhất trong bảng màu của tệp và báo trên thanh trạng thái. Để hiện đúng màu,
      bảng màu mở rộng của tệp có thể được ghi thêm vài màu (không đổi đối tượng nào). Màu sai hoặc
      nền đè lên đường nét: gửi tệp C:\ProgramData\M8Pro\NenMau_ChanDoan.txt cho tác giả.
-   - Lệnh "Tô màu theo loại đất" (thanh công cụ) vẫn giữ: vẽ vùng tô thật vào lớp 63 khi cần in bản đồ màu.
+   - Lệnh "Tô màu theo loại đất" (vẽ vùng tô thật vào lớp 63) đã bỏ từ bản 2026.12.07.8 – chỉ dùng nền màu loại đất
+     (bật / tắt); gõ tên lệnh cũ thì bật / tắt nền màu.
 
 7. TỆP THUỘC TÍNH .GTP – KẾT NỐI TRỰC TIẾP, LƯU THẲNG
    - Mở bản đồ DC208.dgn: hiện bảng kết nối, chọn sẵn DC208.gtp nếu có cùng thư mục (mục 2b); số tờ lấy
@@ -1675,8 +1691,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
 10. LƯU Ý
    - Mọi chữ, đường do công cụ vẽ đều nằm trong tệp DGN đang mở; dùng Undo của MicroStation nếu cần
      hoàn tác (sửa nhiều chỗ một lần: Edit → Set Mark trước, rồi Undo Other → To Mark).
-   - Tô màu loại đất: vẽ trên lớp riêng (mặc định 63), tô lại sẽ thay vùng tô cũ; tắt lớp đó khi in nếu
-     không cần.
+   - Nền màu loại đất chỉ hiển thị trên khung nhìn, không vẽ gì vào tệp DGN (lệnh tô màu vào lớp 63 đã bỏ từ bản
+     2026.12.07.8).
    - Thuộc tính nhập khi chưa có tệp .gtp được lưu tại %APPDATA%\M8Pro\thuoctinh\.
    - Thư viện đi kèm trong BienTapBDDC\lib: sql.js (giấy phép MIT) và SheetJS (giấy phép Apache 2.0),
      văn bản giấy phép đặt cùng thư mục.
