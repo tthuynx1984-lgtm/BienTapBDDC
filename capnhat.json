@@ -1,12 +1,19 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.06.5",
-  "ngay": "06/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.06.5.exe",
-  "kichthuoc": 2284970,
-  "sha256": "72f73ebb9f7426b325e187beb3f600250101dfc3c3afc2f3db5d1c4246b74bf6",
+  "phienban": "2026.12.07",
+  "ngay": "07/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.exe",
+  "kichthuoc": 2295500,
+  "sha256": "656af591aee9b6d3047858bb1275b74dbe15b299b4410ff6dfbcaa5b1dc067ed",
   "thaydoi": [
-    "Thanh menu: các thẻ Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất bỏ ô, chỉ còn chữ; trỏ chuột vào hoặc đang mở menu mới hiện nền vừa khít chữ.",
-    "Giữ các điểm mới của bản 2026.12.06.4: thẻ menu không biểu tượng, cửa sổ hẹp thì thẻ menu và nút tự xuống hàng, cửa sổ cao theo số hàng."
+    "Kết xuất → Bản vẽ tách thửa, hợp thửa đất (mẫu DGN) và Giấy chứng nhận (mẫu DGN): dùng mẫu Nghị định 101 như trích lục, trích đo – tách / hợp vẽ hai sơ đồ trước, sau (dấu phẩy 1', 2'…), bảng độ dài cạnh.",
+    "Gửi nhiều báo cáo lên GitHub không còn báo lỗi 422 (nhật ký gom một lần, bỏ dòng trùng, quá dài tự bớt).",
+    "Thanh menu, thanh công cụ gọn hơn (ô nút 25 px, biểu tượng 20 px).",
+    "Hồ sơ đã lập: nút Xoá xoá luôn, không hỏi lại.",
+    "Trích đo: sơ đồ vẽ trên level hồ sơ như trích lục; Ẩn bản đồ không còn tắt level hồ sơ đã vẽ.",
+    "Ẩn bản đồ dùng đóng băng (Global Freeze): hộp Level Display chế độ Global Freeze chọn hết lớp là hiện lại.",
+    "Mảnh trích đo: tên xã dòng trên cùng viết in hoa.",
+    "Tô sáng thửa: nét mảnh, đánh dấu cả nhãn thửa khi dịch tới thửa, tự tắt khi hết lệnh.",
+    "Tạo thửa: ghi tệp thuộc tính nhanh (trước gần một phút với tờ 634 thửa)."
   ]
 }

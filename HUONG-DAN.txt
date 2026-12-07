@@ -1,8 +1,37 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 06/12/2026 (2026.12.06.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.06.5) – Thẻ menu chính chỉ còn chữ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07) – Bản vẽ tách thửa, hợp thửa, Giấy chứng nhận theo mẫu Nghị định 101; sửa 9 lỗi báo
+   - Kết xuất → Bản vẽ tách thửa, hợp thửa đất (mẫu DGN)… và Giấy chứng nhận (mẫu DGN)…: mở bảng Hồ sơ thửa đất theo mẫu
+     như Phiếu đo đạc / Trích lục / Trích đo, nhớ riêng mẫu của từng loại (chọn mẫu trong thư mục HoSoThuaDat-NghiDinh101:
+     trichDoTachThua…, trichDoHopThua…, GiayChungNhan…).
+     Bản vẽ tách thửa, hợp thửa: Chọn thửa → chạm lần lượt các thửa (tách: các thửa sau tách; hợp: các thửa cần hợp),
+     chuột phải để xong → Lập hồ sơ. Mẫu có hai khung sơ đồ: khung Level 24 vẽ các thửa đang chọn, khung Level 25 vẽ thửa
+     tổng – tách: thửa gốc trước khi tách (số thửa gốc theo thửa cũ ghi trong tệp thuộc tính, hoặc số tạm 702-1, 702-2…);
+     hợp: thửa sau hợp, nhãn 330+331, ranh chung cũ vẽ nét đứt. Số hiệu đỉnh đánh vòng ranh ngoài trước, sơ đồ sau tách /
+     sau hợp có dấu phẩy (1', 2'…), đỉnh chung chỉ ghi một số. Bảng 3.3 điền đoạn "1' - 2'" và chiều dài cạnh của sơ đồ
+     sau. Các trường soThuTuThuaCu, tongDienTich, mdsd, soPhatHanhCu, ngayCapGCN, soGiayTo… tự điền theo tệp thuộc tính.
+     Giấy chứng nhận: thongTinChu (Ông / Bà, họ tên, giấy tờ nhân thân), thongTinThua (a) thửa đất số, tờ bản đồ số;
+     b) địa chỉ; c) diện tích, bằng chữ; d) hình thức sử dụng; đ) mục đích sử dụng; e) thời hạn; g) nguồn gốc – mục tệp
+     thuộc tính chưa có thì để trống để ghi tay), soVaoSo, maVach; sơ đồ thửa vẽ vào khung III như các hồ sơ khác.
+   - Đề xuất sửa → Gửi lên GitHub (tích nhiều báo cáo): hết báo "GitHub báo lỗi 422" – nhật ký của các báo cáo gom một lần
+     ở cuối, bỏ dòng trùng; báo lỗi vẫn quá dài thì tự bớt nhật ký cũ (GitHub nhận tối đa 65.536 ký tự); lỗi khác của
+     GitHub ghi kèm lời giải thích của GitHub.
+   - Thanh menu, thanh công cụ gọn hơn: chữ thẻ menu cỡ thường, ô nút 25 px, biểu tượng 20 px.
+   - Hồ sơ đã lập trên bản đồ: nút Xoá (Trang mẫu, Sơ đồ thửa) xoá luôn, không hỏi lại.
+   - Trích đo (mẫu 2025 không ghi ChuyenLevel): sơ đồ vẽ trên level hồ sơ như trích lục – cạnh, nhãn, số hiệu đỉnh không
+     còn nằm trên level ranh, level nhãn của bản đồ; Ẩn bản đồ giữ hiện mọi level hồ sơ đã vẽ (khung trong, khung ngoài,
+     level tên riêng của mẫu…), không tắt theo bản đồ.
+   - Ẩn bản đồ nay đóng băng các lớp bản đồ (Global Freeze): trong hộp Level Display ở chế độ Global Freeze chọn hết lớp là
+     hiện lại; nút Hiện bản đồ vẫn bật lại đúng các lớp đã nhớ.
+   - Mảnh trích đo: tên xã ở dòng trên cùng viết in hoa (XÃ TAM DƯƠNG).
+   - Tô sáng thửa: nét mảnh; có khung đánh dấu nhãn thửa (số thửa, loại đất, diện tích) khi chọn thửa, khi dịch tới thửa
+     trong bảng thuộc tính, hộp Thông tin thửa đất; tự tắt khi hết lệnh (chọn thửa xong, chuột phải thôi chọn, đóng hộp).
+   - Tạo thửa: ghi tệp thuộc tính nhanh – gom mọi câu ghi thành một lần ghi (trước mất gần một phút với tờ 634 thửa).
+   - Giữ mọi điểm mới của bản 2026.12.06.5 (mục dưới).
+
+0--------------------------------------. BẢN 2026.12.06.5 – Thẻ menu chính chỉ còn chữ
    - Các thẻ Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất bỏ ô nền, chỉ còn chữ, khoảng cách theo độ dài chữ.
      Trỏ chuột vào thẻ: nền sáng vừa khít chữ; đang mở menu: nền xanh đậm, chữ trắng.
    - Giữ mọi điểm mới của bản 2026.12.06.4 (mục dưới).
@@ -848,7 +877,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
              Sổ mục kê · Sổ cấp GCN · Sổ đăng ký biến động · Kê khai đăng ký (Excel) · Danh sách công khai ·
              Bảng tổng hợp PL16 · Danh sách thửa và thống kê (Excel) – toàn xã, lập từ tệp .gtp (mục 5b).
    KẾT XUẤT  Hồ sơ thửa đất theo mẫu… (mục 5c) · Phiếu đo đạc chỉnh lý thửa đất (mẫu DGN) · Trích lục bản đồ
-             địa chính (mẫu DGN) · Trích đo bản đồ địa chính (mẫu DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS (ảnh PNG) ·
+             địa chính (mẫu DGN) · Trích đo bản đồ địa chính (mẫu DGN) · Bản vẽ tách thửa, hợp thửa đất (mẫu DGN) ·
+             Giấy chứng nhận (mẫu DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS (ảnh PNG) ·
              Lập hồ sơ cho nhiều thửa · Shapefile (VN-2000) · GeoJSON (WGS84) · Toạ độ đỉnh thửa (thửa đang chọn / các
              thửa / cả tờ ra Excel .csv: tờ, thửa, loại đất, diện tích, điểm, X, Y, cạnh tới điểm sau; Google Earth .kml:
              ranh thửa toạ độ WGS84, thêm điểm đỉnh nếu chọn) ·
@@ -1115,8 +1145,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      giấy); Thông số (.ini) cùng tên đặt cạnh tệp mẫu thì tự chọn. Tệp nền: tệp DGN trống làm nền khi lưu hồ sơ ra tệp
      riêng (để trống: dùng bản sao trống của chính bản đồ đang mở – cùng đơn vị, cùng level). Thư mục ILIS: nơi lưu sơ đồ
      ILIS (sơ đồ thửa đất nhập vào hệ thống thông tin đất đai để in Giấy chứng nhận – DGN, ảnh). Ô đường dẫn hẹp hiện phần
-     cuối (tên tệp), rê chuột lên ô để xem đủ đường dẫn. Mở bằng Kết xuất → Phiếu đo đạc / Trích lục / Trích đo (mẫu DGN)
-     thì bảng nhớ riêng mẫu, thông số đã chọn cho từng loại.
+     cuối (tên tệp), rê chuột lên ô để xem đủ đường dẫn. Mở bằng Kết xuất → Phiếu đo đạc / Trích lục / Trích đo / Bản vẽ
+     tách thửa, hợp thửa / Giấy chứng nhận (mẫu DGN) thì bảng nhớ riêng mẫu, thông số đã chọn cho từng loại.
      Nội dung sơ đồ và cách đọc thông tin từ nhãn ghi trong tệp thông số: mục [SoDoHinhThe] – VeCanhThua, VeRauThua,
      VeMocDinhThua, VeSoHieuDinhThua, VeNhanThua, VeNhanTuCan (số thửa liền kề), VeChieuDaiCanhThua, BangChieuDai (bảng
      chiều dài cạnh của sơ đồ ILIS), VeGiaoThongThuyHe, CatTheoKhung (lấy cả ranh trong khung) = True / False;
@@ -1151,18 +1181,23 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      đã có phần tử khác thì công cụ báo trước. Cả tờ hồ sơ được phóng theo tỷ lệ sơ đồ (in vùng khung trang ở tỷ lệ 1:N
      là đúng khổ giấy của mẫu), sơ đồ thửa vẽ đúng toạ độ thật: cạnh thửa trên level CanhThua (37); râu, mốc đỉnh (chấm
      tròn tô đặc), số hiệu đỉnh, nhãn thửa, số thửa liền kề trên level RauThua (38) khi tệp thông số có [Levels]
-     ChuyenLevel=True (phiếu đo đạc chỉnh lý, trích lục) – không vẽ lên level nhãn của bản đồ (6, 7, 3) nên ẩn bản đồ
-     là ẩn hết nhãn bản đồ; chiều dài cạnh trên level NhanChieuDaiCanhThua (30). Tệp thông số không có ChuyenLevel thì
-     vẽ theo level từng mục. Level trùng level ranh / level nhãn của bản đồ (Thiết lập) thì sơ đồ tự vẽ sang level khác
-     để không trùng ranh. Nhãn thửa chính là ô (cell) N_THUA (loại đất, số thửa, gạch ngang, diện tích), số thửa liền kề
+     ChuyenLevel=True (phiếu đo đạc chỉnh lý, trích lục) hoặc không ghi ChuyenLevel (trích đo 2025) – không vẽ lên level
+     nhãn của bản đồ (6, 7, 3) nên ẩn bản đồ là ẩn hết nhãn bản đồ; chiều dài cạnh trên level NhanChieuDaiCanhThua (30).
+     Chỉ tệp thông số ghi ChuyenLevel=False mới vẽ theo level từng mục. Level trùng level ranh / nhãn / tâm thửa của bản
+     đồ (Thiết lập) thì sơ đồ tự vẽ sang level hồ sơ khác (37, 38…) và ô Sơ đồ thửa ghi đúng level đó.
+     Mẫu có khung sơ đồ thứ hai (LevelKhungSoDoHinhTheCopy – bản vẽ tách thửa, hợp thửa Nghị định 101): khung chính vẽ các
+     thửa đã chạm, khung thứ hai vẽ thửa tổng (VeTachThua=True: thửa gốc trước khi tách; không: thửa sau hợp, ranh chung cũ
+     nét đứt); VeDauPhayTachThua / VeDauPhayHopThua: số hiệu đỉnh sơ đồ sau có dấu phẩy; bảng chỉ có tt (đoạn) và cd cùng
+     dòng là bảng độ dài cạnh của sơ đồ sau. Chữ nội dung nhiều dòng (thongTinChu, thongTinThua của Giấy chứng nhận) vẽ
+     dòng đầu vào chữ mẫu, các dòng sau ngay dưới, dòng dài tự xuống dòng trong bề rộng trang. Nhãn thửa chính là ô (cell) N_THUA (loại đất, số thửa, gạch ngang, diện tích), số thửa liền kề
      là ô N_LIENKE. Đỉnh thửa đánh số theo chiều kim đồng hồ từ đỉnh Tây Bắc; giữ đỉnh gãy và đỉnh có ranh thửa khác đi
      tới, bỏ điểm thẳng hàng. Bảng toạ độ điền bảng trang 1, dài hơn thì điền tiếp các bảng trang 2 (dòng đầu bảng sau
      nhắc lại đỉnh cuối bảng trước để đủ chiều dài cạnh). Chữ dài vượt mép trang tự thu hẹp bề rộng.
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
      Ô Trang mẫu / Sơ đồ thửa (các level của trang mẫu và của sơ đồ thửa, mặc định theo tệp thông số, ví dụ 24,56,60,61,62
      và 37,38,30) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút
-     Xoá xoá phần tử mẫu / phần tử sơ đồ của các hồ sơ công cụ đã lập trên bản đồ (công cụ ghi sổ từng phần tử đã vẽ, không
-     đụng phần tử khác trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu ra tệp DGN.
+     Xoá xoá luôn (không hỏi lại) phần tử mẫu / phần tử sơ đồ của các hồ sơ công cụ đã lập trên bản đồ (công cụ ghi sổ từng
+     phần tử đã vẽ, không đụng phần tử khác trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu ra tệp DGN.
      Thêm đối tượng (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn các đối tượng cần đưa vào sơ đồ (ranh
      cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn của chương trình bản vẽ rồi bấm: đối
      tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu đường), phần vượt khung cắt theo
@@ -1173,8 +1208,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      đồ đang mở (đang hiện, không đóng băng) – Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp bản đồ – mở lại
      chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện lại đúng các lớp
      đã nhớ – lớp bạn đã tắt vẫn tắt, không bật thêm lớp nào (tự làm khi bấm Chọn thửa, Lập hồ sơ); bản đồ bị ẩn từ bản
-     trước 2026.12.05.7 (chưa nhớ) thì nút bật các lớp có đối tượng. Ẩn hồ sơ / Hiện hồ sơ: ẩn / hiện các lớp hồ sơ. Bật /
-     tắt theo từng khung nhìn như hộp Level Display (View Display) nên vẫn bật / tắt được lớp bằng tay trong hộp đó.
+     trước 2026.12.05.7 (chưa nhớ) thì nút bật các lớp có đối tượng. Ẩn bản đồ đóng băng các lớp bản đồ (Global Freeze) –
+     hộp Level Display ở chế độ Global Freeze chọn hết lớp là hiện lại; lớp hồ sơ gồm cả mọi level có phần tử hồ sơ đã vẽ
+     trên bản đồ mà không có phần tử bản đồ (khung trong, khung ngoài, level tên riêng của mẫu trích đo…). Ẩn hồ sơ / Hiện
+     hồ sơ: ẩn / hiện các lớp hồ sơ theo từng khung nhìn (như hộp Level Display chế độ View Display).
    - XUẤT KẾT QUẢ (một thửa hay nhiều thửa chung một chỗ): Kết quả – Hồ sơ thửa đất (DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS
      (ảnh PNG). Thửa đang chọn (mẫu nhiều thửa: các thửa đã chạm – một hồ sơ chung), hoặc Số thửa: 12, 15, 20-25 (mỗi thửa
      một hồ sơ; khoảng ghi bằng gạch nối; số thửa tạm có gạch nối như 45-1 có trên bản đồ thì lấy đúng thửa đó). Lưu ra
