@@ -1,9 +1,10 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.12) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.13) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.12) – Vẽ khung: sửa lỗi chữ không vẽ được trên máy dùng bảng mã TCVN3
-   - Bản 2026.12.07.11 không dựng được trên máy (lỗi biên dịch, máy giữ bản trước): bản này sửa lỗi đó, nội dung như dưới.
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.13) – Vẽ khung: sửa lỗi chữ không vẽ được trên máy dùng bảng mã TCVN3
+   - Bản 2026.12.07.11 không dựng được trên máy (lỗi biên dịch); bản 2026.12.07.12 vẽ khung đủ chữ nhưng chưa lấy được phông
+     Times New Roman (lỗi gọi hàm tìm phông – chữ khung theo phông đang dùng). Bản này sửa cả hai, nội dung như dưới.
    - Lỗi (thử bản 2026.12.07.10 trên bản sao tờ 23): vẽ khung báo "11 phần tử lỗi: chữ … Object reference not set to an
      instance of an object" – thiếu tên bản đồ, hệ toạ độ, các dòng ký, tên bảng…; chữ in hoa có dấu thành chữ thường (TỉNH
      PHú THọ). Nguyên nhân: công cụ đang dùng bảng mã TCVN3, chữ đổi sang TCVN3 có các ký tự (ị, ý, õ, ồ…) mà bảng mã 8 bit
