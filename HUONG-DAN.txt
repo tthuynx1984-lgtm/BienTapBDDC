@@ -1,8 +1,36 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.2) – Sửa 3 lỗi báo: bản vẽ tách hợp trang 1, bảng quản lý level, tên nút chức năng
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.3) – Bản vẽ tách thửa, hợp thửa: hộp sửa thông tin, số thửa tạm, căn lề như mẫu; tô sáng nhãn thửa
+   - Hộp "Thông tin bản vẽ tách thửa / hợp thửa" hiện ra khi bấm Lập hồ sơ với mẫu bản vẽ tách thửa, hợp thửa (đã chạm từ
+     2 thửa), trước khi đặt trang. Sửa trực tiếp trên bảng rồi bấm "Lập bản vẽ" (Huỷ: thôi lập):
+     • Thửa đất gốc (mục II): số thửa, tờ, diện tích, loại đất, số phát hành GCN, ngày cấp. Hợp thửa: mỗi thửa trước hợp
+       một dòng.
+     • Các thửa sau tách (tách thửa) / thửa đất sau hợp (hợp thửa): số thửa, diện tích, mục đích sử dụng và diện tích từng
+       mục đích – ghi ký hiệu và diện tích cách nhau dấu chấm phẩy, ví dụ  ONT: 100; CLN: 300  (mục cuối để trống diện
+       tích thì lấy phần còn lại của diện tích thửa). Tách thửa điền sẵn số thửa tạm theo thửa gốc: tách thửa 123 thì
+       123-1, 123-2… theo thứ tự đã chạm.
+     • Mô tả, mục đích (mục III.1): chọn câu gợi ý hoặc gõ; để trống thì giữ dòng chấm của mẫu.
+     Nút "Điền lại theo bản đồ" trả về số liệu trên bản đồ, tệp thuộc tính. Lập lại bản vẽ cho cùng các thửa trong phiên
+     làm việc thì hộp điền sẵn như lần trước. Xuất kết quả (không hỏi) dùng số liệu điền sẵn.
+   - Sơ đồ sau tách ghi số thửa tạm (123-1, 123-2…) và ký hiệu loại đất theo mục đích đã nhập; sơ đồ sau hợp ghi số thửa
+     sau hợp đã nhập.
+   - Mục III.3 ghi mỗi thửa sau tách / hợp một dòng, chi tiết diện tích theo mục đích chỉ gồm ký hiệu loại đất và diện tích,
+     đơn vị mét vuông m²:  Thửa thứ nhất (123-1): Diện tích 400,0 m²; Trong đó: ONT: 100,0 m²; CLN: 300,0 m²
+     Diện tích trên trang 1 của bản vẽ ghi m² (không ghi m2).
+   - Căn lề như mẫu: các dòng viết thêm (thửa thứ hai… ở mục II, mục III.1, câu và các dòng mục III.3) đặt theo gốc chữ và
+     canh lề của chữ mẫu – dòng 2.1 thẳng lề dòng 1.1, Giấy chứng nhận thẳng lề Giấy chứng nhận, 2.2 thẳng lề 1.2, 2.3
+     thẳng lề 1.3; câu mục III.3 canh trái thẳng lề mục III.1, III.2 (bản trước câu bị lệch sang phải). Bản 2026.12.07.2
+     đặt các dòng này theo khung bao chữ đọc từ tệp mẫu nên trên máy dùng chúng nằm ngoài trang – không thấy thông tin
+     thửa đất thứ hai và các dòng mục III.3; nay đã sửa. Thiếu chỗ thì dồn dòng, câu dài hơi quá lề phải thì nén ngang,
+     hợp nhiều thửa thì mỗi thửa viết liền một đoạn, chữ nhỏ lại; dòng không chạm khung trang.
+   - Tô sáng thửa (chạm chọn thửa trên bản đồ – cả khi chạm nhiều thửa ở bảng Hồ sơ thửa đất theo mẫu –, chọn dòng trong
+     bảng thuộc tính): tô sáng ranh thửa và chính các chữ nhãn thửa (số thửa, loại đất, diện tích) cùng màu tô sáng; bỏ
+     ô sáng quanh nhãn của bản trước.
+   - Giữ mọi điểm mới của bản 2026.12.07.2 và 2026.12.07 (mục dưới).
+
+0----------------------------------------. BẢN 2026.12.07.2 – Sửa 3 lỗi báo: bản vẽ tách hợp trang 1, bảng quản lý level, tên nút chức năng
    - Bản vẽ tách thửa, hợp thửa (mẫu DGN), trang 1 điền như bản vẽ chạy ngầm (Mẫu số 22):
      • Tên trường nằm trong ô (cell) của mẫu – soPhatHanhCu, ngayCapGCN, chuSuDung, soGiayTo, diaChiChu… – nay được thay
        bằng dữ liệu thửa đất gốc (ô đó tách thành chữ rời trên bản vẽ, giữ level, phông chữ, vị trí); trường chưa có số liệu
@@ -1211,8 +1239,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Mẫu có khung sơ đồ thứ hai (LevelKhungSoDoHinhTheCopy – bản vẽ tách thửa, hợp thửa Nghị định 101): khung chính vẽ các
      thửa đã chạm, khung thứ hai vẽ thửa tổng (VeTachThua=True: thửa gốc trước khi tách; không: thửa sau hợp, ranh chung cũ
      nét đứt); VeDauPhayTachThua / VeDauPhayHopThua: số hiệu đỉnh sơ đồ sau có dấu phẩy; bảng chỉ có tt (đoạn) và cd cùng
-     dòng là bảng độ dài cạnh của sơ đồ sau. Chữ nội dung nhiều dòng (thongTinChu, thongTinThua của Giấy chứng nhận) vẽ
-     dòng đầu vào chữ mẫu, các dòng sau ngay dưới, dòng dài tự xuống dòng trong bề rộng trang. Nhãn thửa chính là ô (cell) N_THUA (loại đất, số thửa, gạch ngang, diện tích), số thửa liền kề
+     dòng là bảng độ dài cạnh của sơ đồ sau. Lập hồ sơ (đã chạm từ 2 thửa) mở hộp Thông tin bản vẽ tách thửa / hợp thửa:
+     số thửa tạm sau tách (123-1…), diện tích, mục đích từng thửa (ONT: 100; CLN: 300), Giấy chứng nhận của thửa gốc, mô tả
+     mục III.1 – xem mục 0. Chữ viết thêm canh lề theo chữ mẫu. Chữ nội dung nhiều dòng (thongTinChu, thongTinThua của
+     Giấy chứng nhận) vẽ dòng đầu vào chữ mẫu, các dòng sau ngay dưới, cùng canh lề, dòng dài tự xuống dòng trong bề rộng trang. Nhãn thửa chính là ô (cell) N_THUA (loại đất, số thửa, gạch ngang, diện tích), số thửa liền kề
      là ô N_LIENKE. Đỉnh thửa đánh số theo chiều kim đồng hồ từ đỉnh Tây Bắc; giữ đỉnh gãy và đỉnh có ranh thửa khác đi
      tới, bỏ điểm thẳng hàng. Bảng toạ độ điền bảng trang 1, dài hơn thì điền tiếp các bảng trang 2 (dòng đầu bảng sau
      nhắc lại đỉnh cuối bảng trước để đủ chiều dài cạnh). Chữ dài vượt mép trang tự thu hẹp bề rộng.

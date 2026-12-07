@@ -1,16 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.2",
+  "phienban": "2026.12.07.3",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.2.exe",
-  "kichthuoc": 2300662,
-  "sha256": "2e3479873d6999898e60bec2e12823c6b49a7401108b53755b636d5e9d23fb23",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.3.exe",
+  "kichthuoc": 2310787,
+  "sha256": "6a4f0c23c5497e0728d97916d89726709479e2a8be99ffafeeb6e3ee28b49a61",
   "thaydoi": [
-    "Bản vẽ tách thửa, hợp thửa: tên trường trong ô của mẫu (số phát hành GCN, ngày cấp, người sử dụng đất, giấy tờ, địa chỉ) tự điền theo thửa đất gốc.",
-    "Hợp thửa: mục II ghi riêng từng thửa gốc (thửa thứ nhất, thửa thứ hai…) như bản vẽ chạy ngầm.",
-    "Mục III.3: tự ghi \"Tách thửa số … thành 0N thửa như sau:\" / \"Hợp các thửa số … thành 01 thửa như sau:\" và mỗi thửa sau tách, hợp một dòng (diện tích, loại đất).",
-    "Ẩn bản đồ không đóng băng lớp nữa: hộp Level Display chế độ View Display bật lại được từng lớp (không còn màu xám).",
-    "Tên nút, mục menu không ghi đuôi .gtp (Kết nối tệp thuộc tính…, Mở tệp thuộc tính, Chọn tệp thuộc tính toàn xã…).",
-    "Giữ các điểm mới của bản 2026.12.07: bản vẽ tách thửa, hợp thửa và Giấy chứng nhận theo mẫu DGN, gửi nhiều báo cáo lên GitHub không lỗi 422, thanh công cụ gọn, tạo thửa ghi tệp thuộc tính nhanh."
+    "Bản vẽ tách thửa, hợp thửa: hộp Thông tin bản vẽ hiện ra trước khi vẽ – sửa số thửa, diện tích, mục đích từng thửa (ONT: 100; CLN: 300), Giấy chứng nhận thửa gốc, mô tả mục III.1.",
+    "Tách thửa: sơ đồ sau tách và mục III.3 ghi số thửa tạm theo thửa gốc (tách thửa 123 thành 123-1, 123-2…).",
+    "Mục III.3: mỗi thửa một dòng, chi tiết diện tích chỉ ghi ký hiệu loại đất và diện tích, đơn vị m² (Thửa thứ nhất (123-1): Diện tích 400,0 m²; Trong đó: ONT: 100,0 m²; CLN: 300,0 m²).",
+    "Căn lề như mẫu: thông tin thửa đất thứ hai (mục II) và các dòng mục III.3 nay hiện trên trang (bản trước nằm ngoài trang), thẳng lề dòng tương ứng của mẫu; câu mục III.3 không lệch sang phải.",
+    "Chọn thửa trên bản đồ, chọn dòng trong bảng thuộc tính: tô sáng ranh thửa và chính nhãn thửa, bỏ ô sáng quanh nhãn.",
+    "Giữ các điểm mới của bản 2026.12.07.2: tên trường trong ô của mẫu tự điền, Ẩn bản đồ tắt lớp theo khung nhìn (không đóng băng), tên nút không ghi .gtp."
   ]
 }
