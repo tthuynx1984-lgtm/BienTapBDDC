@@ -1,15 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.13",
+  "phienban": "2026.12.07.14",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.13.exe",
-  "kichthuoc": 2342436,
-  "sha256": "e1db53f64f9e50ed24954ef2706ed642992e62fe29ff84aa63d7a54e50385246",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.14.exe",
+  "kichthuoc": 2344426,
+  "sha256": "0ba7aebb672d230172e81095226496721a2fa91a12d72699b39821a0daa3b3ed",
   "thaydoi": [
-    "Sửa lỗi bản 2026.12.07.11 không dựng được trên máy và bản 2026.12.07.12 chưa lấy được phông Times New Roman cho chữ khung – nội dung như dưới.",
-    "Vẽ khung: sửa lỗi \"Object reference not set…\" thiếu tên bản đồ, hệ toạ độ, các dòng ký khi công cụ dùng bảng mã TCVN3 – chữ khung nay là chữ Unicode phông Times New Roman, in hoa có dấu đúng (chọn được Arial, Tahoma hoặc phông đang dùng).",
-    "Ghi chữ TCVN3 có ị, ý, õ, ồ… không còn lỗi trên Windows tiếng Việt (tạo lại theo bảng mã của máy).",
-    "Vẽ khung xong tự bật level khung nếu đang tắt; hỏi xoá khung cũ mặc định là Huỷ; xoá khung cũ nhận cả ô (cell) của khung.",
-    "Giữ các điểm mới của bản 2026.12.07.10: vẽ khung bản đồ địa chính theo Thông tư 26 – đo mới, đo đạc bổ sung, biên tập lại; phiên hiệu mảnh, bảng chắp tự tính."
+    "Vẽ khung: chữ có dấu (tên bản đồ, tên tỉnh, hệ toạ độ, các dòng ký, tên bảng…) nay theo đúng phông Times New Roman, in hoa có dấu đúng – bản trước các chữ này vẫn theo phông TCVN3 đang dùng (\"63 chữ theo phông đang dùng\").",
+    "Vẽ xong đọc lại từng chữ trên bản vẽ; chữ nào không ghi được mới vẽ theo phông đang dùng và báo đúng số chữ đó.",
+    "Tìm phông Times New Roman không còn ghi lỗi vào nhật ký.",
+    "Giữ các điểm mới của bản 2026.12.07.13 và 2026.12.07.10: vẽ khung bản đồ địa chính theo Thông tư 26 – đo mới, đo đạc bổ sung, biên tập lại; phiên hiệu mảnh, bảng chắp tự tính."
   ]
 }
