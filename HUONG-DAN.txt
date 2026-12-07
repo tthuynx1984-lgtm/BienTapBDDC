@@ -1,8 +1,20 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.5) – Sửa lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng viết thêm (mục II, III.1, III.3)
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.6) – Sửa tiếp lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng viết thêm
+   - Bản 2026.12.07.5 trên máy dùng vẫn chưa hết lỗi: lập lại bản vẽ hợp thửa trên bản sao tờ 208, nhật ký ghi "chữ có dấu 21
+     … – 21 chữ đọc lại không đúng"; đọc tệp bản vẽ: 21 chữ vẫn lưu thành chữ rỗng. Cách nhân bản chữ mẫu rồi gán chữ của bản
+     2026.12.07.5 đúng trong bộ nhớ nhưng khi đưa vào bản vẽ chương trình bản vẽ đóng gói lại chữ theo bảng mã 8 bit nên vẫn rỗng.
+   - Sửa: chữ có dấu viết thêm (mục II, III.1, III.3, các dòng sau của thông tin Giấy chứng nhận…) nay chép từ chữ của tệp mẫu
+     đang mở – gán chữ, đặt cỡ chữ và chỗ ngay trong tệp mẫu rồi chép sang bản vẽ, như các chữ mẫu đang hiện đúng. Mỗi chữ
+     ghi xong đọc lại từ bản vẽ; sai thì xoá chữ vừa ghi và tự thử cách khác (nhân bản rồi phóng, dời; tạo chữ mới như chữ
+     khung bản đồ…), không để lại chữ rỗng.
+   - Nhật ký ghi "chữ có dấu n (chép từ chữ mẫu n…) – đọc lại đúng" sau mỗi lần vẽ hồ sơ; còn chữ không ghi được thì ghi rõ
+     cách đã thử và lý do.
+   - Giữ mọi điểm mới của bản 2026.12.07.4 (mục dưới).
+
+0-------------------------------------------. BẢN 2026.12.07.5 – Sửa lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng viết thêm (mục II, III.1, III.3)
    - Lỗi: lập bản vẽ tách thửa, hợp thửa thì trang 1 chỉ còn tiêu đề các mục – các dòng thông tin thửa đất gốc (mục II), mô
      tả (III.1), các thửa sau tách / hợp (III.3) không hiện, dù nhật ký ghi đã vẽ đủ ("bang 21/21").
    - Nguyên nhân (đọc tệp bản vẽ DC208 trên máy): chữ viết thêm có dấu tiếng Việt (ử, ấ, đ…) tạo mới thì chương trình bản vẽ lưu

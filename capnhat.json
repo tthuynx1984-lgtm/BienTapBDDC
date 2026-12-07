@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.5",
+  "phienban": "2026.12.07.6",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.5.exe",
-  "kichthuoc": 2318525,
-  "sha256": "0926ff360c04318de3dc9777487adb53a7ae3f9a9cabe647bfc8f28e5123f5ea",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.6.exe",
+  "kichthuoc": 2322001,
+  "sha256": "b39d8013644842323e56c96dd80d2cb34fde0f287632e253cc685bc8ee531f58",
   "thaydoi": [
-    "Sửa lỗi bản vẽ tách thửa, hợp thửa: các dòng mục II (thửa đất gốc), III.1 (mô tả), III.3 (các thửa sau tách, hợp) đã vẽ nhưng không hiện – chữ có dấu tạo mới bị lưu thành chữ rỗng; nay tạo từ bản sao chữ mẫu nên hiện đủ chữ.",
-    "Áp dụng cho mọi chữ có dấu tiếng Việt công cụ viết thêm lên bản vẽ hồ sơ (dòng sau của thông tin Giấy chứng nhận, bảng…).",
+    "Sửa tiếp lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng mục II, III.1, III.3: bản 2026.12.07.5 trên máy dùng vẫn lưu các chữ có dấu thành chữ rỗng.",
+    "Chữ có dấu viết thêm nay chép từ chữ của tệp mẫu (như các chữ mẫu đang hiện đúng); ghi xong đọc lại từng chữ, sai thì tự thử cách khác, không để lại chữ rỗng.",
     "Giữ các điểm mới của bản 2026.12.07.4: mục II các dòng cách đều, thẳng lề theo mục; mục III.3 hai cột, bỏ chữ \"Diện tích\"; hộp điền thửa sau tách, hợp như hộp Thông tin thửa đất."
   ]
 }
