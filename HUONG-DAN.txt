@@ -1,8 +1,24 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.6) – Sửa tiếp lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng viết thêm
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.7) – Tạo thửa: thửa tách ra tự lấy số mới; tâm thửa vẽ lại đúng theo ranh thửa
+   - Lỗi: vẽ đường ranh chia một thửa rồi bấm Tạo thửa, phần tách ra mang trùng số thửa gốc (thửa 459 tờ 208 – bảng thuộc
+     tính báo "Số thửa 459 đã có trong tờ 208", phần đó không ghi được vào tệp thuộc tính). Nguyên nhân: sau khi vẽ ranh, bảng
+     thuộc tính đang mở (hoặc chọn thửa…) đã dựng lại thửa trước, nên lúc bấm Tạo thửa không còn thửa cũ để so; phần mang nhãn
+     cũ giữ số của nhãn.
+   - Sửa: Tạo thửa so thêm với hình thửa đang ghi trong tệp thuộc tính (và phần mang nhãn cũ trùng số thửa liền kề): phần chứa
+     tâm thửa cũ giữ số cũ, phần còn lại tự lấy số mới = số lớn nhất của tờ trong tệp thuộc tính + 1 (tính cả số thửa cũ đã
+     huỷ, không trùng số đã có), cùng loại đất, chủ, địa chỉ của thửa gốc; vẽ lại nhãn các phần, thêm thửa mới vào tệp.
+     Tờ đã lỡ có thửa trùng số như trên: bấm Tạo thửa lại là phần trùng tự đổi sang số mới.
+   - Tâm thửa: tạo thửa xong xoá ký hiệu tâm cũ, vẽ lại tâm của mọi thửa tại vị trí xác định theo ranh thửa – trọng tâm hình
+     thửa (trừ phần lỗ); thửa cong, hình chữ L… có trọng tâm rơi ra ngoài thì lấy điểm nằm trong thửa xa ranh nhất. Bản
+     trước giữ tâm đang ghi trong tệp nên phần giữ số sau khi tách vẫn vẽ tâm ở chỗ cũ. Tâm mới ghi luôn vào tệp thuộc tính
+     (TamX, TamY); lần Tạo thửa đầu tiên với bản này sẽ dời tâm phần lớn các thửa cho đúng theo ranh – thông báo ghi số thửa
+     dời tâm.
+   - Giữ mọi điểm mới của bản 2026.12.07.6 (mục dưới).
+
+0--------------------------------------------. BẢN 2026.12.07.6 – Sửa tiếp lỗi bản vẽ tách thửa, hợp thửa không hiện các dòng viết thêm
    - Bản 2026.12.07.5 trên máy dùng vẫn chưa hết lỗi: lập lại bản vẽ hợp thửa trên bản sao tờ 208, nhật ký ghi "chữ có dấu 21
      … – 21 chữ đọc lại không đúng"; đọc tệp bản vẽ: 21 chữ vẫn lưu thành chữ rỗng. Cách nhân bản chữ mẫu rồi gán chữ của bản
      2026.12.07.5 đúng trong bộ nhớ nhưng khi đưa vào bản vẽ chương trình bản vẽ đóng gói lại chữ theo bảng mã 8 bit nên vẫn rỗng.
@@ -1070,15 +1086,18 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        để tạo thửa luôn, không hỏi.
      - Tạo thửa không nối, không sửa đoạn ranh nào: các đoạn ranh giữ nguyên như đã vẽ / đã cắt.
      - Tạo xong vẽ lại tâm thửa: mỗi thửa một ký hiệu tâm thửa (ô CENTRD: chấm tròn tô kín, hình thoi, bốn vạch) trên
-       level tâm thửa (mặc định 11) tại tâm thửa – tâm đang ghi trong tệp thuộc tính nếu còn nằm trong thửa, không thì
-       điểm nằm trong thửa. Ký hiệu mới là bản sao ô ký hiệu tâm đang có trên tờ (giữ nguyên hình, cỡ, màu, nét,
+       level tâm thửa (mặc định 11) tại tâm thửa xác định theo ranh thửa: trọng tâm hình thửa (trừ phần lỗ); thửa cong,
+       hình chữ L… có trọng tâm rơi ra ngoài thì lấy điểm nằm trong thửa xa ranh nhất (từ bản 2026.12.07.7 – trước đó giữ
+       tâm đang ghi trong tệp). Tâm đó ghi luôn vào tệp thuộc tính. Ký hiệu mới là bản sao ô ký hiệu tâm đang có trên tờ (giữ nguyên hình, cỡ, màu, nét,
        level); vẽ thử một thửa, xoá ký hiệu tâm cũ trên level đó rồi vẽ các thửa còn lại. Tờ chưa có ký hiệu tâm thì
        tạo ô mới (cỡ theo tỷ lệ bản đồ, Thiết lập → 2: màu 3, nét 2). Lần trước chương trình bản vẽ dừng giữa bước
        vẽ tâm thì lần sau bỏ qua bước này (đến bản cập nhật sau).
      - Tạo lại trên tờ đã có thửa: thửa bị đường ranh mới chia ra thì phần chứa tâm thửa (ghi trong tệp thuộc
-       tính) giữ số cũ, phần còn lại nhận số mới (sau số lớn nhất của tờ, tính cả tệp thuộc tính), cùng chủ, loại
-       đất, địa chỉ của thửa cũ, rồi vẽ lại nhãn các phần. Thửa nằm lọt trong thửa khác (trong lỗ của thửa bao
-       quanh) không bị coi là tách; ranh không đổi thì không thửa nào bị đổi số.
+       tính) giữ số cũ, phần còn lại nhận số mới (sau số lớn nhất của tờ, tính cả tệp thuộc tính và số thửa cũ đã
+       huỷ), cùng chủ, loại đất, địa chỉ của thửa cũ, rồi vẽ lại nhãn, tâm các phần. Từ bản 2026.12.07.7 nhận ra cả
+       khi các phần đã được dựng trước đó (mở bảng thuộc tính, chọn thửa… sau khi vẽ ranh) – so với hình thửa đang ghi
+       trong tệp thuộc tính, và phần mang nhãn cũ trùng số thửa liền kề. Thửa nằm lọt trong thửa khác (trong lỗ của
+       thửa bao quanh) không bị coi là tách; ranh không đổi thì không thửa nào bị đổi số.
      - Tạo xong hiện bảng tổng hợp sơ bộ: tổng số thửa (số thửa chưa có số), các thửa mới (số thửa, loại
        đất, diện tích) và cộng diện tích thửa mới, tổng diện tích cả tờ (m² và ha), thống kê theo loại
        đất. Tạo lại sau khi tách, gộp: thửa mới là vùng chưa có trước đó.
