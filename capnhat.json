@@ -1,16 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.3",
+  "phienban": "2026.12.07.4",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.3.exe",
-  "kichthuoc": 2310787,
-  "sha256": "6a4f0c23c5497e0728d97916d89726709479e2a8be99ffafeeb6e3ee28b49a61",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.4.exe",
+  "kichthuoc": 2317729,
+  "sha256": "e13d5454fd7a2ac72b91f47a6d435c76cb7e7fcaaf27ac54620ab1fa05756408",
   "thaydoi": [
-    "Bản vẽ tách thửa, hợp thửa: hộp Thông tin bản vẽ hiện ra trước khi vẽ – sửa số thửa, diện tích, mục đích từng thửa (ONT: 100; CLN: 300), Giấy chứng nhận thửa gốc, mô tả mục III.1.",
-    "Tách thửa: sơ đồ sau tách và mục III.3 ghi số thửa tạm theo thửa gốc (tách thửa 123 thành 123-1, 123-2…).",
-    "Mục III.3: mỗi thửa một dòng, chi tiết diện tích chỉ ghi ký hiệu loại đất và diện tích, đơn vị m² (Thửa thứ nhất (123-1): Diện tích 400,0 m²; Trong đó: ONT: 100,0 m²; CLN: 300,0 m²).",
-    "Căn lề như mẫu: thông tin thửa đất thứ hai (mục II) và các dòng mục III.3 nay hiện trên trang (bản trước nằm ngoài trang), thẳng lề dòng tương ứng của mẫu; câu mục III.3 không lệch sang phải.",
-    "Chọn thửa trên bản đồ, chọn dòng trong bảng thuộc tính: tô sáng ranh thửa và chính nhãn thửa, bỏ ô sáng quanh nhãn.",
-    "Giữ các điểm mới của bản 2026.12.07.2: tên trường trong ô của mẫu tự điền, Ẩn bản đồ tắt lớp theo khung nhìn (không đóng băng), tên nút không ghi .gtp."
+    "Bản vẽ tách thửa, hợp thửa – mục II (thửa đất gốc): các dòng cách đều nhau, mục thửa và mục con thẳng lề theo từng mục (không còn chỗ thò ra, thụt vào); trường chưa có số liệu ghi dòng chấm để viết tay.",
+    "Hợp thửa: mỗi thửa gốc một khối như thửa thứ nhất (2. Thửa đất thứ hai, 2.1, 2.2, 2.3…).",
+    "Mục III.3: bỏ chữ \"Diện tích\", chi tiết trong ngoặc – Thửa thứ nhất (123-1): 400,0 m² (ONT: 100,0 m²; CLN: 300,0 m²); từ 3 thửa xếp hai cột.",
+    "Hộp Thông tin bản vẽ tách / hợp: thửa sau tách, sau hợp điền như hộp Thông tin thửa đất – số thửa, diện tích, bảng mục đích sử dụng (thêm, xoá mục đích, Chia đủ DT, chọn ký hiệu loại đất, mục đích chính).",
+    "Giữ các điểm mới của bản 2026.12.07.3: hộp sửa thông tin trước khi vẽ, số thửa tạm 123-1, căn lề như mẫu, tô sáng nhãn thửa."
   ]
 }
