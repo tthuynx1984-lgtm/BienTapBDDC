@@ -1,8 +1,15 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.14) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.15) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.14) – Vẽ khung: chữ có dấu theo đúng phông Times New Roman
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.15) – Thanh ứng dụng gọn: bỏ dòng thông báo dưới thanh nút
+   - Theo yêu cầu của người dùng: bỏ dòng dưới cùng của cửa sổ Biên Tập (dòng thông báo lệnh đang chạy và chữ "Đã kết nối
+     MicroStation") – các thông báo này đã hiện ở thanh trạng thái dưới cùng của MicroStation. Cửa sổ Biên Tập thấp hơn
+     một hàng; thu hẹp hết cỡ thì menu và các nút tự xuống hàng, không còn chữ bị cắt.
+   - Kết nối / ngắt kết nối MicroStation: menu Hệ thống; đang kết nối thì tên tệp bản đồ hiện trên tiêu đề cửa sổ Biên Tập.
+   - Giữ các điểm mới của bản 2026.12.07.14 (mục dưới): chữ có dấu của khung bản đồ theo đúng phông Times New Roman.
+
+0--------------------------------------------------. BẢN 2026.12.07.14 – Vẽ khung: chữ có dấu theo đúng phông Times New Roman
    - Lỗi (thử bản 2026.12.07.13 trên bản sao tờ 23): khung vẽ đủ, phông Times New Roman tìm được, nhưng báo "63 chữ theo
      phông đang dùng" – mọi chữ có dấu (tên bản đồ, tên tỉnh, hệ toạ độ, các dòng ký, tên bảng…) vẫn theo phông TCVN3 đang
      dùng, chữ in hoa có dấu thành chữ thường; chỉ các số toạ độ, số tờ là Times New Roman.
@@ -986,7 +993,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Thiết lập · Chẩn đoán kết nối · Cập nhật phiên bản mới · Đóng.
    - NGẮT KẾT NỐI: đóng các bảng, giải phóng tệp .gtp (hỏi lưu nếu có sửa), thôi làm việc với bản đồ.
      MicroStation và bản đồ không bị ảnh hưởng. Kết nối lại: menu Biên tập BĐĐC → Kết nối lại, Hệ thống → Kết nối
-     MicroStation, hoặc bấm chữ "Chưa kết nối" dưới thanh trạng thái của cửa sổ Biên Tập.
+     MicroStation (tên tệp bản đồ hiện trên tiêu đề cửa sổ Biên Tập khi đang kết nối).
    - Muốn khi nạp chỉ hiện menu, không bật cửa sổ: Thiết lập → 6. Khởi động → tắt "Mở cửa sổ…".
    - Gỡ khỏi phiên làm việc: mdl unload M8ProDiaChinh
 
@@ -1778,7 +1785,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Bộ máy chạy ngầm không khởi động được (chính sách máy cơ quan chặn Edge chạy không cửa sổ…): sau
      khoảng 45 giây công cụ tự mở cửa sổ hồ sơ để lập. Cài Microsoft Edge hoặc Google Chrome nếu máy chưa có.
    - Khởi động lại MicroStation: bộ máy cũ tự tắt, lệnh sau tự mở bộ máy mới.
-   - Ảnh vệ tinh nền không hiện: xem dòng báo trên thanh trạng thái của công cụ (mạng, khoá Google…); báo
+   - Ảnh vệ tinh nền không hiện: xem dòng báo trên thanh trạng thái của MicroStation (mạng, khoá Google…); báo
      "Không gắn được ảnh vệ tinh vào MicroStation" thì gửi tệp
      C:\ProgramData\M8Pro\AnhVeTinh\AnhVeTinh_ChanDoan.txt cho tác giả (mục 6a).
 

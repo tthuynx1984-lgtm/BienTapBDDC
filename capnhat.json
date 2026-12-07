@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.14",
+  "phienban": "2026.12.07.15",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.14.exe",
-  "kichthuoc": 2344426,
-  "sha256": "0ba7aebb672d230172e81095226496721a2fa91a12d72699b39821a0daa3b3ed",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.15.exe",
+  "kichthuoc": 2344357,
+  "sha256": "34576fd01392b45054d7812c39c35da804aea9f2d5a6dfec4700475fd6adc7d6",
   "thaydoi": [
-    "Vẽ khung: chữ có dấu (tên bản đồ, tên tỉnh, hệ toạ độ, các dòng ký, tên bảng…) nay theo đúng phông Times New Roman, in hoa có dấu đúng – bản trước các chữ này vẫn theo phông TCVN3 đang dùng (\"63 chữ theo phông đang dùng\").",
-    "Vẽ xong đọc lại từng chữ trên bản vẽ; chữ nào không ghi được mới vẽ theo phông đang dùng và báo đúng số chữ đó.",
-    "Tìm phông Times New Roman không còn ghi lỗi vào nhật ký.",
-    "Giữ các điểm mới của bản 2026.12.07.13 và 2026.12.07.10: vẽ khung bản đồ địa chính theo Thông tư 26 – đo mới, đo đạc bổ sung, biên tập lại; phiên hiệu mảnh, bảng chắp tự tính."
+    "Bỏ dòng thông báo dưới cùng cửa sổ Biên Tập (lệnh đang chạy, \"Đã kết nối MicroStation\") – thông báo đã hiện ở thanh trạng thái của MicroStation; cửa sổ thấp hơn một hàng, thu hẹp hết cỡ không còn chữ bị cắt.",
+    "Kết nối / ngắt kết nối MicroStation ở menu Hệ thống; đang kết nối thì tên tệp bản đồ hiện trên tiêu đề cửa sổ.",
+    "Giữ các điểm mới của bản 2026.12.07.14: chữ có dấu của khung bản đồ theo đúng phông Times New Roman."
   ]
 }
