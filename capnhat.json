@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.07.8",
+  "phienban": "2026.12.07.9",
   "ngay": "07/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.07.8.exe",
-  "kichthuoc": 2323964,
-  "sha256": "29074f1b303ad8def7387fef83f520ad78b3d7bd0d323e6f888550efd8c4fd76",
+  "tep": "CaiDat_BienTapBDDC_2026.12.07.9.exe",
+  "kichthuoc": 2324574,
+  "sha256": "0ed9c2f4f2a530a322f576e289f9ae5ce157608d066b45a525b0f2e3a096f28b",
   "thaydoi": [
-    "Nền màu loại đất nằm dưới mọi đường nét: vùng tô đặt mức ưu tiên hiển thị thấp nhất (-500), ranh thửa level 10, 23, 31, 32, nhãn, chữ luôn hiện trên màu nền, đúng màu, nét của từng level.",
-    "Bỏ đường viền một màu vẽ thêm theo ranh từng thửa (đè mất màu riêng của ranh level 23, 31, 32).",
-    "Bỏ nút \"Tô màu theo loại đất\" (vẽ vùng tô thật vào level 63): chỉ còn nút \"Nền màu loại đất (bật / tắt)\"; gõ tên lệnh cũ thì bật / tắt nền màu.",
-    "Giữ các điểm mới của bản 2026.12.07.7: Tạo thửa – phần tách tự lấy số mới lớn nhất + 1, tâm thửa vẽ lại theo ranh thửa."
+    "Thanh công cụ gọn còn 21 nút: bỏ Kết nối, Thông tin thửa đất, Tách thửa, Hợp thửa, Chia thửa theo diện tích, Bản vẽ tách thửa, hợp thửa (Mẫu số 22 – bộ mẫu cũ), Ghi kích thước cạnh, Đánh số hiệu đỉnh thửa, Cập nhật lại nhãn theo tệp thuộc tính, Thửa chênh lệch diện tích, Mở tệp thuộc tính, Lưu tệp thuộc tính.",
+    "Các lệnh này vẫn ở menu: Kết nối / Ngắt (Hệ thống), Tách thửa, Hợp thửa, Chia thửa theo diện tích (Bản đồ), Kết nối tệp thuộc tính (Hệ thống), Mẫu số 22 bộ mẫu cũ (Kết xuất → Mẫu cũ).",
+    "Giữ các điểm mới của bản 2026.12.07.8: ranh thửa luôn nằm trên nền màu loại đất; bỏ nút Tô màu theo loại đất."
   ]
 }

@@ -1,8 +1,20 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 07/12/2026 (2026.12.07.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 07/12/2026 (2026.12.07.9) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.8) – Ranh thửa luôn nằm trên nền màu loại đất; bỏ nút Tô màu theo loại đất
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.07.9) – Thanh công cụ gọn: bỏ 12 nút
+   - Bỏ khỏi thanh công cụ (theo lựa chọn của người dùng): Kết nối / Ngắt kết nối (công cụ tự kết nối khi mở bản đồ) ·
+     Thông tin thửa đất (trùng Chọn thửa) · Tách thửa · Hợp thửa · Chia thửa theo diện tích · Bản vẽ tách thửa, hợp thửa
+     đất (Mẫu số 22 – bộ mẫu cũ) · Ghi kích thước cạnh · Đánh số hiệu đỉnh thửa · Cập nhật lại nhãn theo tệp thuộc tính ·
+     Thửa chênh lệch diện tích · Mở tệp thuộc tính (trùng Hệ thống → Kết nối tệp thuộc tính) · Lưu tệp thuộc tính (tệp
+     .gtp đã tự lưu sau mỗi lần sửa).
+   - Thanh công cụ còn 21 nút (mục 6). Lệnh đã bỏ nút vẫn ở chỗ cũ trong menu: Kết nối / Ngắt kết nối (Hệ thống, hoặc bấm
+     chữ "Đã kết nối / Chưa kết nối" dưới thanh trạng thái) · Tách thửa, Hợp thửa, Chia thửa theo diện tích (Bản đồ) ·
+     Mẫu số 22 bộ mẫu cũ (Kết xuất → Mẫu cũ) · Kết nối tệp thuộc tính (Hệ thống). Bản vẽ tách thửa, hợp thửa theo mẫu DGN
+     vẫn ở Kết xuất → Bản vẽ tách thửa, hợp thửa đất (mẫu DGN).
+   - Giữ mọi điểm mới của bản 2026.12.07.8 (mục dưới): ranh thửa luôn nằm trên nền màu loại đất; bỏ nút Tô màu theo loại đất.
+
+0----------------------------------------------. BẢN 2026.12.07.8 – Ranh thửa luôn nằm trên nền màu loại đất; bỏ nút Tô màu theo loại đất
    - NỀN MÀU LOẠI ĐẤT NẰM DƯỚI MỌI ĐƯỜNG NÉT: vùng tô của nền đặt mức ưu tiên hiển thị (Priority) thấp nhất của bản vẽ 2D
      (-500), nên đường ranh thửa level 10, 23, 31, 32 – cùng nhãn, chữ và mọi đường khác của bản đồ – luôn hiện trên màu
      nền, đúng màu, nét, kiểu đường của từng level. Bản trước nền cùng mức ưu tiên 0 với đường nét nên có thể đè lên ranh
@@ -929,8 +941,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Trích đo · Lập hồ sơ nhiều thửa · Kiểm tra tiếp biên với tờ bên cạnh · Kiểm tra, thống kê nhiều tờ bản đồ ·
      Thiết lập · Chẩn đoán kết nối · Cập nhật phiên bản mới · Đóng.
    - NGẮT KẾT NỐI: đóng các bảng, giải phóng tệp .gtp (hỏi lưu nếu có sửa), thôi làm việc với bản đồ.
-     MicroStation và bản đồ không bị ảnh hưởng. Kết nối lại: menu Biên tập BĐĐC → Kết nối lại, hoặc nút
-     đầu thanh công cụ (nút này đổi qua lại Kết nối / Ngắt kết nối).
+     MicroStation và bản đồ không bị ảnh hưởng. Kết nối lại: menu Biên tập BĐĐC → Kết nối lại, Hệ thống → Kết nối
+     MicroStation, hoặc bấm chữ "Chưa kết nối" dưới thanh trạng thái của cửa sổ Biên Tập.
    - Muốn khi nạp chỉ hiện menu, không bật cửa sổ: Thiết lập → 6. Khởi động → tắt "Mở cửa sổ…".
    - Gỡ khỏi phiên làm việc: mdl unload M8ProDiaChinh
 
@@ -1367,15 +1379,14 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nhật ký vào log.txt (gửi bằng Hệ thống → Báo lỗi cần sửa).
 
 6. NÚT ĐỘC LẬP TRÊN THANH CÔNG CỤ (rê chuột lên nút để xem tên)
-   Kết nối / Ngắt · Chọn thửa · Thông tin thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Tách thửa · Hợp thửa ·
-   Chia thửa theo diện tích ·
-   Bản vẽ tách thửa, hợp thửa đất (Mẫu số 22) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
-   Ghi kích thước cạnh · Đánh số hiệu đỉnh · Vẽ khung bản đồ · Ghi tên chủ ·
-   Triển điểm đo · Nối điểm thành ranh · Đối chiếu nhãn với .gtp · Cập nhật lại nhãn theo .gtp ·
-   Thửa chênh lệch diện tích · Diện tích trong / ngoài quy hoạch · Diện tích theo loại đất ·
-   Mở / Cập nhật / Lưu tệp thuộc tính · Xuất / Nhập Excel (CSV) · Đổi phông TCVN3 ↔ Unicode ·
-   Tìm và thay chữ · Thiết lập · Ảnh vệ tinh nền (bật / tắt, nút quả địa cầu – mục 6a) · Nền màu loại đất
-   (bật / tắt, nút ô thửa nhiều màu – mục 6c) · Chỉ đường tới thửa.
+   Chọn thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
+   Vẽ khung bản đồ · Ghi tên chủ · Triển điểm đo · Nối điểm thành ranh · Ảnh vệ tinh nền (bật / tắt, nút quả địa
+   cầu – mục 6a) · Nền màu loại đất (bật / tắt, nút ô thửa nhiều màu – mục 6c) · Chỉ đường tới thửa · Đối chiếu nhãn
+   với .gtp · Diện tích trong / ngoài quy hoạch · Diện tích theo loại đất · Cập nhật từ bản đồ vào tệp thuộc tính ·
+   Xuất / Nhập Excel (CSV) · Đổi phông TCVN3 ↔ Unicode · Tìm và thay chữ · Thiết lập (21 nút).
+   Các lệnh đã bỏ nút từ bản 2026.12.07.9 vẫn ở menu: Kết nối / Ngắt (Hệ thống, chữ "Đã / Chưa kết nối" dưới thanh
+   trạng thái) · Tách thửa · Hợp thửa · Chia thửa theo diện tích (Bản đồ) · Mẫu số 22 bộ mẫu cũ (Kết xuất → Mẫu cũ) ·
+   Kết nối tệp thuộc tính (Hệ thống).
    CHỈ ĐƯỜNG TỚI THỬA: thửa đang chọn (chưa chọn thì chạm thửa) → Google Maps chỉ đường tới thửa.
    ĐO ĐẠC
    - Triển điểm đo từ tệp toạ độ: tệp .txt/.csv mỗi dòng "tên X Y H" (cách nhau dấu cách, tab, phẩy hoặc
@@ -1604,7 +1615,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - CHỌN QUA LẠI: chọn dòng trong bảng thì thửa sáng lên trên bản đồ (viền màu theo Thiết lập → 4 → "Màu tô
      sáng thửa đang chọn"); chọn nhãn, chữ hoặc vùng của một thửa trong MicroStation thì bảng tự chuyển tới
      dòng thửa đó. Chạm thửa bằng lệnh của công cụ cũng chọn luôn dòng trong bảng.
-   - BẢNG THÔNG TIN THỬA ĐẤT (nút Thông tin thửa, nút Thông tin chi tiết của bảng thuộc tính, nhấp đúp dòng, hoặc
+   - BẢNG THÔNG TIN THỬA ĐẤT (nút Chọn thửa, nút Thông tin chi tiết của bảng thuộc tính, nhấp đúp dòng, hoặc
      "Sửa thông tin thửa…" sau khi tạo thửa):
        • CHỌN THỬA TIẾP THEO TRÊN BẢN ĐỒ: hộp đang mở thì nhấp vào bên trong thửa khác trên bản đồ là hộp chuyển
          sang thửa đó (nút "Chọn trên bản đồ" ở chân hộp đang bấm); thửa đang sửa dở chưa ghi thì hỏi ghi trước.
