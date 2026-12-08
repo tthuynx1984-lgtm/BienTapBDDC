@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 08/12/2026 (2026.12.08) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 08/12/2026 (2026.12.08.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08) – Chọn chức năng hiện trên thanh nút nhanh
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.2) – Biểu tượng nét mảnh, sắc nét
+   - Toàn bộ biểu tượng trong menu và trên thanh nút nhanh được vẽ lại: viền mỗi hình đúng 1 điểm ảnh, bờ thẳng theo lưới
+     điểm ảnh nên sắc nét, không nhòe; màu viền nhẹ nên trông mảnh.
+   - Nét bên trong (dấu #, mũi tên, khung, sọc…) chỉ còn 1 điểm ảnh. Nét làm thân biểu tượng (dấu tích, tay cầm kính lúp)
+     giữ thành hình có viền mảnh để không mất dáng.
+   - Giữ màu chuyển sắc, lớp bóng sáng phía trên và bóng đổ dưới chân – biểu tượng vẫn nổi. Chức năng, vị trí nút không đổi.
+   - Giữ các điểm mới của bản 2026.12.08 (mục dưới): chọn chức năng hiện trên thanh nút nhanh trong Thiết lập.
+
+0----------------------------------------------------. BẢN 2026.12.08 – Chọn chức năng hiện trên thanh nút nhanh
    - Hệ thống → Thiết lập (nút bánh răng) có thêm thẻ "Thanh nút nhanh": cây các nhóm menu (Hệ thống, Bản đồ, Đăng ký,
      Hồ sơ, Hồ sơ toàn xã, Kết xuất) và nhóm "Chỉ có trên thanh nút", mỗi chức năng một ô tích có biểu tượng – tích thì
      chức năng hiện thành nút trên hàng nút dưới menu, bỏ tích thì ẩn; bấm ô của nhóm: đổi cả nhóm.

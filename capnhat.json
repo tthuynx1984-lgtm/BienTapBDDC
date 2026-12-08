@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.08",
+  "phienban": "2026.12.08.2",
   "ngay": "08/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.08.exe",
-  "kichthuoc": 2346643,
-  "sha256": "a22098c2856a3d9d1d757850732494ce4fe332809dd32284faf4a9a04fc3b4b0",
+  "tep": "CaiDat_BienTapBDDC_2026.12.08.2.exe",
+  "kichthuoc": 2271803,
+  "sha256": "c29ae6bb97376464620dda82b66f5dba2fa9ef91fa656e0f289c91cac965459a",
   "thaydoi": [
-    "Thiết lập (nút bánh răng) có thêm thẻ \"Thanh nút nhanh\": tích chức năng của các nhóm menu để hiện thành nút trên hàng nút dưới menu, bỏ tích để ẩn nút.",
-    "Nút thêm xếp sau các nút sẵn có theo thứ tự menu; nút \"Mặc định\" trở lại 21 nút như khi cài; đóng hộp là lưu, thanh nút cập nhật ngay.",
-    "Giữ các điểm mới của bản 2026.12.07.16: cửa sổ Biên Tập rộng vừa một hàng nút, bỏ dòng thông báo (đã có ở thanh trạng thái MicroStation)."
+    "Biểu tượng mới kiểu nét mảnh cho toàn bộ menu và thanh nút nhanh: viền mỗi hình đúng 1 điểm ảnh nên sắc nét, không nhòe; nét bên trong (dấu #, mũi tên, khung…) mảnh 1 điểm ảnh.",
+    "Biểu tượng vẫn giữ màu chuyển sắc, lớp bóng sáng và bóng đổ nên vẫn nổi; chức năng, vị trí các nút không đổi.",
+    "Giữ các điểm mới của bản 2026.12.08: Thiết lập (nút bánh răng) có thẻ \"Thanh nút nhanh\" – tích chức năng của các nhóm menu để hiện thành nút, bỏ tích để ẩn."
   ]
 }
