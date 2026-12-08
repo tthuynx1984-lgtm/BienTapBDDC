@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.08.4",
+  "phienban": "2026.12.08.5",
   "ngay": "08/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.08.4.exe",
-  "kichthuoc": 2273880,
-  "sha256": "efc31c32195d2dd2ded9787c194377dbaffab778bcac16fef93fea861a6ac1fe",
+  "tep": "CaiDat_BienTapBDDC_2026.12.08.5.exe",
+  "kichthuoc": 2298467,
+  "sha256": "03ca074f78178928212c0d4cfb1c249503b96d048683683e4dddb636993da417",
   "thaydoi": [
-    "Tạo thửa lấy thêm đường ranh theo hình thửa trong tệp thuộc tính gốc (cạnh thửa nằm trên đường ở level 23, 31, 32): thửa dựng ra khớp tệp, bảng thuộc tính không còn báo nhầm \"Chưa có trên bản đồ\" (tờ 20: 288/288 thửa, trước 243).",
-    "Lệnh Tạo thửa: đầu treo được các đường ranh lấy thêm khép kín thì không còn chặn tạo thửa; tờ đã khép đủ bằng level ranh đang chọn thì tạo thửa như trước.",
-    "Giữ các điểm mới của bản 2026.12.08.3: đơn vị hành chính tự lấy theo tệp .gtp khi kết nối; bảng thuộc tính bỏ nút \"Toàn bộ thông tin\"."
+    "Ra lệnh bằng giọng nói: bấm nút micro (hoặc phím F9) rồi nói lệnh – tạo thửa, vẽ nhãn, bảng thuộc tính, trích lục thửa 291, phóng to, xem toàn tờ…; câu nghe chưa chắc thì chỉ hiện lệnh gợi ý để bấm, không tự chạy.",
+    "Micro máy tính: tải gói tiếng Việt một lần (khoảng 45 MB) ở Hệ thống → Giọng nói (micro, điện thoại)…; nhận giọng nói ngay trên máy, âm thanh không gửi đi đâu.",
+    "Điện thoại ra lệnh qua trang trong mạng LAN hoặc Tailscale: ghép bằng mã 6 số, đọc lệnh bằng micro của bàn phím điện thoại, kết quả và gợi ý hiện ngay trên điện thoại.",
+    "Giữ các điểm mới của bản 2026.12.08.4: tạo thửa lấy thêm ranh theo hình thửa trong tệp thuộc tính gốc, bảng thuộc tính không còn báo nhầm \"Chưa có trên bản đồ\"."
   ]
 }

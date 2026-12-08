@@ -1,8 +1,18 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 08/12/2026 (2026.12.08.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 08/12/2026 (2026.12.08.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.4) – Tạo thửa khớp tệp thuộc tính gốc, bảng thuộc tính hết báo nhầm "Chưa có"
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.5) – Ra lệnh bằng giọng nói: micro máy tính hoặc điện thoại
+   - Nút micro trên thanh nút (hoặc phím F9 khi đang dùng cửa sổ bản vẽ): nói một câu lệnh – "tạo thửa", "vẽ nhãn",
+     "bảng thuộc tính", "trích lục thửa 291", "phóng to", "xem toàn tờ"… – công cụ chạy đúng lệnh đó. Câu nghe chưa chắc
+     thì KHÔNG tự chạy mà hiện tối đa 3 lệnh gợi ý để bấm chọn. Gõ lệnh vào ô trong khung rồi Enter cũng được.
+   - Micro máy tính: Hệ thống → Giọng nói (micro, điện thoại)… → "Tải gói tiếng Việt" một lần (khoảng 45 MB). Nhận giọng
+     nói ngay trên máy, âm thanh không gửi đi đâu, không cần mạng sau khi tải. Cần Windows 64 bit và micro.
+   - Điện thoại: tích "Cho điện thoại ra lệnh", mở địa chỉ hiện trong hộp trên trình duyệt điện thoại (cùng mạng LAN, hoặc
+     ở xa qua Tailscale), nhập mã ghép 6 số một lần, rồi đọc lệnh bằng micro của bàn phím điện thoại. Hướng dẫn: mục 6e.
+   - Giữ các điểm mới của bản 2026.12.08.4 (mục dưới): tạo thửa lấy thêm ranh theo hình thửa trong tệp thuộc tính gốc.
+
+0-------------------------------------------------------. BẢN 2026.12.08.4 – Tạo thửa khớp tệp thuộc tính gốc, bảng thuộc tính hết báo nhầm "Chưa có"
    - Tạo thửa lấy thêm đường ranh theo hình thửa trong tệp thuộc tính (.gtp) gốc: cạnh thửa trong tệp nằm trên đường ở level
      23, 31, 32 mà level ranh đang chọn (thường 10) chưa có thì công cụ lấy thêm đúng các đường đó làm ranh. Thửa dựng ra khớp
      tệp gốc; bảng thuộc tính không còn báo "Chưa có trên bản đồ" cho thửa đang có trên bản đồ (tờ 20: 288/288 thửa, trước
@@ -1091,7 +1101,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính · Kết nối tệp thuộc tính độc lập – mọi tờ,
              không theo bản đồ (mục 7) · Ngắt kết nối tệp thuộc tính ·
              Chuyển số tờ trong tệp thuộc tính theo tên tờ bản đồ · Gộp CSDL bản đồ và thuộc tính toàn xã
-             (mục 7) · Thiết lập đơn vị hành chính · Quản lý danh mục (loại đất, giấy tờ, địa chỉ – mục 4b.4) ·
+             (mục 7) · Thiết lập đơn vị hành chính · Giọng nói (micro, điện thoại) (mục 6e) · Quản lý danh mục (loại đất, giấy tờ, địa chỉ – mục 4b.4) ·
              Thiết lập · Màu chủ đề thanh ứng dụng · Mở thư mục hồ sơ ·
              Chẩn đoán · Cập nhật phiên bản mới · Kích hoạt bản quyền · Báo lỗi cần sửa ·
              Xuất danh sách hàm thư viện bản vẽ (gửi tác giả) · Giới thiệu · Đóng.
@@ -1474,18 +1484,18 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nhật ký vào log.txt (gửi bằng Hệ thống → Báo lỗi cần sửa).
 
 6. NÚT ĐỘC LẬP TRÊN THANH CÔNG CỤ (rê chuột lên nút để xem tên)
-   Chọn thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
+   Chọn thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Ra lệnh bằng giọng nói (nút micro – mục 6e) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
    Vẽ khung bản đồ (mục 6d) · Ghi tên chủ · Triển điểm đo · Nối điểm thành ranh · Ảnh vệ tinh nền (bật / tắt, nút quả địa
    cầu – mục 6a) · Nền màu loại đất (bật / tắt, nút ô thửa nhiều màu – mục 6c) · Chỉ đường tới thửa · Đối chiếu nhãn
    với .gtp · Diện tích trong / ngoài quy hoạch · Diện tích theo loại đất · Cập nhật từ bản đồ vào tệp thuộc tính ·
-   Xuất / Nhập Excel (CSV) · Đổi phông TCVN3 ↔ Unicode · Tìm và thay chữ · Thiết lập (21 nút).
+   Xuất / Nhập Excel (CSV) · Đổi phông TCVN3 ↔ Unicode · Tìm và thay chữ · Thiết lập (22 nút).
    Các lệnh đã bỏ nút từ bản 2026.12.07.9 vẫn ở menu: Kết nối / Ngắt (Hệ thống, chữ "Đã / Chưa kết nối" dưới thanh
    trạng thái) · Tách thửa · Hợp thửa · Chia thửa theo diện tích (Bản đồ) · Mẫu số 22 bộ mẫu cũ (Kết xuất → Mẫu cũ) ·
    Kết nối tệp thuộc tính (Hệ thống).
    CHỌN NÚT TRÊN THANH (từ bản 2026.12.08): Hệ thống → Thiết lập (hoặc nút bánh răng) → thẻ "Thanh nút nhanh": cây các
    nhóm menu (Hệ thống, Bản đồ, Đăng ký, Hồ sơ, Hồ sơ toàn xã, Kết xuất) và nhóm "Chỉ có trên thanh nút", mỗi chức năng
    một ô tích – tích: hiện thành nút trên hàng nút dưới menu, bỏ tích: ẩn; bấm ô của nhóm: đổi cả nhóm; tên nhóm kèm số
-   nút đang hiện. Nút thêm xếp sau các nút sẵn có, theo thứ tự menu, mỗi nhóm cách một vạch. "Mặc định": trở lại 21 nút
+   nút đang hiện. Nút thêm xếp sau các nút sẵn có, theo thứ tự menu, mỗi nhóm cách một vạch. "Mặc định": trở lại 22 nút
    như khi cài. Đóng hộp Thiết lập là lưu, thanh nút cập nhật ngay, cửa sổ rộng vừa một hàng nút. Chức năng chỉ có trên
    thanh nút mà ẩn đi thì vẫn gọi được bằng lệnh gõ M8PRO.
    CHỈ ĐƯỜNG TỚI THỬA: thửa đang chọn (chưa chọn thì chạm thửa) → Google Maps chỉ đường tới thửa.
@@ -1667,6 +1677,43 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Xoá khung: xoá khung của mảnh đang chọn trên level khung – khung vẽ bằng công cụ (theo nhóm hình), hoặc khung cũ vẽ
      bằng chương trình khác / bản trước (nhận theo khung trong chứa tâm mảnh và vùng quanh khung); báo số phần tử và hỏi
      trước khi xoá. Xoá nhầm: Undo (Ctrl+Z) của chương trình bản vẽ.
+
+6e. RA LỆNH BẰNG GIỌNG NÓI (nút micro · phím F9 · Hệ thống → Giọng nói (micro, điện thoại)… · lệnh gõ M8PRO NOI)
+   MICRO MÁY TÍNH
+   - Lần đầu: Hệ thống → Giọng nói (micro, điện thoại)… → "Tải gói tiếng Việt" (một lần, khoảng 45 MB, lưu ở
+     %LOCALAPPDATA%\M8Pro\giongnoi; công cụ đối chiếu mã SHA-256 của gói rồi mới dùng). Bộ nhận giọng nói chạy ngay trên
+     máy: âm thanh không gửi đi đâu, không cần mạng sau khi tải. Cần Windows 64 bit và micro (tai nghe có micro, webcam…).
+   - Bấm nút micro trên thanh nút (hoặc phím F9 khi đang dùng cửa sổ bản vẽ, hộp thoại của công cụ) rồi nói một câu lệnh;
+     công cụ tự dừng nghe khi nói hết câu (tối đa 8 giây). Bấm nút / phím lần nữa để dừng sớm. Micro chỉ mở khi bấm.
+   - Đổi phím ở hộp Giọng nói (F2 … F11 hoặc "Không dùng"). Phím chỉ có tác dụng khi đang dùng cửa sổ bản vẽ, không bắt
+     phím của chương trình khác. Muốn dùng phím khác: gán lệnh gõ M8PRO NOI vào phím chức năng của chương trình bản vẽ.
+   - Khung "Ra lệnh bằng giọng nói" (góc trên bên phải) hiện câu nghe được và lệnh đang chạy. Câu nghe chưa chắc: công cụ
+     không chạy gì, chỉ hiện tối đa 3 lệnh gợi ý – bấm đúng nút gợi ý để chạy. Gõ lệnh vào ô trong khung rồi Enter cũng
+     được (gõ có dấu hoặc không dấu).
+   - "Thử nghe" trong hộp Giọng nói: nói thử một câu để xem máy nghe ra chữ gì. Nói rõ, gần micro; phòng ồn thì nghe kém.
+   CÂU LỆNH
+   - Đọc đúng tên lệnh như trên menu, thanh nút (Tạo thửa, Vẽ nhãn, Tìm và sửa lỗi, Vẽ khung bản đồ địa chính, Đánh số thửa
+     tự động…) hoặc tên ngắn: bảng thuộc tính · kết nối · thiết lập · chọn thửa · trích lục · trích đo · phiếu đo đạc ·
+     giấy chứng nhận · bản vẽ tách thửa · hồ sơ thửa · ảnh vệ tinh · nền màu · đơn vị hành chính · cập nhật phiên bản.
+   - Kèm số thửa: "trích lục thửa 291", "phiếu đo đạc thửa bốn mươi lăm", "giấy chứng nhận thửa mười lăm" – công cụ chọn
+     thửa đó trên tờ đang mở (tô sáng, phóng tới) rồi chạy lệnh; "thửa 120" hoặc "phóng tới thửa 120": chỉ chọn thửa.
+     Số đọc kiểu "hai trăm chín mươi mốt", "hai chín mốt" (từng chữ số) đều được; "hai trăm mốt" là 210.
+   - Xem bản đồ: phóng to · thu nhỏ · xem toàn tờ · dời sang trái · dời sang phải · dời lên · dời xuống.
+   - Các câu đệm "cho tôi…", "…nhé" được bỏ qua. Lệnh mở hộp thoại thì làm tiếp trên hộp thoại như khi bấm chuột.
+   ĐIỆN THOẠI (cùng mạng LAN với máy tính, hoặc ở xa qua Tailscale như khi dùng DieukhienPC)
+   - Hộp Giọng nói → tích "Cho điện thoại ra lệnh". Lần đầu Windows hỏi tường lửa cho BTBGiongNoi: tích cả Private và
+     Public rồi Allow access (như DieukhienPC).
+   - Trên điện thoại mở địa chỉ hiện trong hộp (dạng http://192.168.x.x:8766; ở xa: địa chỉ 100.x của Tailscale), nhập mã
+     ghép 6 số một lần – điện thoại được nhớ 1 năm. Chạm micro trên bàn phím điện thoại, đọc lệnh, bấm "Gửi lệnh"; kết quả
+     và nút gợi ý hiện ngay trên điện thoại; nút nhanh Phóng to · Thu nhỏ · Toàn tờ. Cách này không cần gói tiếng Việt
+     (bàn phím điện thoại tự đổi giọng nói thành chữ), dùng được cả trên Windows 32 bit.
+   - An toàn: trang chỉ nhận máy trong mạng riêng (LAN, Tailscale); phải ghép bằng mã; nhập sai 5 lần thì khoá 5 phút.
+     "Đổi mã" (máy đã ghép vẫn dùng được), "Huỷ ghép tất cả" (mọi điện thoại phải nhập mã lại). Bỏ tích là tắt trang.
+   - Dùng DieukhienPC: điều khiển chuột chạm vào ô gõ lệnh trong khung "Ra lệnh bằng giọng nói", đọc bằng micro của bàn phím
+     điện thoại rồi Enter.
+   GIẤY PHÉP: gói tiếng Việt gồm Vosk và mô hình tiếng Việt nhỏ của Alpha Cephei (giấy phép Apache 2.0), kèm thư viện chạy
+   của trình biên dịch GCC (GPL 3 kèm ngoại lệ thư viện chạy, cho phép dùng cùng phần mềm khác) – toàn văn trong tệp
+   GIAY-PHEP.txt của gói. Gói chỉ nằm ở máy người dùng, không trộn vào mã công cụ.
 
 7. TỆP THUỘC TÍNH .GTP – KẾT NỐI TRỰC TIẾP, LƯU THẲNG
    - Mở bản đồ DC208.dgn: hiện bảng kết nối, chọn sẵn DC208.gtp nếu có cùng thư mục (mục 2b); số tờ lấy
