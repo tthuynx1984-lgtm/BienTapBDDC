@@ -1,14 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.08.5",
+  "phienban": "2026.12.08.6",
   "ngay": "08/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.08.5.exe",
-  "kichthuoc": 2298467,
-  "sha256": "03ca074f78178928212c0d4cfb1c249503b96d048683683e4dddb636993da417",
+  "tep": "CaiDat_BienTapBDDC_2026.12.08.6.exe",
+  "kichthuoc": 2308272,
+  "sha256": "f5496e244c8bb72273943fb28074fc004bd69c9d71dfaf84fc5caee28f917771",
   "thaydoi": [
-    "Ra lệnh bằng giọng nói: bấm nút micro (hoặc phím F9) rồi nói lệnh – tạo thửa, vẽ nhãn, bảng thuộc tính, trích lục thửa 291, phóng to, xem toàn tờ…; câu nghe chưa chắc thì chỉ hiện lệnh gợi ý để bấm, không tự chạy.",
-    "Micro máy tính: tải gói tiếng Việt một lần (khoảng 45 MB) ở Hệ thống → Giọng nói (micro, điện thoại)…; nhận giọng nói ngay trên máy, âm thanh không gửi đi đâu.",
-    "Điện thoại ra lệnh qua trang trong mạng LAN hoặc Tailscale: ghép bằng mã 6 số, đọc lệnh bằng micro của bàn phím điện thoại, kết quả và gợi ý hiện ngay trên điện thoại.",
-    "Giữ các điểm mới của bản 2026.12.08.4: tạo thửa lấy thêm ranh theo hình thửa trong tệp thuộc tính gốc, bảng thuộc tính không còn báo nhầm \"Chưa có trên bản đồ\"."
+    "Nghe liên tục – nói là làm: bấm nút micro (hoặc F9) một lần để bật, từ đó nói lệnh nào công cụ làm ngay lệnh đó; nói \"dừng nghe\" hoặc bấm lại để tắt. Chỉ làm khi đang dùng cửa sổ bản vẽ, câu chưa rõ thì bỏ qua.",
+    "Giọng mẫu: Hệ thống → Giọng nói… → Ghi giọng mẫu (đọc 8 câu một lần) – khi nghe liên tục chỉ làm theo giọng của bạn, bỏ qua giọng người khác và người nói ở xa micro. Chỉ lưu con số đặc trưng giọng, không lưu âm thanh.",
+    "Báo rõ khi máy chưa có micro (Windows không thấy thiết bị thu âm): cắm tai nghe có micro, micro USB hoặc webcam có micro, hoặc ra lệnh từ điện thoại.",
+    "Điện thoại: thêm ô \"Nói xong tự gửi\" – ngừng nói 2 giây là lệnh được gửi, không cần bấm Gửi lệnh.",
+    "Giữ các điểm mới của bản 2026.12.08.5: ra lệnh bằng giọng nói qua micro máy tính hoặc điện thoại."
   ]
 }
