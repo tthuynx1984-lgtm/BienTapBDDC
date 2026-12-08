@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 08/12/2026 (2026.12.08.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 08/12/2026 (2026.12.08.3) ·nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.2) – Biểu tượng nét mảnh, sắc nét
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.3) – Đơn vị hành chính theo tệp thuộc tính, bảng thuộc tính gọn hơn
+   - Kết nối tệp thuộc tính (.gtp): đơn vị hành chính (tên xã, huyện, tỉnh, mã xã) tự lấy theo tệp nếu tệp thuộc xã khác
+     với lần lấy trước hoặc chưa thiết lập; dòng trạng thái báo "đơn vị hành chính theo tệp: …". Mở các tờ khác cùng xã
+     thì giữ thiết lập hiện có, kể cả phần đã sửa tay ở Hệ thống → Thiết lập đơn vị hành chính (mục 2c).
+   - Tệp thuộc tính lập trước 01/7/2025 có thể còn ghi tên đơn vị cũ: muốn in tên mới thì sửa một lần ở Thiết lập đơn vị
+     hành chính – các tờ cùng xã giữ tên đã sửa.
+   - Bảng thông tin thuộc tính: bỏ nút "Toàn bộ thông tin" trên thanh lệnh; xem thông tin thửa bằng nút "Thông tin chi tiết".
+   - Giữ các điểm mới của bản 2026.12.08.2 (mục dưới): biểu tượng nét mảnh, sắc nét.
+
+0-----------------------------------------------------. BẢN 2026.12.08.2 – Biểu tượng nét mảnh, sắc nét
    - Toàn bộ biểu tượng trong menu và trên thanh nút nhanh được vẽ lại: viền mỗi hình đúng 1 điểm ảnh, bờ thẳng theo lưới
      điểm ảnh nên sắc nét, không nhòe; màu viền nhẹ nên trông mảnh.
    - Nét bên trong (dấu #, mũi tên, khung, sọc…) chỉ còn 1 điểm ảnh. Nét làm thân biểu tượng (dấu tích, tay cầm kính lúp)
@@ -1052,7 +1061,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Thiết lập → 7. Tệp thuộc tính → "Hỏi kết nối tệp thuộc tính khi mở bản đồ".
    - Chuyển sang tờ khác: tệp thuộc tính của tờ trước được lưu (theo thiết lập lưu thẳng) và ngắt, để không nối
      nhầm thửa. Tệp có nhiều tờ: công cụ hỏi tờ ứng với bản đồ đang mở.
-   - Đơn vị hành chính chưa thiết lập thì lấy theo tệp thuộc tính (tên xã, huyện, tỉnh, mã xã).
+   - Đơn vị hành chính tự lấy theo tệp thuộc tính khi kết nối (tên xã, huyện, tỉnh, mã xã) nếu tệp thuộc xã khác
+     với lần lấy trước hoặc chưa thiết lập; tệp các tờ khác cùng xã thì giữ thiết lập hiện có, kể cả phần đã sửa
+     tay ở mục 2c. Dòng trạng thái báo "đơn vị hành chính theo tệp: …" khi có đổi.
    - Hệ thống → Ngắt kết nối tệp thuộc tính: lưu (hỏi nếu còn thay đổi chưa lưu) rồi ngắt.
 
 2c. THIẾT LẬP ĐƠN VỊ HÀNH CHÍNH (Hệ thống → Thiết lập đơn vị hành chính, hoặc gõ M8PRO DVHC)

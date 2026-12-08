@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.08.2",
+  "phienban": "2026.12.08.3",
   "ngay": "08/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.08.2.exe",
-  "kichthuoc": 2271803,
-  "sha256": "c29ae6bb97376464620dda82b66f5dba2fa9ef91fa656e0f289c91cac965459a",
+  "tep": "CaiDat_BienTapBDDC_2026.12.08.3.exe",
+  "kichthuoc": 2271841,
+  "sha256": "55c9c449178c5d0b00ae0ad519a3a509b767b47a550c665d00c7e068a1d9aa85",
   "thaydoi": [
-    "Biểu tượng mới kiểu nét mảnh cho toàn bộ menu và thanh nút nhanh: viền mỗi hình đúng 1 điểm ảnh nên sắc nét, không nhòe; nét bên trong (dấu #, mũi tên, khung…) mảnh 1 điểm ảnh.",
-    "Biểu tượng vẫn giữ màu chuyển sắc, lớp bóng sáng và bóng đổ nên vẫn nổi; chức năng, vị trí các nút không đổi.",
-    "Giữ các điểm mới của bản 2026.12.08: Thiết lập (nút bánh răng) có thẻ \"Thanh nút nhanh\" – tích chức năng của các nhóm menu để hiện thành nút, bỏ tích để ẩn."
+    "Đơn vị hành chính tự lấy theo tệp thuộc tính (.gtp) khi kết nối: tệp của xã khác với lần trước, hoặc chưa thiết lập, thì lấy tên xã, huyện, tỉnh, mã xã theo tệp; mở các tờ khác cùng xã thì giữ thiết lập hiện có, kể cả phần đã sửa tay.",
+    "Bảng thông tin thuộc tính: bỏ nút \"Toàn bộ thông tin\" trên thanh lệnh; xem thông tin thửa bằng nút \"Thông tin chi tiết\".",
+    "Giữ các điểm mới của bản 2026.12.08.2: biểu tượng kiểu nét mảnh, sắc nét cho menu và thanh nút nhanh."
   ]
 }
