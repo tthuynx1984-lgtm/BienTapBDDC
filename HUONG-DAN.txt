@@ -1,8 +1,19 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 08/12/2026 (2026.12.08.3) ·nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 08/12/2026 (2026.12.08.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.3) – Đơn vị hành chính theo tệp thuộc tính, bảng thuộc tính gọn hơn
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.4) – Tạo thửa khớp tệp thuộc tính gốc, bảng thuộc tính hết báo nhầm "Chưa có"
+   - Tạo thửa lấy thêm đường ranh theo hình thửa trong tệp thuộc tính (.gtp) gốc: cạnh thửa trong tệp nằm trên đường ở level
+     23, 31, 32 mà level ranh đang chọn (thường 10) chưa có thì công cụ lấy thêm đúng các đường đó làm ranh. Thửa dựng ra khớp
+     tệp gốc; bảng thuộc tính không còn báo "Chưa có trên bản đồ" cho thửa đang có trên bản đồ (tờ 20: 288/288 thửa, trước
+     243; tờ 21: 459/459, trước 389).
+   - Lệnh Tạo thửa: đầu treo trên level ranh mà các đường lấy thêm khép được thì không còn chặn tạo thửa; chỉ báo những đầu
+     treo thật sự còn hở.
+   - Tờ đã khép đủ bằng level ranh đang chọn: không lấy thêm gì, tạo thửa như trước. Muốn tắt: Hệ thống → Thiết lập →
+     7. Tệp thuộc tính → "Tạo thửa lấy thêm ranh theo hình thửa trong tệp".
+   - Giữ các điểm mới của bản 2026.12.08.3 (mục dưới): đơn vị hành chính theo tệp thuộc tính, bỏ nút "Toàn bộ thông tin".
+
+0------------------------------------------------------. BẢN 2026.12.08.3 – Đơn vị hành chính theo tệp thuộc tính, bảng thuộc tính gọn hơn
    - Kết nối tệp thuộc tính (.gtp): đơn vị hành chính (tên xã, huyện, tỉnh, mã xã) tự lấy theo tệp nếu tệp thuộc xã khác
      với lần lấy trước hoặc chưa thiết lập; dòng trạng thái báo "đơn vị hành chính theo tệp: …". Mở các tờ khác cùng xã
      thì giữ thiết lập hiện có, kể cả phần đã sửa tay ở Hệ thống → Thiết lập đơn vị hành chính (mục 2c).
@@ -1186,6 +1197,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        này). Bấm Tạo thửa: các giá trị được lưu vào Thiết lập.
      - Chỉ tạo khi KHÔNG còn lỗi treo đỉnh trên các lớp đã chọn; còn lỗi thì công cụ mở "Tìm và sửa lỗi"
        tại lỗi đầu tiên.
+     - Đã kết nối tệp thuộc tính: cạnh thửa trong tệp nằm trên đường ở level 23, 31, 32 mà các lớp ranh đã chọn
+       chưa có thì công cụ lấy thêm đúng các đường đó làm ranh (thửa dựng ra khớp tệp gốc), kể cả khi kiểm tra đầu
+       treo trước khi tạo. Thông báo tạo thửa ghi "lấy thêm N đường ranh ở level …". Tắt ở Thiết lập → 7 → "Tạo thửa
+       lấy thêm ranh theo hình thửa trong tệp".
      - Còn chỗ ranh chưa cắt tại giao điểm / đầu đường chưa khớp đúng điểm: công cụ hỏi cắt ranh trước (Có:
        phá đường gấp khúc, cắt rồi tạo thửa – nên chọn; Không: tạo thửa luôn; Huỷ: thôi). Bỏ ô "Hỏi cắt ranh
        tại giao điểm trước khi tạo thửa" (hoặc Thiết lập → 2 → "Tạo thửa: hỏi cắt ranh tại giao điểm trước")

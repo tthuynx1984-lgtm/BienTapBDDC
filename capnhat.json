@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.08.3",
+  "phienban": "2026.12.08.4",
   "ngay": "08/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.08.3.exe",
-  "kichthuoc": 2271841,
-  "sha256": "55c9c449178c5d0b00ae0ad519a3a509b767b47a550c665d00c7e068a1d9aa85",
+  "tep": "CaiDat_BienTapBDDC_2026.12.08.4.exe",
+  "kichthuoc": 2273880,
+  "sha256": "efc31c32195d2dd2ded9787c194377dbaffab778bcac16fef93fea861a6ac1fe",
   "thaydoi": [
-    "Đơn vị hành chính tự lấy theo tệp thuộc tính (.gtp) khi kết nối: tệp của xã khác với lần trước, hoặc chưa thiết lập, thì lấy tên xã, huyện, tỉnh, mã xã theo tệp; mở các tờ khác cùng xã thì giữ thiết lập hiện có, kể cả phần đã sửa tay.",
-    "Bảng thông tin thuộc tính: bỏ nút \"Toàn bộ thông tin\" trên thanh lệnh; xem thông tin thửa bằng nút \"Thông tin chi tiết\".",
-    "Giữ các điểm mới của bản 2026.12.08.2: biểu tượng kiểu nét mảnh, sắc nét cho menu và thanh nút nhanh."
+    "Tạo thửa lấy thêm đường ranh theo hình thửa trong tệp thuộc tính gốc (cạnh thửa nằm trên đường ở level 23, 31, 32): thửa dựng ra khớp tệp, bảng thuộc tính không còn báo nhầm \"Chưa có trên bản đồ\" (tờ 20: 288/288 thửa, trước 243).",
+    "Lệnh Tạo thửa: đầu treo được các đường ranh lấy thêm khép kín thì không còn chặn tạo thửa; tờ đã khép đủ bằng level ranh đang chọn thì tạo thửa như trước.",
+    "Giữ các điểm mới của bản 2026.12.08.3: đơn vị hành chính tự lấy theo tệp .gtp khi kết nối; bảng thuộc tính bỏ nút \"Toàn bộ thông tin\"."
   ]
 }
