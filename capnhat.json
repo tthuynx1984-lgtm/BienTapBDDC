@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09.9",
+  "phienban": "2026.12.09.10",
   "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.9.exe",
-  "kichthuoc": 2331212,
-  "sha256": "2f3fbec70c3b6de432edeac08373b887bc0baee0f061d99f6ecf6a9b79332248",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.10.exe",
+  "kichthuoc": 2332147,
+  "sha256": "9913f58b5e5380e5e77a5ed760f1f2611aff2922e5b8f1737eed7502cafd66e6",
   "thaydoi": [
-    "Thửa chọn trên bản đồ giữ tô sáng ranh tới khi lập hồ sơ thửa đất xong thì tự tắt (bản trước tự tắt sau 1,5 giây); lệnh chọn thửa khác: tắt khi xong việc",
-    "Chỉ tô sáng ranh thửa – không tô sáng, không chọn sẵn chữ nhãn thửa nữa",
-    "Nền màu loại đất có viền đen từng thửa: bật / tắt cùng nút nền màu, chỉ hiện trên màn hình ở lớp Default (không vẽ gì vào bản đồ), nằm trên đường ranh",
-    "Giữ các điểm mới của bản 2026.12.09.8: nút … của ô Mẫu hồ sơ chọn nhanh Mẫu 01/TĐBĐ, Mẫu 02/TĐBĐ theo Nghị định 49/2026"
+    "Nền màu loại đất và viền đen luôn hiện khi bật: lớp hiển thị của nền (Default) đang tắt trong khung nhìn thì công cụ tự bật lên (trước đây bật nền mà bản đồ không có màu)",
+    "Viền đen từng thửa của nền màu loại đất nét mảnh (lực nét 0) như ranh thửa – bản trước quá đậm",
+    "Giữ các điểm mới của bản 2026.12.09.9: thửa chọn giữ tô sáng ranh tới khi lập hồ sơ xong; chỉ tô sáng ranh, không tô, không chọn nhãn; viền đen từng thửa cùng nút nền màu"
   ]
 }
