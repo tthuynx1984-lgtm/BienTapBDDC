@@ -1,8 +1,23 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.3) – Sửa lỗi báo 09/12/2026: chữ bảng chiều dài cạnh sơ đồ ILIS, thư mục hồ sơ theo loại
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.4) – Nút Lưu hồ sơ, phiếu ghi ký hiệu loại đất, sơ đồ trích đo như trích lục
+   - Nút Lưu ra tệp DGN chuyển lên nhóm Lập hồ sơ thửa đất, đổi tên Lưu hồ sơ (cạnh Chọn thửa, Lập hồ sơ).
+   - Bấm Lưu hồ sơ: hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ trong thư mục HoSo (KQDD, TLBD, TDBD, TachHop, SoDo-GCN –
+     chưa có thì tạo lần đầu khi lưu), tên tệp <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được (Ctrl+C), nút Mở
+     thư mục (mở thư mục lưu, hộp vẫn mở). Bấm Lưu (hoặc Enter) thì lưu và hộp tự đóng; Esc hoặc nút đóng cửa sổ: không lưu.
+     Tệp cùng tên đã có thì hỏi: Có – ghi đè, Không – lưu thành tệp mới "… (2).dgn", Huỷ – quay lại hộp.
+   - Phiếu đo đạc chỉnh lý, mục 7 "Diện tích, loại đất sau đo đạc chỉnh lý": loại đất ghi bằng ký hiệu kèm diện tích từng loại
+     – ví dụ 1321.9 m²; ONT: 400.0 m²; CLN: 921.9 m² (một loại đất: ONT: 245.3 m²) – không còn tràn khung, không co chữ như khi
+     ghi tên đầy đủ. Trích lục và các mẫu khác ghi tên loại đất như trước.
+   - Trích đo: sơ đồ thửa đất vẽ như sơ đồ thửa đất của trích lục – chỉ thửa lập hồ sơ: cạnh thửa nét đậm, râu thửa, mốc,
+     số hiệu đỉnh, chiều dài cạnh, số thửa liền kề, nhãn thửa (bản trước: mẫu trích đo 2025 vẽ cả mảnh bản đồ trong khung,
+     không râu, không chiều dài cạnh). Cỡ chữ, mốc, râu theo mẫu trích lục đang dùng (Kết xuất → Trích lục); level theo tệp
+     thông số của mẫu trích đo. Muốn vẽ cả các thửa trong khung: tích "Vẽ toàn bộ thửa trong khung".
+   - Giữ các điểm mới của bản 2026.12.09.3 (mục dưới): chữ bảng chiều dài cạnh sơ đồ ILIS đúng, hồ sơ lưu theo thư mục loại.
+
+0------------------------------------------------------------. BẢN 2026.12.09.3 – Sửa lỗi báo 09/12/2026: chữ bảng chiều dài cạnh sơ đồ ILIS, thư mục hồ sơ theo loại
    - Sơ đồ ILIS: chữ "Đỉnh", "Chiều dài" của bảng chiều dài cạnh hiện đúng. Chữ có dấu viết thêm không theo chữ mẫu (bảng
      chiều dài cạnh của sơ đồ ILIS) ghi theo phông đang dùng của chương trình bản vẽ: phông .VnTime, .VnArial… đổi sang mã
      TCVN3; phông Arial, Times New Roman… ghi Unicode; phông không có chữ có dấu tiếng Việt (phông riêng của chương trình
@@ -1444,7 +1459,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Trong tệp mẫu: khung trang in (level LevelKhung1, LevelKhung2 trong tệp thông số – thường 61, 62), khung sơ đồ thửa
      đất (LevelKhungSoDoHinhThe – thường 24; mẫu trích đo không có khung này thì dùng vùng XMin…YMax trong tệp thông số
      hoặc khung trong), chữ nội dung (LevelNoiDung – thường 56) ghi tên trường: soHieuThua, toBanDo, dienTich, mdsd,
-     mucDichChiTiet, hinhThucSuDung, diaChiThua, diaChiThuaXHT, chuSuDung, namSinh, diaChiChu, diaChiChuXHT, gcn,
+     mucDichChiTiet (phiếu đo đạc chỉnh lý – mẫu tên KetQua…, Phieu…, ChinhLy…: ký hiệu và diện tích từng loại đất, ví dụ
+     ONT: 400.0 m²; CLN: 921.9 m²; mẫu khác: tên loại đất), hinhThucSuDung, diaChiThua, diaChiThuaXHT, chuSuDung, namSinh, diaChiChu, diaChiChuXHT, gcn,
      tenXa, tyLe, soThua1…/dienTich1…/mdsd1… (các thửa của hồ sơ tách thửa)… – tên trường đứng một mình hoặc nằm trong câu
      ("tenXa, ngày ..... tháng ..... năm ......"). Bảng toạ độ: mỗi dòng ghi tt (số hiệu đỉnh), tamy (X – toạ độ Bắc), tamx
      (Y – toạ độ Đông), chữ cd giữa hai dòng là chiều dài cạnh (có thể thêm đuôi kq: ttkq, tamykq…).
@@ -1485,19 +1501,21 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      là ô N_LIENKE. Đỉnh thửa đánh số theo chiều kim đồng hồ từ đỉnh Tây Bắc; giữ đỉnh gãy và đỉnh có ranh thửa khác đi
      tới, bỏ điểm thẳng hàng. Bảng toạ độ điền bảng trang 1, dài hơn thì điền tiếp các bảng trang 2 (dòng đầu bảng sau
      nhắc lại đỉnh cuối bảng trước để đủ chiều dài cạnh). Chữ dài vượt mép trang tự thu hẹp bề rộng.
+     Lưu hồ sơ (nút cạnh Lập hồ sơ): lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, theo nhóm
+     lớp Trang mẫu / Sơ đồ thửa đang chọn – hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (thư mục mẹ HoSo, tạo lần đầu khi
+     lưu), tên <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được, nút Mở thư mục; bấm Lưu (Enter) thì lưu, hộp tự
+     đóng (Esc: không lưu; tệp đã có thì hỏi ghi đè hay lưu tên mới).
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
      Ô Trang mẫu / Sơ đồ thửa (các level của trang mẫu và của sơ đồ thửa, mặc định theo tệp thông số, ví dụ 24,56,60,61,62
      và 37,38,30) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút
      Xoá xoá hết mọi phần tử trên các level của ô đó – phần tử công cụ vẽ và cả phần tử chép lại, ô (cell) có mọi thành
      phần trên các level đó; phần tử bản đồ ở level khác không bị đụng tới. Chỉ có phần tử công cụ vẽ thì xoá luôn, có phần
-     tử khác thì hỏi lại kèm số phần tử. Hai ô tích chọn nhóm phần tử khi Lưu ra tệp DGN.
+     tử khác thì hỏi lại kèm số phần tử. Hai ô tích chọn nhóm phần tử khi Lưu hồ sơ.
      Thêm đối tượng (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn các đối tượng cần đưa vào sơ đồ (ranh
      cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn của chương trình bản vẽ rồi bấm: đối
      tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu đường), phần vượt khung cắt theo
      khung; xoá cùng hồ sơ, lưu cùng tệp hồ sơ. Chưa lập hồ sơ (đối tượng không nằm trong khung sơ đồ nào): vùng / đường
-     khép kín đang chọn làm thửa lập hồ sơ. Lưu ra tệp DGN: lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra
-     tệp DGN riêng <tờ>-<thửa>.dgn trong thư mục của loại hồ sơ (thư mục mẹ HoSo, tự tạo lần đầu); tệp đã có thì hỏi ghi đè
-     hay lưu thành tệp mới.
+     khép kín đang chọn làm thửa lập hồ sơ.
      Ẩn bản đồ / Hiện bản đồ (một nút bật tắt, chữ trên nút đổi theo trạng thái): công cụ chỉ bật lớp hồ sơ và các lớp bản
      đồ đang mở (đang hiện, không đóng băng) – Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp bản đồ – mở lại
      chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện lại đúng các lớp
