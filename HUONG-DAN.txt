@@ -1,40 +1,29 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09) – Sửa lỗi báo 09/12/2026: nhãn thửa phông Arial, xoá hồ sơ theo level
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.2) – Bỏ ra lệnh bằng giọng nói
+   - Bỏ chức năng ra lệnh bằng giọng nói (bản 2026.12.08.5, 2026.12.08.6) vì phức tạp, dễ nhầm lẫn: không còn nút micro
+     trên thanh nút, mục Hệ thống → Giọng nói (micro, điện thoại)…, phím F9 ra lệnh, lệnh gõ M8PRO NOI, trang ra lệnh trên
+     điện thoại. Mọi lệnh dùng như trước: menu, thanh nút của công cụ.
+   - Cập nhật tự dọn phần giọng nói trên máy: trình nghe giọng nói, gói tiếng Việt và gói giọng mẫu đã tải (khoảng 60 MB),
+     giọng mẫu đã ghi; bỏ quy tắc tường lửa Windows của trình nghe (nếu trước đã cho phép).
+   - Giữ các điểm mới của bản 2026.12.09 (mục dưới): nhãn thửa phông Arial không còn đè chữ, gạch ngang bằng chữ diện tích;
+     nút Xoá hồ sơ xoá hết theo level, cảnh báo trùng level khi lập hồ sơ.
+
+0----------------------------------------------------------. BẢN 2026.12.09 – Sửa lỗi báo 09/12/2026: nhãn thửa phông Arial, xoá hồ sơ theo level
    - Vẽ nhãn: bề rộng chữ đo theo phông đang dùng của chương trình bản vẽ (Arial, Times New Roman, phông .Vn…) – nhãn
      phông Arial không còn chữ loại đất đè lên chữ diện tích; gạch ngang dài đúng bằng chữ diện tích.
    - Hồ sơ theo mẫu: nút Xoá cạnh ô Trang mẫu / Sơ đồ thửa xoá hết mọi phần tử trên các level đó, kể cả phần tử chép lại
      (không chỉ phần tử công cụ vẽ). Có phần tử không do công cụ vẽ thì công cụ hỏi lại kèm số phần tử trước khi xoá.
    - Lập hồ sơ: bản đồ có phần tử trên level làm hồ sơ thì công cụ cảnh báo trước – chuyển các phần tử đó sang level khác
      rồi lập lại (nếu đó là bản chép của hồ sơ lập trước thì chọn Yes để lập tiếp).
-   - Giữ các điểm mới của bản 2026.12.08.6 (mục dưới): nghe liên tục – nói là làm, giọng mẫu, báo rõ khi máy chưa có micro.
 
-0---------------------------------------------------------. BẢN 2026.12.08.6 – Nghe liên tục: nói là làm, chỉ làm theo giọng của bạn
-   - Nghe liên tục (mặc định): bấm nút micro trên thanh nút (hoặc phím F9) MỘT lần để bật – từ đó nói lệnh nào công cụ
-     làm ngay lệnh đó, không phải bấm lại. Nói "dừng nghe" hoặc bấm nút lần nữa để tắt; lần sau mở, nếu lần trước đang bật
-     thì tự bật lại. Chỉ làm khi đang dùng cửa sổ bản vẽ / công cụ và không có hộp thoại đang chờ; câu chưa rõ thì bỏ qua.
-     Muốn như bản trước (bấm rồi nói một câu): Hệ thống → Giọng nói (micro, điện thoại)… → Cách nghe "Từng câu".
-   - Giọng mẫu: hộp Giọng nói → "Ghi giọng mẫu…", đọc 8 câu lệnh ngắn một lần (lần đầu tải thêm gói giọng mẫu khoảng
-     14 MB). Khi nghe liên tục, công cụ so từng câu với giọng mẫu và độ to lúc ghi: giọng người khác, người nói ở xa micro
-     thì bỏ qua. Giọng mẫu chỉ là các con số đặc trưng giọng (không lưu âm thanh), nằm trên máy này, xoá được. Độ chặt
-     Thấp / Vừa / Cao. Câu lệnh rất ngắn nên so giọng chỉ lọc bớt, không tuyệt đối (mục 6e).
-   - Không thấy micro: hộp Giọng nói có dòng "Micro:" cho biết Windows thấy micro nào. "Máy chưa có micro" nghĩa là Windows
-     không thấy thiết bị thu âm nào (máy bàn thường không có sẵn) – cắm tai nghe có micro, micro USB hoặc webcam có micro;
-     hoặc ra lệnh từ điện thoại. Có micro mà không mở được: Cài đặt Windows → Quyền riêng tư → Micro.
-   - Điện thoại: thêm ô "Nói xong tự gửi" (tích sẵn) – đọc lệnh bằng micro bàn phím, ngừng 2 giây là lệnh được gửi.
-   - Giữ các điểm mới của bản 2026.12.08.5 (mục dưới): ra lệnh bằng giọng nói qua micro máy tính hoặc điện thoại.
+0---------------------------------------------------------. BẢN 2026.12.08.6 – Nghe liên tục, giọng mẫu (ra lệnh bằng giọng nói)
+   - Ra lệnh bằng giọng nói: nghe liên tục, giọng mẫu, báo micro – đã bỏ ở bản 2026.12.09.2.
 
 0--------------------------------------------------------. BẢN 2026.12.08.5 – Ra lệnh bằng giọng nói: micro máy tính hoặc điện thoại
-   - Nút micro trên thanh nút (hoặc phím F9 khi đang dùng cửa sổ bản vẽ): nói một câu lệnh – "tạo thửa", "vẽ nhãn",
-     "bảng thuộc tính", "trích lục thửa 291", "phóng to", "xem toàn tờ"… – công cụ chạy đúng lệnh đó. Câu nghe chưa chắc
-     thì KHÔNG tự chạy mà hiện tối đa 3 lệnh gợi ý để bấm chọn. Gõ lệnh vào ô trong khung rồi Enter cũng được.
-   - Micro máy tính: Hệ thống → Giọng nói (micro, điện thoại)… → "Tải gói tiếng Việt" một lần (khoảng 45 MB). Nhận giọng
-     nói ngay trên máy, âm thanh không gửi đi đâu, không cần mạng sau khi tải. Cần Windows 64 bit và micro.
-   - Điện thoại: tích "Cho điện thoại ra lệnh", mở địa chỉ hiện trong hộp trên trình duyệt điện thoại (cùng mạng LAN, hoặc
-     ở xa qua Tailscale), nhập mã ghép 6 số một lần, rồi đọc lệnh bằng micro của bàn phím điện thoại. Hướng dẫn: mục 6e.
-   - Giữ các điểm mới của bản 2026.12.08.4 (mục dưới): tạo thửa lấy thêm ranh theo hình thửa trong tệp thuộc tính gốc.
+   - Ra lệnh bằng giọng nói qua micro máy tính hoặc điện thoại – đã bỏ ở bản 2026.12.09.2.
 
 0-------------------------------------------------------. BẢN 2026.12.08.4 – Tạo thửa khớp tệp thuộc tính gốc, bảng thuộc tính hết báo nhầm "Chưa có"
    - Tạo thửa lấy thêm đường ranh theo hình thửa trong tệp thuộc tính (.gtp) gốc: cạnh thửa trong tệp nằm trên đường ở level
@@ -1125,7 +1114,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính · Kết nối tệp thuộc tính độc lập – mọi tờ,
              không theo bản đồ (mục 7) · Ngắt kết nối tệp thuộc tính ·
              Chuyển số tờ trong tệp thuộc tính theo tên tờ bản đồ · Gộp CSDL bản đồ và thuộc tính toàn xã
-             (mục 7) · Thiết lập đơn vị hành chính · Giọng nói (micro, điện thoại) (mục 6e) · Quản lý danh mục (loại đất, giấy tờ, địa chỉ – mục 4b.4) ·
+             (mục 7) · Thiết lập đơn vị hành chính · Quản lý danh mục (loại đất, giấy tờ, địa chỉ – mục 4b.4) ·
              Thiết lập · Màu chủ đề thanh ứng dụng · Mở thư mục hồ sơ ·
              Chẩn đoán · Cập nhật phiên bản mới · Kích hoạt bản quyền · Báo lỗi cần sửa ·
              Xuất danh sách hàm thư viện bản vẽ (gửi tác giả) · Giới thiệu · Đóng.
@@ -1510,7 +1499,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nhật ký vào log.txt (gửi bằng Hệ thống → Báo lỗi cần sửa).
 
 6. NÚT ĐỘC LẬP TRÊN THANH CÔNG CỤ (rê chuột lên nút để xem tên)
-   Chọn thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Ra lệnh bằng giọng nói (nút micro – mục 6e) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
+   Chọn thửa · Hồ sơ thửa đất theo mẫu (mục 5c) · Đánh số thửa tự động · Vẽ nhãn thửa chọn · Xoá nhãn thửa ·
    Vẽ khung bản đồ (mục 6d) · Ghi tên chủ · Triển điểm đo · Nối điểm thành ranh · Ảnh vệ tinh nền (bật / tắt, nút quả địa
    cầu – mục 6a) · Nền màu loại đất (bật / tắt, nút ô thửa nhiều màu – mục 6c) · Chỉ đường tới thửa · Đối chiếu nhãn
    với .gtp · Diện tích trong / ngoài quy hoạch · Diện tích theo loại đất · Cập nhật từ bản đồ vào tệp thuộc tính ·
@@ -1703,72 +1692,6 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Xoá khung: xoá khung của mảnh đang chọn trên level khung – khung vẽ bằng công cụ (theo nhóm hình), hoặc khung cũ vẽ
      bằng chương trình khác / bản trước (nhận theo khung trong chứa tâm mảnh và vùng quanh khung); báo số phần tử và hỏi
      trước khi xoá. Xoá nhầm: Undo (Ctrl+Z) của chương trình bản vẽ.
-
-6e. RA LỆNH BẰNG GIỌNG NÓI (nút micro · phím F9 · Hệ thống → Giọng nói (micro, điện thoại)… · lệnh gõ M8PRO NOI)
-   MICRO MÁY TÍNH
-   - Lần đầu: Hệ thống → Giọng nói (micro, điện thoại)… → "Tải gói tiếng Việt" (một lần, khoảng 45 MB, lưu ở
-     %LOCALAPPDATA%\M8Pro\giongnoi; công cụ đối chiếu mã SHA-256 của gói rồi mới dùng). Bộ nhận giọng nói chạy ngay trên
-     máy: âm thanh không gửi đi đâu, không cần mạng sau khi tải. Cần Windows 64 bit và micro (tai nghe có micro, webcam…).
-   - Cách nghe (hộp Giọng nói):
-       • "Liên tục – nói là làm" (mặc định): bấm nút micro trên thanh nút (hoặc phím F9 khi đang dùng cửa sổ bản vẽ, hộp
-         thoại của công cụ) MỘT lần để bật; từ đó nói lệnh nào công cụ làm ngay lệnh đó, không phải bấm lại. Nút micro hiện
-         đang bấm khi đang nghe. Nói "dừng nghe" (hoặc "thôi nghe", "tắt micro") hay bấm nút / phím lần nữa để tắt. Lần sau
-         mở chương trình bản vẽ, nếu lần trước đang bật thì công cụ tự bật nghe lại (khung "Ra lệnh bằng giọng nói" hiện lên).
-         Để không làm nhầm: chỉ làm khi đang dùng cửa sổ bản vẽ hoặc hộp thoại của công cụ (đang ở chương trình khác thì bỏ
-         qua, trừ câu "dừng nghe"), không có hộp thoại đang chờ trả lời; câu chưa rõ thì bỏ qua, không đoán, không gợi ý.
-       • "Từng câu – bấm rồi nói": bấm nút / phím, nói một câu lệnh; công cụ tự dừng nghe khi nói hết câu (tối đa 8 giây),
-         câu chưa chắc thì hiện gợi ý. Bấm nút / phím lần nữa để dừng sớm. Micro chỉ mở khi bấm.
-   - Đổi phím ở hộp Giọng nói (F2 … F11 hoặc "Không dùng"). Phím chỉ có tác dụng khi đang dùng cửa sổ bản vẽ, không bắt
-     phím của chương trình khác. Muốn dùng phím khác: gán lệnh gõ M8PRO NOI vào phím chức năng của chương trình bản vẽ.
-   - Khung "Ra lệnh bằng giọng nói" (góc trên bên phải) hiện câu nghe được và lệnh đang chạy (cả câu bị bỏ qua và lý do).
-     Cách nghe từng câu, câu nghe chưa chắc: công cụ không chạy gì, chỉ hiện tối đa 3 lệnh gợi ý – bấm đúng nút gợi ý để
-     chạy. Gõ lệnh vào ô trong khung rồi Enter cũng được (gõ có dấu hoặc không dấu). Đóng khung không tắt nghe liên tục.
-   - "Thử nghe" trong hộp Giọng nói: nói thử một câu để xem máy nghe ra chữ gì. Nói rõ, gần micro; phòng ồn thì nghe kém.
-   - KHÔNG THẤY MICRO: dòng "Micro:" trong hộp Giọng nói cho biết Windows thấy micro nào.
-       • "Máy chưa có micro – Windows không thấy thiết bị thu âm" (mã 2): máy tính không có micro (máy bàn thường không có
-         sẵn). Cắm tai nghe có micro, micro USB hoặc webcam có micro rồi mở lại hộp Giọng nói; hoặc ra lệnh từ điện thoại.
-       • "Không mở được micro …": Cài đặt Windows → Quyền riêng tư → Micro, bật cho ứng dụng máy tính dùng micro; hoặc micro
-         đang bị chương trình khác giữ.
-       • Đang điều khiển máy từ xa bằng điện thoại: micro của điện thoại không phải micro của máy tính – dùng cách ĐIỆN THOẠI.
-   GIỌNG MẪU – CHỈ LÀM THEO GIỌNG CỦA BẠN (nghe liên tục)
-   - Hộp Giọng nói → "Ghi giọng mẫu…": ngồi đúng chỗ thường làm việc, đọc to 8 câu lệnh ngắn hiện trên hộp, mỗi câu một
-     lần (đọc xong công cụ tự chuyển câu sau). Lần đầu công cụ tải thêm gói giọng mẫu (khoảng 14 MB, lưu ở
-     %LOCALAPPDATA%\M8Pro\giongnoi-nguoi, đối chiếu mã SHA-256 rồi mới dùng).
-   - Giọng mẫu là các con số đặc trưng giọng (128 số mỗi câu) và độ to lúc đọc – không lưu âm thanh – ở
-     %APPDATA%\M8Pro\giongmau.txt, chỉ trên máy này. "Xoá giọng mẫu" để xoá; đổi micro hoặc chỗ ngồi thì ghi lại.
-   - Tích "Nghe liên tục chỉ làm theo giọng của tôi" (tự tích khi ghi xong): mỗi câu nghe được so với giọng mẫu. Giọng khác
-     → bỏ qua ("giọng khác giọng mẫu"); nhỏ hơn lúc ghi nhiều (người nói ở xa micro) → bỏ qua ("nói nhỏ hơn giọng mẫu").
-   - Độ chặt: Thấp (ít bỏ nhầm câu của bạn, lọt câu người khác nhiều hơn) · Vừa · Cao (lọc chặt, đôi khi bỏ câu của bạn –
-     nói lại). Bị bỏ nhầm nhiều câu của mình: chọn Thấp hoặc ghi lại giọng mẫu.
-   - Giới hạn: câu lệnh chỉ dài khoảng 1 giây nên so giọng là LỌC BỚT, không chắc chắn tuyệt đối. Thử trên giọng đọc tiếng
-     Việt thật: mức Vừa nhận khoảng 8/10 câu của đúng người, vẫn lọt khoảng 1/4 câu của người khác nếu người đó nói to sát
-     micro; người ngồi xa micro bị loại nhờ độ to. Dùng tai nghe có micro sát miệng thì lọc tốt nhất. Ra lệnh từ điện
-     thoại không so giọng (bàn phím điện thoại chỉ gửi chữ).
-   CÂU LỆNH
-   - Đọc đúng tên lệnh như trên menu, thanh nút (Tạo thửa, Vẽ nhãn, Tìm và sửa lỗi, Vẽ khung bản đồ địa chính, Đánh số thửa
-     tự động…) hoặc tên ngắn: bảng thuộc tính · kết nối · thiết lập · chọn thửa · trích lục · trích đo · phiếu đo đạc ·
-     giấy chứng nhận · bản vẽ tách thửa · hồ sơ thửa · ảnh vệ tinh · nền màu · đơn vị hành chính · cập nhật phiên bản.
-   - Kèm số thửa: "trích lục thửa 291", "phiếu đo đạc thửa bốn mươi lăm", "giấy chứng nhận thửa mười lăm" – công cụ chọn
-     thửa đó trên tờ đang mở (tô sáng, phóng tới) rồi chạy lệnh; "thửa 120" hoặc "phóng tới thửa 120": chỉ chọn thửa.
-     Số đọc kiểu "hai trăm chín mươi mốt", "hai chín mốt" (từng chữ số) đều được; "hai trăm mốt" là 210.
-   - Xem bản đồ: phóng to · thu nhỏ · xem toàn tờ · dời sang trái · dời sang phải · dời lên · dời xuống.
-   - Các câu đệm "cho tôi…", "…nhé" được bỏ qua. Lệnh mở hộp thoại thì làm tiếp trên hộp thoại như khi bấm chuột.
-   ĐIỆN THOẠI (cùng mạng LAN với máy tính, hoặc ở xa qua Tailscale như khi dùng DieukhienPC)
-   - Hộp Giọng nói → tích "Cho điện thoại ra lệnh". Lần đầu Windows hỏi tường lửa cho BTBGiongNoi: tích cả Private và
-     Public rồi Allow access (như DieukhienPC).
-   - Trên điện thoại mở địa chỉ hiện trong hộp (dạng http://192.168.x.x:8766; ở xa: địa chỉ 100.x của Tailscale), nhập mã
-     ghép 6 số một lần – điện thoại được nhớ 1 năm. Chạm micro trên bàn phím điện thoại, đọc lệnh: ô "Nói xong tự gửi"
-     đang tích thì ngừng nói 2 giây là lệnh được gửi; bỏ tích thì bấm "Gửi lệnh" (điện thoại nhớ lựa chọn). Kết quả và nút
-     gợi ý hiện ngay trên điện thoại; nút nhanh Phóng to · Thu nhỏ · Toàn tờ. Cách này không cần gói tiếng Việt
-     (bàn phím điện thoại tự đổi giọng nói thành chữ), dùng được cả trên Windows 32 bit.
-   - An toàn: trang chỉ nhận máy trong mạng riêng (LAN, Tailscale); phải ghép bằng mã; nhập sai 5 lần thì khoá 5 phút.
-     "Đổi mã" (máy đã ghép vẫn dùng được), "Huỷ ghép tất cả" (mọi điện thoại phải nhập mã lại). Bỏ tích là tắt trang.
-   - Dùng DieukhienPC: điều khiển chuột chạm vào ô gõ lệnh trong khung "Ra lệnh bằng giọng nói", đọc bằng micro của bàn phím
-     điện thoại rồi Enter.
-   GIẤY PHÉP: gói tiếng Việt gồm Vosk và mô hình tiếng Việt nhỏ của Alpha Cephei (giấy phép Apache 2.0), kèm thư viện chạy
-   của trình biên dịch GCC (GPL 3 kèm ngoại lệ thư viện chạy, cho phép dùng cùng phần mềm khác); gói giọng mẫu gồm mô hình
-   người nói vosk-model-spk-0.4 của Alpha Cephei / Kaldi (Apache 2.0) – toàn văn trong tệp GIAY-PHEP.txt của mỗi gói. Các
-   gói chỉ nằm ở máy người dùng, không trộn vào mã công cụ.
 
 7. TỆP THUỘC TÍNH .GTP – KẾT NỐI TRỰC TIẾP, LƯU THẲNG
    - Mở bản đồ DC208.dgn: hiện bảng kết nối, chọn sẵn DC208.gtp nếu có cùng thư mục (mục 2b); số tờ lấy

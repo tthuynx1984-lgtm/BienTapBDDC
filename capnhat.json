@@ -1,14 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09",
+  "phienban": "2026.12.09.2",
   "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.exe",
-  "kichthuoc": 2310549,
-  "sha256": "de657dc3321b722214ddc7e19dd690d060f036837d3feebe75077dda7b8fde8e",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.2.exe",
+  "kichthuoc": 2276992,
+  "sha256": "cd47ead06b4297dc04a7f892014a6a4faad2f5024244af99d20513a931d7e48f",
   "thaydoi": [
-    "Vẽ nhãn: bề rộng chữ đo theo phông đang dùng (Arial, Times New Roman, .Vn…) – nhãn phông Arial không còn chữ loại đất đè lên chữ diện tích; gạch ngang dài đúng bằng chữ diện tích.",
-    "Hồ sơ theo mẫu: nút Xoá cạnh Trang mẫu / Sơ đồ thửa xoá hết mọi phần tử trên các level đó, kể cả phần tử chép lại (có phần tử không do công cụ vẽ thì hỏi lại kèm số phần tử).",
-    "Lập hồ sơ: bản đồ có phần tử trên level làm hồ sơ thì cảnh báo trước để chuyển sang level khác rồi mới lập.",
-    "Giữ các điểm mới của bản 2026.12.08.6: nghe liên tục – nói là làm, giọng mẫu, báo rõ khi máy chưa có micro."
+    "Bỏ chức năng ra lệnh bằng giọng nói (nút micro, Hệ thống → Giọng nói…, phím F9, điện thoại ra lệnh) vì phức tạp, dễ nhầm lẫn – mọi lệnh dùng qua menu, thanh nút như trước.",
+    "Cập nhật tự xoá trình nghe giọng nói, gói tiếng Việt, gói giọng mẫu đã tải (khoảng 60 MB) và giọng mẫu đã ghi trên máy.",
+    "Giữ các điểm mới của bản 2026.12.09: nhãn thửa phông Arial không còn đè chữ, gạch ngang bằng chữ diện tích; nút Xoá hồ sơ xoá hết theo level, cảnh báo trùng level khi lập hồ sơ."
   ]
 }
