@@ -1,8 +1,32 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.5) – Thư mục trích đo đổi tên TrichDo
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.6) – Trích đo lấy thông tin thửa đất, người sử dụng đất theo mẫu; chọn thửa rồi Lập hồ sơ
+   - Mẫu trích đo (Kết xuất → Trích đo): thông tin thửa đất, người sử dụng đất lấy theo đúng chỗ ghi của tệp mẫu và tệp thông
+     số (.ini), số liệu từ tệp thuộc tính (.gtp):
+     + Tên trường như mẫu của phần mềm cũ: ChuSuDung (viết hoa chữ đầu – như chuSuDung) → tên người sử dụng đất;
+       TENXA_InHoa → tên xã in hoa; "TỶ LỆ 1:tyLe" → tỷ lệ sơ đồ (không còn 1:1:500); thước tỷ lệ ttl_1, ttl_2, 0, ttl_4…
+       ttl_7 → số mét theo tỷ lệ sơ đồ và vạch thước của mẫu, ttl_ghichu → "1 cm trên bản đồ bằng … m trên thực địa"
+       (mẫu trichDoThuaDat – Thông tư 23).
+     + Dòng chấm của mẫu (không có tên trường) tự điền: "Người sử dụng đất:……" (tên người sử dụng đất), "CCCD(CMND) số:……"
+       (số giấy tờ), "Địa chỉ thửa đất:……" (kèm xã, tỉnh khi tệp thông số ghi [HoSoThuaDat] ThemXHT=True) – mỗi khối thông
+       tin một thửa theo thứ tự thửa đã chạm (mẫu TrichDoCapXa-2025); "THÔN……" – thôn, xóm, tổ dân phố ghi trong địa chỉ
+       thửa đất; "Thửa đất số …… tờ bản đồ số ……được đo đạc chỉnh lý tách thành các thửa đất số:" – thửa gốc theo thửa cũ ghi
+       trong tệp thuộc tính; "THUỘC MẢNH" không có trường số tờ đi kèm thì ghi số tờ bản đồ.
+     + Không có thông tin (thửa chưa có chủ, địa chỉ không ghi thôn – tên xứ đồng, thửa không có thửa cũ) thì giữ dòng chấm
+       để ghi tay. Số mảnh trích đo, "TĐ …-2025", "PHỤC VỤ……", ngày tháng ghi tay như trước.
+     + Mẫu TrichDo-2025 không có chỗ ghi người sử dụng đất: muốn có thì thêm vào tệp mẫu, trên level hsktNoiDung, chữ
+       chuSuDung (hoặc dòng "Người sử dụng đất:……") tại chỗ cần ghi. Phiếu đo đạc chỉnh lý, trích lục, bản vẽ tách thửa / hợp
+       thửa, Giấy chứng nhận không đổi.
+   - Sửa lỗi báo 09/12/2026: mẫu ghi được nhiều thửa (mẫu trích đo có soThua1…13, mẫu tách thửa, hợp thửa): bấm Chọn thửa,
+     chạm thửa rồi bấm Lập hồ sơ thì báo "Chưa chọn thửa" – bản trước chỉ ghi nhận các thửa đã chạm khi bấm chuột phải.
+     Nay mỗi lần chạm được ghi nhận ngay: bảng hiện thửa đang chọn (một thửa: số thửa, tờ, diện tích; nhiều thửa: "2 thửa:
+     355, 356 · thửa chính 355"), chạm xong bấm Lập hồ sơ là lập, không cần chuột phải. Chạm thêm thửa để lập hồ sơ chung
+     nhiều thửa (thửa đầu là thửa chính), chạm lại thửa đã chọn để bỏ; chuột phải vẫn dùng để xong chọn như trước.
+   - Giữ các điểm mới của bản 2026.12.09.5 (mục dưới): thư mục trích đo HoSo\TrichDo.
+
+0--------------------------------------------------------------. BẢN 2026.12.09.5 – Thư mục trích đo đổi tên TrichDo
    - Hồ sơ trích đo lưu vào thư mục HoSo\TrichDo (bản 2026.12.09.3, .4: HoSo\TDBD). Các thư mục theo loại trong thư mục
      HoSo: KQDD – phiếu đo đạc chỉnh lý; TLBD – trích lục; TrichDo – trích đo; TachHop – bản vẽ tách thửa, hợp thửa;
      SoDo-GCN – sơ đồ in Giấy chứng nhận.
@@ -306,8 +330,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Kết xuất → Bản vẽ tách thửa, hợp thửa đất (mẫu DGN)… và Giấy chứng nhận (mẫu DGN)…: mở bảng Hồ sơ thửa đất theo mẫu
      như Phiếu đo đạc / Trích lục / Trích đo, nhớ riêng mẫu của từng loại (chọn mẫu trong thư mục HoSoThuaDat-NghiDinh101:
      trichDoTachThua…, trichDoHopThua…, GiayChungNhan…).
-     Bản vẽ tách thửa, hợp thửa: Chọn thửa → chạm lần lượt các thửa (tách: các thửa sau tách; hợp: các thửa cần hợp),
-     chuột phải để xong → Lập hồ sơ. Mẫu có hai khung sơ đồ: khung Level 24 vẽ các thửa đang chọn, khung Level 25 vẽ thửa
+     Bản vẽ tách thửa, hợp thửa: Chọn thửa → chạm lần lượt các thửa (tách: các thửa sau tách; hợp: các thửa cần hợp)
+     → Lập hồ sơ. Mẫu có hai khung sơ đồ: khung Level 24 vẽ các thửa đang chọn, khung Level 25 vẽ thửa
      tổng – tách: thửa gốc trước khi tách (số thửa gốc theo thửa cũ ghi trong tệp thuộc tính, hoặc số tạm 702-1, 702-2…);
      hợp: thửa sau hợp, nhãn 330+331, ranh chung cũ vẽ nét đứt. Số hiệu đỉnh đánh vòng ranh ngoài trước, sơ đồ sau tách /
      sau hợp có dấu phẩy (1', 2'…), đỉnh chung chỉ ghi một số. Bảng 3.3 điền đoạn "1' - 2'" và chiều dài cạnh của sơ đồ
@@ -386,7 +410,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Bỏ 9 nút: Nội dung sơ đồ…, Đọc nhãn thửa…, Trường thông tin… (theo tệp thông số .ini của mẫu đã chọn ở trên); Hồ sơ
      tách thửa (theo mẫu – xem dưới); Sơ đồ vị trí, Bổ sung đỉnh, Cập nhật theo bản đồ, Danh sách hồ sơ…, Bản đồ đối chiếu….
    - Hồ sơ tách thửa theo mẫu: mẫu ghi được nhiều thửa (có trường soThua2, dienTich2… như mẫu trích đo) thì Chọn thửa cho
-     chạm lần lượt các thửa (thửa đầu là thửa chính, chạm lại để bỏ), chuột phải để xong, rồi bấm Lập hồ sơ – một hồ sơ chung
+     chạm lần lượt các thửa (thửa đầu là thửa chính, chạm lại để bỏ) rồi bấm Lập hồ sơ – một hồ sơ chung
      như nút Hồ sơ tách thửa trước đây. Mẫu một thửa (phiếu đo đạc chỉnh lý, trích lục) chọn thửa như cũ.
    - Bảng hẹp nhất có thể: mở ra rộng vừa đúng hàng cần rộng nhất (không cắt chữ, cắt ô), cao vừa nội dung, không cuộn trên
      màn hình 1366×768. Nhãn ngắn: Mẫu hồ sơ, Thông số, Tệp nền, Thư mục ILIS, Tỷ lệ, Trang mẫu, Sơ đồ thửa, Lưu ra tệp
@@ -1473,6 +1497,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      tenXa, tyLe, soThua1…/dienTich1…/mdsd1… (các thửa của hồ sơ tách thửa)… – tên trường đứng một mình hoặc nằm trong câu
      ("tenXa, ngày ..... tháng ..... năm ......"). Bảng toạ độ: mỗi dòng ghi tt (số hiệu đỉnh), tamy (X – toạ độ Bắc), tamx
      (Y – toạ độ Đông), chữ cd giữa hai dòng là chiều dài cạnh (có thể thêm đuôi kq: ttkq, tamykq…).
+     Mẫu trích đo còn nhận: tên trường viết hoa chữ đầu (ChuSuDung), đuôi _InHoa (TENXA_InHoa – in hoa), "1:tyLe", thước
+     tỷ lệ ttl_1…ttl_7, ttl_ghichu; dòng chấm "Người sử dụng đất:……", "CCCD(CMND) số:……", "Địa chỉ thửa đất:……", "THÔN……",
+     "Thửa đất số …… tờ bản đồ số ……" tự điền theo tệp thuộc tính (mục 0, bản 2026.12.09.6).
    - LẬP HỒ SƠ THỬA ĐẤT: dòng đầu nhóm ghi thửa đang chọn (số thửa, tờ, diện tích, loại đất; nhiều thửa: các số thửa và
      thửa chính).
      Tỷ lệ (tỷ lệ sơ đồ, một ô): Vừa khung sơ đồ (thửa chiếm khoảng 2/3 khung sơ đồ) · Tỷ lệ chuẩn gần nhất (100, 200, 250,
@@ -1483,9 +1510,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      đường quy hoạch (level [QuyHoach] của tệp thông số) cắt trong khung sơ đồ – dùng cho lập hồ sơ một thửa, nhiều thửa
      (tách thửa) và Xuất kết quả.
      Bấm Chọn thửa rồi chạm thửa. Mẫu ghi được nhiều thửa (có trường soThua2, dienTich2… như mẫu trích đo – hồ sơ tách
-     thửa): Chọn thửa cho chạm lần lượt các thửa (thửa đầu là thửa chính, chạm lại để bỏ), chuột phải để xong – hồ sơ
-     chung cho các thửa: sơ đồ có mọi thửa, bảng toạ độ từng thửa nối tiếp, các trường soThua1…, dienTich1…, mdsd1… theo
-     thứ tự chạm (chạm một thửa rồi chuột phải: hồ sơ một thửa).
+     thửa): Chọn thửa cho chạm lần lượt các thửa (thửa đầu là thửa chính, chạm lại để bỏ), mỗi lần chạm được ghi nhận
+     ngay – chạm xong bấm Lập hồ sơ (không cần chuột phải; chuột phải: xong chọn). Hồ sơ chung cho các thửa: sơ đồ có mọi
+     thửa, bảng toạ độ từng thửa nối tiếp, các trường soThua1…, dienTich1…, mdsd1… theo thứ tự chạm (chạm một thửa: hồ
+     sơ một thửa).
      Bấm Lập hồ sơ: các lớp hồ sơ (ô Trang mẫu, Sơ đồ thửa) tự hiện, cả trang mẫu
      (chữ mẫu, bảng, khung) hiện ở đúng tỷ lệ sơ đồ và đi theo con trỏ, tâm khung sơ đồ thửa đất (Level 24) nằm tại con
      trỏ, bản đồ vẫn hiện bên dưới – di chuyển cho khung sơ đồ ôm thửa rồi bấm chuột trái: công cụ mới lấy nội dung thửa,

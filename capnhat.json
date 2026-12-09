@@ -1,12 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09.5",
+  "phienban": "2026.12.09.6",
   "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.5.exe",
-  "kichthuoc": 2283676,
-  "sha256": "82aafad2dff45b86045e9a91f9ee6c18cb7d069867e8664de2a7415c912b1d05",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.6.exe",
+  "kichthuoc": 2288063,
+  "sha256": "7129759ec19d78265d713e7f5618772d751974e1607ff2878f1e0b1facc9b66d",
   "thaydoi": [
-    "Hồ sơ trích đo lưu vào thư mục HoSo\\TrichDo (thay HoSo\\TDBD); thư mục TDBD đã có tự đổi tên thành TrichDo khi lưu, các tệp đã lưu giữ nguyên.",
-    "Giữ các điểm mới của bản 2026.12.09.4: nút Lưu hồ sơ trong nhóm Lập hồ sơ thửa đất (tìm sẵn thư mục của loại, bấm Lưu là lưu và hộp tự đóng); phiếu đo đạc mục 7 ghi ký hiệu loại đất kèm diện tích (ONT: 400.0 m²; CLN: 921.9 m²); sơ đồ trích đo vẽ như trích lục."
+    "Trích đo: thông tin thửa đất, người sử dụng đất lấy theo đúng chỗ ghi của tệp mẫu và tệp thông số – tên trường ChuSuDung, TENXA_InHoa, TỶ LỆ 1:tyLe, thước tỷ lệ ttl_…; dòng chấm \"Người sử dụng đất:…\", \"CCCD(CMND) số:…\", \"Địa chỉ thửa đất:…\", \"THÔN…\", \"Thửa đất số … tờ bản đồ số …\" tự điền theo tệp thuộc tính (không có thông tin thì giữ dòng chấm).",
+    "Mẫu ghi được nhiều thửa (trích đo, tách thửa, hợp thửa): bấm Chọn thửa, chạm thửa rồi bấm Lập hồ sơ là lập – mỗi lần chạm được ghi nhận ngay, không cần bấm chuột phải (bản trước báo \"Chưa chọn thửa\").",
+    "Giữ các điểm mới của bản 2026.12.09.5: hồ sơ trích đo lưu vào thư mục HoSo\\TrichDo (thư mục TDBD đã có tự đổi tên, giữ tệp)."
   ]
 }
