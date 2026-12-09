@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.4) – Nút Lưu hồ sơ, phiếu ghi ký hiệu loại đất, sơ đồ trích đo như trích lục
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.5) – Thư mục trích đo đổi tên TrichDo
+   - Hồ sơ trích đo lưu vào thư mục HoSo\TrichDo (bản 2026.12.09.3, .4: HoSo\TDBD). Các thư mục theo loại trong thư mục
+     HoSo: KQDD – phiếu đo đạc chỉnh lý; TLBD – trích lục; TrichDo – trích đo; TachHop – bản vẽ tách thửa, hợp thửa;
+     SoDo-GCN – sơ đồ in Giấy chứng nhận.
+   - Thư mục HoSo\TDBD đã tạo bằng bản trước: lần lưu hồ sơ trích đo đầu tiên tự đổi tên thư mục thành TrichDo, các tệp đã
+     lưu trong đó giữ nguyên (hộp Lưu hồ sơ báo trước; dòng trạng thái báo "đã đổi tên thư mục TDBD thành TrichDo"). Đã có
+     sẵn cả TDBD và TrichDo thì dùng TrichDo, thư mục TDBD để nguyên.
+   - Giữ các điểm mới của bản 2026.12.09.4 (mục dưới): nút Lưu hồ sơ, phiếu ghi ký hiệu loại đất, sơ đồ trích đo như trích lục.
+
+0-------------------------------------------------------------. BẢN 2026.12.09.4 – Nút Lưu hồ sơ, phiếu ghi ký hiệu loại đất, sơ đồ trích đo như trích lục
    - Nút Lưu ra tệp DGN chuyển lên nhóm Lập hồ sơ thửa đất, đổi tên Lưu hồ sơ (cạnh Chọn thửa, Lập hồ sơ).
    - Bấm Lưu hồ sơ: hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ trong thư mục HoSo (KQDD, TLBD, TDBD, TachHop, SoDo-GCN –
      chưa có thì tạo lần đầu khi lưu), tên tệp <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được (Ctrl+C), nút Mở
@@ -1446,8 +1455,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      riêng (để trống: dùng bản sao trống của chính bản đồ đang mở – cùng đơn vị, cùng level). Thư mục lưu: thư mục mẹ HoSo
      (để trống: thư mục HoSo cạnh tệp bản đồ đang mở; cùng thiết lập Hệ thống → Thiết lập → 5. Hồ sơ → Thư mục lưu hồ sơ) –
      hồ sơ xuất ra tệp tự lưu vào thư mục con theo loại: SoDo-GCN (sơ đồ in Giấy chứng nhận, sơ đồ ILIS), KQDD (phiếu đo đạc
-     chỉnh lý), TLBD (trích lục), TDBD (trích đo), TachHop (bản vẽ tách thửa, hợp thửa), mẫu khác theo tên tệp mẫu; thư mục
-     chưa có thì tự tạo lần đầu. Ô đường dẫn hẹp hiện phần
+     chỉnh lý), TLBD (trích lục), TrichDo (trích đo), TachHop (bản vẽ tách thửa, hợp thửa), mẫu khác theo tên tệp mẫu; thư
+     mục chưa có thì tự tạo lần đầu (thư mục TDBD của bản trước tự đổi tên thành TrichDo, giữ các tệp). Ô đường dẫn hẹp hiện phần
      cuối (tên tệp), rê chuột lên ô để xem đủ đường dẫn. Mở bằng Kết xuất → Phiếu đo đạc / Trích lục / Trích đo / Bản vẽ
      tách thửa, hợp thửa / Giấy chứng nhận (mẫu DGN) thì bảng nhớ riêng mẫu, thông số đã chọn cho từng loại.
      Nội dung sơ đồ và cách đọc thông tin từ nhãn ghi trong tệp thông số: mục [SoDoHinhThe] – VeCanhThua, VeRauThua,

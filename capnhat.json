@@ -1,15 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09.4",
+  "phienban": "2026.12.09.5",
   "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.4.exe",
-  "kichthuoc": 2283292,
-  "sha256": "0fca1ea8e364cb2c1f3246fab196d5bdb269fc999d80a7c7ab77855098b881e6",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.5.exe",
+  "kichthuoc": 2283676,
+  "sha256": "82aafad2dff45b86045e9a91f9ee6c18cb7d069867e8664de2a7415c912b1d05",
   "thaydoi": [
-    "Nút Lưu ra tệp DGN chuyển lên nhóm Lập hồ sơ thửa đất, đổi tên Lưu hồ sơ (cạnh Chọn thửa, Lập hồ sơ).",
-    "Bấm Lưu hồ sơ: hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (HoSo\\KQDD, TLBD…), tên <tờ>-<thửa>.dgn, đường dẫn thư mục chép được, nút Mở thư mục – bấm Lưu là lưu và hộp tự đóng.",
-    "Phiếu đo đạc chỉnh lý, mục 7: loại đất ghi ký hiệu kèm diện tích từng loại (ví dụ ONT: 400.0 m²; CLN: 921.9 m²) – không tràn khung, không co chữ.",
-    "Trích đo: sơ đồ thửa đất vẽ như trích lục – chỉ thửa lập hồ sơ với râu thửa, mốc, số hiệu đỉnh, chiều dài cạnh, số thửa liền kề, nhãn thửa.",
-    "Giữ các điểm mới của bản 2026.12.09.3: chữ \"Đỉnh\", \"Chiều dài\" của sơ đồ ILIS hiện đúng; hồ sơ lưu theo thư mục loại SoDo-GCN, KQDD, TLBD, TDBD, TachHop."
+    "Hồ sơ trích đo lưu vào thư mục HoSo\\TrichDo (thay HoSo\\TDBD); thư mục TDBD đã có tự đổi tên thành TrichDo khi lưu, các tệp đã lưu giữ nguyên.",
+    "Giữ các điểm mới của bản 2026.12.09.4: nút Lưu hồ sơ trong nhóm Lập hồ sơ thửa đất (tìm sẵn thư mục của loại, bấm Lưu là lưu và hộp tự đóng); phiếu đo đạc mục 7 ghi ký hiệu loại đất kèm diện tích (ONT: 400.0 m²; CLN: 921.9 m²); sơ đồ trích đo vẽ như trích lục."
   ]
 }
