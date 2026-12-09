@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 08/12/2026 (2026.12.08.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.08.6) – Nghe liên tục: nói là làm, chỉ làm theo giọng của bạn
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09) – Sửa lỗi báo 09/12/2026: nhãn thửa phông Arial, xoá hồ sơ theo level
+   - Vẽ nhãn: bề rộng chữ đo theo phông đang dùng của chương trình bản vẽ (Arial, Times New Roman, phông .Vn…) – nhãn
+     phông Arial không còn chữ loại đất đè lên chữ diện tích; gạch ngang dài đúng bằng chữ diện tích.
+   - Hồ sơ theo mẫu: nút Xoá cạnh ô Trang mẫu / Sơ đồ thửa xoá hết mọi phần tử trên các level đó, kể cả phần tử chép lại
+     (không chỉ phần tử công cụ vẽ). Có phần tử không do công cụ vẽ thì công cụ hỏi lại kèm số phần tử trước khi xoá.
+   - Lập hồ sơ: bản đồ có phần tử trên level làm hồ sơ thì công cụ cảnh báo trước – chuyển các phần tử đó sang level khác
+     rồi lập lại (nếu đó là bản chép của hồ sơ lập trước thì chọn Yes để lập tiếp).
+   - Giữ các điểm mới của bản 2026.12.08.6 (mục dưới): nghe liên tục – nói là làm, giọng mẫu, báo rõ khi máy chưa có micro.
+
+0---------------------------------------------------------. BẢN 2026.12.08.6 – Nghe liên tục: nói là làm, chỉ làm theo giọng của bạn
    - Nghe liên tục (mặc định): bấm nút micro trên thanh nút (hoặc phím F9) MỘT lần để bật – từ đó nói lệnh nào công cụ
      làm ngay lệnh đó, không phải bấm lại. Nói "dừng nghe" hoặc bấm nút lần nữa để tắt; lần sau mở, nếu lần trước đang bật
      thì tự bật lại. Chỉ làm khi đang dùng cửa sổ bản vẽ / công cụ và không có hộp thoại đang chờ; câu chưa rõ thì bỏ qua.
@@ -1259,7 +1268,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      - Nhãn chuẩn (bố cục như ô nhãn N_THUA của phần mềm địa chính): số thửa trên gạch ngang (lớp 13), loại
        đất bên trái ngang giữa gạch (lớp 2), diện tích dưới gạch (lớp 4). Gạch nằm đúng giữa: đáy số thửa cao
        hơn gạch 2/9 cao chữ, đỉnh diện tích thấp hơn gạch 2/9 cao chữ; số thửa và diện tích canh giữa theo gạch;
-       gạch dài bằng chữ diện tích (diện tích dài thì gạch bằng 4/5 chữ); loại đất sát bên trái khối chữ. Mỗi chữ
+       gạch dài đúng bằng chữ diện tích; loại đất sát bên trái khối chữ (bề rộng chữ đo theo phông đang dùng). Mỗi chữ
        mang canh lề như nhãn chuẩn (số thửa giữa – dưới, diện tích giữa – trên, loại đất phải – giữa) nên sửa
        chữ trong bản vẽ vẫn giữ đúng chỗ. Nhãn đặt ở chỗ rộng nhất trong thửa; thửa hẹp thì xoay theo cạnh dài
        và thu nhỏ chữ; quá chật thì chỉ ghi số thửa.
@@ -1444,8 +1453,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      (chữ mẫu, bảng, khung) hiện ở đúng tỷ lệ sơ đồ và đi theo con trỏ, tâm khung sơ đồ thửa đất (Level 24) nằm tại con
      trỏ, bản đồ vẫn hiện bên dưới – di chuyển cho khung sơ đồ ôm thửa rồi bấm chuột trái: công cụ mới lấy nội dung thửa,
      điền mẫu, vẽ sơ đồ, xong tự ẩn bản đồ (chỉ còn hồ sơ). Chuột phải: đặt khung sơ đồ giữa thửa. Lần đầu dùng một mẫu
-     trong phiên làm việc công cụ chuẩn bị trang xem trước vài giây. Lần lập đầu trên mỗi bản đồ, nếu các level hồ sơ
-     đã có phần tử khác thì công cụ báo trước. Cả tờ hồ sơ được phóng theo tỷ lệ sơ đồ (in vùng khung trang ở tỷ lệ 1:N
+     trong phiên làm việc công cụ chuẩn bị trang xem trước vài giây. Bản đồ có phần tử trên level hồ sơ (không do công cụ
+     vẽ) thì công cụ cảnh báo trước khi lập – chuyển các phần tử đó sang level khác rồi lập lại (bản chép của hồ sơ lập
+     trước thì cứ lập tiếp). Cả tờ hồ sơ được phóng theo tỷ lệ sơ đồ (in vùng khung trang ở tỷ lệ 1:N
      là đúng khổ giấy của mẫu), sơ đồ thửa vẽ đúng toạ độ thật: cạnh thửa trên level CanhThua (37); râu, mốc đỉnh (chấm
      tròn tô đặc), số hiệu đỉnh, nhãn thửa, số thửa liền kề trên level RauThua (38) khi tệp thông số có [Levels]
      ChuyenLevel=True (phiếu đo đạc chỉnh lý, trích lục) hoặc không ghi ChuyenLevel (trích đo 2025) – không vẽ lên level
@@ -1466,8 +1476,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
      Ô Trang mẫu / Sơ đồ thửa (các level của trang mẫu và của sơ đồ thửa, mặc định theo tệp thông số, ví dụ 24,56,60,61,62
      và 37,38,30) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút
-     Xoá xoá luôn (không hỏi lại) phần tử mẫu / phần tử sơ đồ của các hồ sơ công cụ đã lập trên bản đồ (công cụ ghi sổ từng
-     phần tử đã vẽ, không đụng phần tử khác trên các level đó); hai ô tích chọn nhóm phần tử khi Lưu ra tệp DGN.
+     Xoá xoá hết mọi phần tử trên các level của ô đó – phần tử công cụ vẽ và cả phần tử chép lại, ô (cell) có mọi thành
+     phần trên các level đó; phần tử bản đồ ở level khác không bị đụng tới. Chỉ có phần tử công cụ vẽ thì xoá luôn, có phần
+     tử khác thì hỏi lại kèm số phần tử. Hai ô tích chọn nhóm phần tử khi Lưu ra tệp DGN.
      Thêm đối tượng (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn các đối tượng cần đưa vào sơ đồ (ranh
      cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn của chương trình bản vẽ rồi bấm: đối
      tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu đường), phần vượt khung cắt theo

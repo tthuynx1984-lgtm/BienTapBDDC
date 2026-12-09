@@ -1,15 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.08.6",
-  "ngay": "08/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.08.6.exe",
-  "kichthuoc": 2308272,
-  "sha256": "f5496e244c8bb72273943fb28074fc004bd69c9d71dfaf84fc5caee28f917771",
+  "phienban": "2026.12.09",
+  "ngay": "09/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.exe",
+  "kichthuoc": 2310549,
+  "sha256": "de657dc3321b722214ddc7e19dd690d060f036837d3feebe75077dda7b8fde8e",
   "thaydoi": [
-    "Nghe liên tục – nói là làm: bấm nút micro (hoặc F9) một lần để bật, từ đó nói lệnh nào công cụ làm ngay lệnh đó; nói \"dừng nghe\" hoặc bấm lại để tắt. Chỉ làm khi đang dùng cửa sổ bản vẽ, câu chưa rõ thì bỏ qua.",
-    "Giọng mẫu: Hệ thống → Giọng nói… → Ghi giọng mẫu (đọc 8 câu một lần) – khi nghe liên tục chỉ làm theo giọng của bạn, bỏ qua giọng người khác và người nói ở xa micro. Chỉ lưu con số đặc trưng giọng, không lưu âm thanh.",
-    "Báo rõ khi máy chưa có micro (Windows không thấy thiết bị thu âm): cắm tai nghe có micro, micro USB hoặc webcam có micro, hoặc ra lệnh từ điện thoại.",
-    "Điện thoại: thêm ô \"Nói xong tự gửi\" – ngừng nói 2 giây là lệnh được gửi, không cần bấm Gửi lệnh.",
-    "Giữ các điểm mới của bản 2026.12.08.5: ra lệnh bằng giọng nói qua micro máy tính hoặc điện thoại."
+    "Vẽ nhãn: bề rộng chữ đo theo phông đang dùng (Arial, Times New Roman, .Vn…) – nhãn phông Arial không còn chữ loại đất đè lên chữ diện tích; gạch ngang dài đúng bằng chữ diện tích.",
+    "Hồ sơ theo mẫu: nút Xoá cạnh Trang mẫu / Sơ đồ thửa xoá hết mọi phần tử trên các level đó, kể cả phần tử chép lại (có phần tử không do công cụ vẽ thì hỏi lại kèm số phần tử).",
+    "Lập hồ sơ: bản đồ có phần tử trên level làm hồ sơ thì cảnh báo trước để chuyển sang level khác rồi mới lập.",
+    "Giữ các điểm mới của bản 2026.12.08.6: nghe liên tục – nói là làm, giọng mẫu, báo rõ khi máy chưa có micro."
   ]
 }
