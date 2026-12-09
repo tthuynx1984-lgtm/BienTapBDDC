@@ -1,8 +1,30 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.9) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.8) – Chọn nhanh mẫu trích đo Nghị định 49 bằng nút "…" của ô Mẫu hồ sơ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.9) – Thửa đã chọn giữ tô sáng ranh tới khi lập hồ sơ xong; nền màu loại đất có viền đen từng thửa
+   - CHỌN THỬA TRÊN BẢN ĐỒ: thửa vừa chọn được tô sáng ranh và GIỮ tô sáng (bản trước tự tắt sau 1,5 giây) tới khi hồ sơ
+     thửa đất lập xong thì tự tắt:
+     + Bảng Hồ sơ thửa đất theo mẫu (Kết xuất → Phiếu đo đạc / Trích lục / Trích đo / Bản vẽ tách thửa, hợp thửa / Giấy
+       chứng nhận – mẫu DGN): chọn thửa (một hoặc nhiều thửa) → các thửa sáng; bấm Lập hồ sơ → sáng suốt lúc đặt trang
+       (cả thửa chọn từ lệnh khác); vẽ xong hồ sơ thì tắt. Xuất kết quả (hồ sơ ngay tại thửa, ra tệp, sơ đồ ILIS) xong
+       cũng tắt. Huỷ đặt trang thì các thửa vẫn sáng (còn đang chọn); đóng bảng khi chưa lập thì tắt.
+     + Mẫu cũ (PDF, bộ mẫu chạy ngầm), lập hồ sơ cho nhiều thửa: tắt khi bộ mẫu trả tệp hồ sơ.
+     + Lệnh chọn thửa khác giữ tô sáng tới khi việc của lệnh xong rồi tự tắt: vẽ / xoá nhãn thửa chọn, gán thông tin từ
+       nhãn, vẽ nhãn quy chủ, chia thửa theo diện tích (suốt lúc nhập diện tích, chọn hướng, chọn phía), tách thửa, hợp
+       thửa, xuất toạ độ đỉnh thửa (tới khi xuất xong hoặc đóng hộp), ảnh Google. Hộp Thông tin thửa đất như cũ: tô sáng
+       thửa đang xem, chuột phải hoặc đóng hộp thì tắt.
+   - CHỈ TÔ SÁNG RANH THỬA: không còn tô sáng các chữ nhãn thửa (số thửa, loại đất, diện tích) và không chọn sẵn chữ nhãn
+     trong bản vẽ khi phóng tới thửa (chọn thửa, bảng thuộc tính, hộp Thông tin thửa đất).
+   - NỀN MÀU LOẠI ĐẤT CÓ VIỀN ĐEN TỪNG THỬA: bật nền màu (nút ô thửa nhiều màu, Bản đồ → Nền màu loại đất) thì mỗi thửa
+     có thêm viền đen theo ranh (cả thửa chưa có loại đất và vòng lỗ của thửa bao quanh thửa khác); tắt nền thì viền tắt
+     theo. Viền cũng như nền: chỉ hiện trên màn hình ở lớp Default, không vẽ phần tử nào vào bản đồ (không vào Undo,
+     không in). Viền nằm trên đường ranh của bản đồ – khi bật nền, ranh các thửa thấy màu đen; tắt nền thì ranh trở lại
+     đúng màu, nét của từng level. Nét viền theo nét ranh đậm nhất (1 – 3). Nét tô sáng thửa đang chọn nằm trên viền đen.
+   - Giữ các điểm mới của bản 2026.12.09.8 (mục dưới): nút "…" của ô Mẫu hồ sơ chọn nhanh Mẫu 01/TĐBĐ, Mẫu 02/TĐBĐ; và
+     bản 2026.12.09.7: mẫu trích đo theo Nghị định 49/2026/NĐ-CP.
+
+0-----------------------------------------------------------------. BẢN 2026.12.09.8 – Chọn nhanh mẫu trích đo Nghị định 49 bằng nút "…" của ô Mẫu hồ sơ
    - Kết xuất → Trích đo bản đồ địa chính (mẫu DGN) → ô Mẫu hồ sơ bấm nút "…": hiện thực đơn chọn nhanh
      + Mẫu 01/TĐBĐ – theo thiết kế kỹ thuật, phương án nhiệm vụ (Nghị định 49/2026);
      + Mẫu 02/TĐBĐ – theo nhu cầu của người sử dụng đất (Nghị định 49/2026);
@@ -1561,11 +1583,12 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      chỉ thửa lập hồ sơ – cạnh, mốc, số hiệu đỉnh, râu thửa, số thửa liền kề, nhãn thửa. Vẽ ranh quy hoạch: vẽ thêm
      đường quy hoạch (level [QuyHoach] của tệp thông số) cắt trong khung sơ đồ – dùng cho lập hồ sơ một thửa, nhiều thửa
      (tách thửa) và Xuất kết quả.
-     Bấm Chọn thửa rồi chạm thửa. Mẫu ghi được nhiều thửa (có trường soThua2, dienTich2… như mẫu trích đo – hồ sơ tách
-     thửa): Chọn thửa cho chạm lần lượt các thửa (thửa đầu là thửa chính, chạm lại để bỏ), mỗi lần chạm được ghi nhận
-     ngay – chạm xong bấm Lập hồ sơ (không cần chuột phải; chuột phải: xong chọn). Hồ sơ chung cho các thửa: sơ đồ có mọi
-     thửa, bảng toạ độ từng thửa nối tiếp, các trường soThua1…, dienTich1…, mdsd1… theo thứ tự chạm (chạm một thửa: hồ
-     sơ một thửa).
+     Bấm Chọn thửa rồi chạm thửa. Thửa đã chọn được tô sáng ranh (không tô nhãn), giữ tô sáng tới khi lập hồ sơ xong thì
+     tự tắt (đóng bảng khi chưa lập cũng tắt). Mẫu ghi được nhiều thửa (có trường soThua2, dienTich2… như mẫu trích đo –
+     hồ sơ tách thửa): Chọn thửa cho chạm lần lượt các thửa (thửa đầu là thửa chính, chạm lại để bỏ), mỗi lần chạm được
+     ghi nhận ngay – chạm xong bấm Lập hồ sơ (không cần chuột phải; chuột phải: xong chọn). Hồ sơ chung cho các thửa: sơ
+     đồ có mọi thửa, bảng toạ độ từng thửa nối tiếp, các trường soThua1…, dienTich1…, mdsd1… theo thứ tự chạm (chạm một
+     thửa: hồ sơ một thửa).
      Bấm Lập hồ sơ: các lớp hồ sơ (ô Trang mẫu, Sơ đồ thửa) tự hiện, cả trang mẫu
      (chữ mẫu, bảng, khung) hiện ở đúng tỷ lệ sơ đồ và đi theo con trỏ, tâm khung sơ đồ thửa đất (Level 24) nằm tại con
      trỏ, bản đồ vẫn hiện bên dưới – di chuyển cho khung sơ đồ ôm thửa rồi bấm chuột trái: công cụ mới lấy nội dung thửa,
@@ -1762,8 +1785,11 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - LỚP HIỂN THỊ: nền gán lớp Default (đổi ở Thiết lập → 4 → "Nền màu loại đất – lớp hiển thị"; tên lớp không có
      trong bản vẽ thì dùng Default). Nền chỉ hiển thị, không tạo lớp mới, không vẽ phần tử nào vào bản đồ.
    - KHÔNG ẢNH HƯỞNG BẢN ĐỒ: nền là lớp hiển thị tạm trên khung nhìn, vẽ trước mọi đối tượng và đặt mức ưu tiên
-     hiển thị thấp nhất (-500) – đường ranh thửa (level 10, 23, 31, 32…), nhãn, chữ luôn nằm trên nền, đúng màu, nét,
-     kiểu đường của từng level. Nền không phải phần tử của bản vẽ: không thêm, sửa, xoá phần tử nào trong tệp
+     hiển thị thấp nhất (-500) – đường ranh thửa (level 10, 23, 31, 32…), nhãn, chữ luôn nằm trên vùng tô.
+   - VIỀN ĐEN TỪNG THỬA (từ bản 2026.12.09.9): bật nền thì mỗi thửa có viền đen theo các vòng ranh (cả thửa chưa có
+     loại đất, vòng lỗ), cùng lớp hiển thị với nền, mức ưu tiên hiển thị 400 – nằm trên đường ranh của bản đồ nên khi
+     bật nền ranh các thửa thấy màu đen; tắt nền thì viền tắt theo, ranh trở lại đúng màu, nét, kiểu đường của từng
+     level. Nét viền theo nét ranh đậm nhất của bản đồ (1 – 3); nét tô sáng thửa đang chọn (ưu tiên 500) nằm trên viền. Nền không phải phần tử của bản vẽ: không thêm, sửa, xoá phần tử nào trong tệp
      DGN, không vào Undo, không chọn, không bắt điểm, không tính vào Fit View, không in. Vẽ, sửa, Undo trên bản
      đồ không làm mất hay xê dịch nền. Tự gỡ khi tắt, ngắt kết nối, đóng công cụ, đóng / đổi tệp bản đồ (tệp
      mới tự tạo thửa và tô lại nếu nền còn bật).
@@ -1771,8 +1797,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nhập từ Excel, cập nhật nhãn theo tệp .gtp, tách / hợp thửa, tạo lại thửa… – chỉ thửa thay đổi được tô lại,
      trong chưa tới một giây. Sửa ranh, sửa chữ nhãn trực tiếp bằng lệnh vẽ: bấm Tạo thửa (hoặc tắt, bật lại
      nền) để tô theo hình, nhãn mới.
-   - THỬA CHƯA CÓ LOẠI ĐẤT, KÝ HIỆU LẠ: để trống (không tô); thanh trạng thái ghi số thửa để trống và các ký hiệu
-     chưa có trong bảng màu. Thửa có lỗ (bao quanh thửa khác): chỉ tô phần đất của thửa, không đè thửa bên trong.
+   - THỬA CHƯA CÓ LOẠI ĐẤT, KÝ HIỆU LẠ: để trống (không tô, vẫn có viền đen); thanh trạng thái ghi số thửa để trống và
+     các ký hiệu chưa có trong bảng màu. Thửa có lỗ (bao quanh thửa khác): chỉ tô phần đất của thửa, không đè thửa bên
+     trong.
    - CÙNG ẢNH VỆ TINH NỀN: màu tô trong mờ để vẫn thấy ảnh.
    - BẢNG MÀU LOẠI ĐẤT (Bản đồ → Bảng màu loại đất (chú giải, đổi màu)…): mã, tên loại đất, màu (R, G, B), số
      thửa từng loại trên tờ đang mở – loại có trên tờ chữ đậm; ký hiệu lạ, thửa chưa có loại đất ở cuối danh
@@ -1910,8 +1937,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        • Tệp gốc chỉ đọc, không bị sửa; tệp gộp đã có thì ghi đè (tệp thuộc tính cũ giữ bản .bak). Xong hỏi
          mở bản đồ toàn xã. Trong công cụ, tệp thuộc tính toàn xã có nhiều tờ: bảng thuộc
          tính chọn tờ để xem (nút "Tờ …").
-   - CHỌN QUA LẠI: chọn dòng trong bảng thì thửa sáng lên trên bản đồ (viền màu theo Thiết lập → 4 → "Màu tô
-     sáng thửa đang chọn"); chọn nhãn, chữ hoặc vùng của một thửa trong MicroStation thì bảng tự chuyển tới
+   - CHỌN QUA LẠI: chọn dòng trong bảng thì ranh thửa sáng lên trên bản đồ (viền màu theo Thiết lập → 4 → "Màu tô
+     sáng thửa đang chọn"; không tô sáng, không chọn chữ nhãn); chọn nhãn, chữ hoặc vùng của một thửa trong MicroStation thì bảng tự chuyển tới
      dòng thửa đó. Chạm thửa bằng lệnh của công cụ cũng chọn luôn dòng trong bảng.
    - BẢNG THÔNG TIN THỬA ĐẤT (nút Chọn thửa, nút Thông tin chi tiết của bảng thuộc tính, nhấp đúp dòng, hoặc
      "Sửa thông tin thửa…" sau khi tạo thửa):
