@@ -1,13 +1,17 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09.6",
+  "phienban": "2026.12.09.7",
   "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.6.exe",
-  "kichthuoc": 2288063,
-  "sha256": "7129759ec19d78265d713e7f5618772d751974e1607ff2878f1e0b1facc9b66d",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.7.exe",
+  "kichthuoc": 2328334,
+  "sha256": "99175b31ec79b66506bc8c5423b06bf3ff060d522f98ef77e7943c36192254e2",
   "thaydoi": [
-    "Trích đo: thông tin thửa đất, người sử dụng đất lấy theo đúng chỗ ghi của tệp mẫu và tệp thông số – tên trường ChuSuDung, TENXA_InHoa, TỶ LỆ 1:tyLe, thước tỷ lệ ttl_…; dòng chấm \"Người sử dụng đất:…\", \"CCCD(CMND) số:…\", \"Địa chỉ thửa đất:…\", \"THÔN…\", \"Thửa đất số … tờ bản đồ số …\" tự điền theo tệp thuộc tính (không có thông tin thì giữ dòng chấm).",
-    "Mẫu ghi được nhiều thửa (trích đo, tách thửa, hợp thửa): bấm Chọn thửa, chạm thửa rồi bấm Lập hồ sơ là lập – mỗi lần chạm được ghi nhận ngay, không cần bấm chuột phải (bản trước báo \"Chưa chọn thửa\").",
-    "Giữ các điểm mới của bản 2026.12.09.5: hồ sơ trích đo lưu vào thư mục HoSo\\TrichDo (thư mục TDBD đã có tự đổi tên, giữ tệp)."
+    "Mẫu trích đo theo Nghị định 49/2026/NĐ-CP kèm bộ cài (thư mục cài đặt\\MauHoSo): Mẫu 01/TĐBĐ (theo thiết kế kỹ thuật – dự toán, phương án nhiệm vụ) và Mẫu 02/TĐBĐ (theo nhu cầu người sử dụng đất), khổ A4 ngang, trình bày như mẫu của Nghị định",
+    "Mẫu 01: thêm trong khung người sử dụng đất (tên, CCCD), thông tin thửa đất (số thửa, tờ, diện tích, loại đất, địa chỉ) và bảng toạ độ đỉnh, kích thước cạnh từng thửa – lấy theo tệp thuộc tính",
+    "Mẫu 02: ô thông tin bên phải khung như mẫu – người sử dụng đất, địa chỉ, mỗi thửa một bảng toạ độ đỉnh và kích thước cạnh",
+    "Khung mảnh trích đo theo toạ độ thật: vạch lưới và số toạ độ ở dải khung, toạ độ bốn góc, dấu + tại giao điểm lưới",
+    "Tự điền tên xã, tỉnh - xã, năm (TĐ…-2026), thôn, phiên hiệu mảnh bản đồ, TỈ LỆ 1:1.000, ghi chú tỉ lệ, số thước tỷ lệ",
+    "Hộp chọn tệp mẫu có lối tắt thư mục MauHoSo; mẫu trích đo đang dùng (TrichDo-2025, trichDoThuaDat…) lập như trước",
+    "Giữ các điểm mới của bản 2026.12.09.6: trích đo lấy thông tin thửa đất, người sử dụng đất theo mẫu; chọn thửa rồi Lập hồ sơ"
   ]
 }

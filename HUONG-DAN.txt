@@ -1,8 +1,38 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.6) – Trích đo lấy thông tin thửa đất, người sử dụng đất theo mẫu; chọn thửa rồi Lập hồ sơ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.7) – Mẫu trích đo bản đồ địa chính theo Nghị định 49/2026/NĐ-CP (Mẫu 01/TĐBĐ, 02/TĐBĐ)
+   - Bộ cài kèm hai mẫu trích đo (tệp mẫu .dgn và tệp thông số .ini) trong thư mục cài đặt\MauHoSo – Kết xuất → Trích đo
+     bản đồ địa chính (mẫu DGN) → ô Mẫu bấm chọn tệp: hộp chọn tệp có lối tắt MauHoSo ở cột trái (chưa chọn mẫu thì mở sẵn
+     ở đó). Mẫu khổ A4 ngang, trình bày như mẫu của Nghị định 49/2026/NĐ-CP (bổ sung Phụ lục Nghị định 101/2024/NĐ-CP):
+     + TrichDo-ND49-Mau01: Mẫu số 01/TĐBĐ – trích đo theo thiết kế kỹ thuật - dự toán hoặc phương án nhiệm vụ (phục vụ quản
+       lý nhà nước về đất đai của cấp xã, đăng ký biến động của Văn phòng / Chi nhánh Văn phòng đăng ký đất đai): "XÃ …",
+       "TRÍCH ĐO BẢN ĐỒ ĐỊA CHÍNH: SỐ ……-2026", "HỆ TỌA ĐỘ VN-2000, KHU VỰC …, THÔN …, THUỘC MẢNH …", "Tỉnh … - Xã …",
+       "PHỤC VỤ:……", "TĐ……-2026"; khung mảnh trích đo; ký: Đơn vị đo đạc/Cán bộ đo đạc (*), Đơn vị kiểm tra/Cán bộ kiểm tra,
+       Xác nhận đo vẽ đúng hiện trạng (**); TỈ LỆ, thước tỷ lệ; ghi chú (*), (**) như mẫu. Thêm trong khung (cột phải):
+       người sử dụng đất (tên, CCCD), thông tin thửa đất (số thửa, tờ, diện tích, loại đất, địa chỉ), bảng toạ độ đỉnh và
+       kích thước cạnh từng thửa – lấy theo tệp thuộc tính (.gtp); sơ đồ ở phần còn lại của khung.
+     + TrichDo-ND49-Mau02: Mẫu số 02/TĐBĐ – trích đo theo nhu cầu của người sử dụng đất: ô thông tin bên phải khung như mẫu
+       (người sử dụng đất: tên, CCCD; địa chỉ thửa đất; toạ độ, kích thước cạnh – mỗi thửa một bảng "Thửa số …"; "(Kèm theo
+       Bản mô tả ranh giới, mốc giới thửa đất)"); ký: Người sử dụng đất, Đơn vị đo đạc (*), Xác nhận đo vẽ đúng hiện trạng (**).
+   - Khung mảnh trích đo vẽ theo toạ độ thật của mảnh: vạch lưới cắt qua dải giữa khung trong và khung ngoài kèm số toạ độ
+     (100, 200… – số mét), toạ độ bốn góc khung (số km nhỏ, ba số mét lớn: 557 868, 2365 918), dấu "+" tại giao điểm lưới
+     trong khung (không vẽ trong khối thông tin); khoảng lưới 10 cm trên giấy (100 m với tỷ lệ 1:1000, 50 m với 1:500…).
+   - Tự điền: tên xã in hoa, tỉnh - xã, năm lập (TĐ…-2026), thôn theo địa chỉ thửa đất, phiên hiệu mảnh bản đồ chuẩn chứa
+     thửa (theo tỷ lệ tờ bản đồ trong Thiết lập, ví dụ 367 557-4-b), "TỈ LỆ 1:1.000", "1 cm trên mảnh bản trích đo bằng
+     10 m trên thực địa", số thước tỷ lệ (20m 10 0 20 40 60 80m). Để ghi tay: số trích đo, khu vực, phục vụ, ngày tháng.
+     Tên người ký in dưới chỗ ký: ghi ở mục [ThongTinCanBo] của tệp .ini (CanBoDoDac, CanBoKiemTra, NguoiXacNhan) – để trống
+     thì không in.
+   - Sơ đồ như mẫu: cạnh thửa, nhãn thửa (loại đất, số thửa / diện tích), số hiệu đỉnh (đúng số trong bảng toạ độ); kích
+     thước cạnh ghi ở bảng. Chọn nhiều thửa (Chọn thửa → chạm lần lượt) thì khối thông tin ghi đủ các thửa, mỗi thửa một
+     bảng; không đủ chỗ thì bảng tự thu nhỏ, vẫn thiếu thì báo thửa chưa ghi bảng.
+   - Muốn sửa mẫu (cỡ chữ, vị trí, thêm bớt chữ): chép cặp tệp .dgn + .ini sang thư mục riêng rồi sửa – bản cập nhật sau
+     không chép đè tệp đã sửa trong MauHoSo, nhưng nên giữ bản riêng. Mục [KhoiThongTin], [KhungTrichDo] của tệp .ini: xem
+     mục 5c. Mẫu trích đo khác (TrichDo-2025, trichDoThuaDat…) giữ nguyên cách lập như bản trước.
+   - Giữ các điểm mới của bản 2026.12.09.6 (mục dưới): trích đo lấy thông tin theo mẫu, chọn thửa rồi Lập hồ sơ.
+
+0---------------------------------------------------------------. BẢN 2026.12.09.6 – Trích đo lấy thông tin thửa đất, người sử dụng đất theo mẫu; chọn thửa rồi Lập hồ sơ
    - Mẫu trích đo (Kết xuất → Trích đo): thông tin thửa đất, người sử dụng đất lấy theo đúng chỗ ghi của tệp mẫu và tệp thông
      số (.ini), số liệu từ tệp thuộc tính (.gtp):
      + Tên trường như mẫu của phần mềm cũ: ChuSuDung (viết hoa chữ đầu – như chuSuDung) → tên người sử dụng đất;
@@ -1500,6 +1530,14 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Mẫu trích đo còn nhận: tên trường viết hoa chữ đầu (ChuSuDung), đuôi _InHoa (TENXA_InHoa – in hoa), "1:tyLe", thước
      tỷ lệ ttl_1…ttl_7, ttl_ghichu; dòng chấm "Người sử dụng đất:……", "CCCD(CMND) số:……", "Địa chỉ thửa đất:……", "THÔN……",
      "Thửa đất số …… tờ bản đồ số ……" tự điền theo tệp thuộc tính (mục 0, bản 2026.12.09.6).
+     Mẫu trích đo Nghị định 49 (thư mục cài đặt\MauHoSo): trường namLap (năm lập), tinhVietTat (TP. Hà Nội / Tỉnh Phú Thọ),
+     phienHieuManh (phiên hiệu mảnh chuẩn chứa thửa), tyLeVN (1:1.000), tyLeMet (số mét ứng với 1 cm), nguoiSuDung (tên,
+     CCCD); khung trong / khung ngoài (LevelKhungTrong, LevelKhungNgoai – lưới toạ độ theo mục [KhungTrichDo]: VeVachLuoiKhung,
+     VeToaDoGocKhung, VeDauChuThap = True / False, BuocLuoi – cm giấy, ChieuDaiDauChuThap, CaoSo, CaoSoKm, Level); khung khối
+     thông tin (LevelKhungThongTin – thường 26): phần minh hoạ trong khung này không vẽ, công cụ viết theo tệp thuộc tính –
+     mục [KhoiThongTin]: NguoiSuDung, ThongTinThua (dòng thửa đất số, tờ, diện tích, loại đất), DiaChi, BangToaDo = True /
+     False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong, CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm
+     giấy), Level. [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu (không lấy theo mẫu trích lục).
    - LẬP HỒ SƠ THỬA ĐẤT: dòng đầu nhóm ghi thửa đang chọn (số thửa, tờ, diện tích, loại đất; nhiều thửa: các số thửa và
      thửa chính).
      Tỷ lệ (tỷ lệ sơ đồ, một ô): Vừa khung sơ đồ (thửa chiếm khoảng 2/3 khung sơ đồ) · Tỷ lệ chuẩn gần nhất (100, 200, 250,
