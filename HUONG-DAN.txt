@@ -1,8 +1,28 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 09/12/2026 (2026.12.09.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 09/12/2026 (2026.12.09.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.2) – Bỏ ra lệnh bằng giọng nói
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.09.3) – Sửa lỗi báo 09/12/2026: chữ bảng chiều dài cạnh sơ đồ ILIS, thư mục hồ sơ theo loại
+   - Sơ đồ ILIS: chữ "Đỉnh", "Chiều dài" của bảng chiều dài cạnh hiện đúng. Chữ có dấu viết thêm không theo chữ mẫu (bảng
+     chiều dài cạnh của sơ đồ ILIS) ghi theo phông đang dùng của chương trình bản vẽ: phông .VnTime, .VnArial… đổi sang mã
+     TCVN3; phông Arial, Times New Roman… ghi Unicode; phông không có chữ có dấu tiếng Việt (phông riêng của chương trình
+     bản vẽ, phông VNI…) thì chữ có dấu ghi bằng phông Arial. Bản trước theo thiết lập "Chữ tiếng Việt mã TCVN3" nên khi
+     phông đang dùng là Arial thì chữ hỏng (§Ønh, ChiÒu dµi).
+   - Hồ sơ xuất ra tệp tự lưu vào thư mục của từng loại, chung thư mục mẹ HoSo: SoDo-GCN – sơ đồ in Giấy chứng nhận (mẫu
+     Giấy chứng nhận, sơ đồ ILIS DGN / ảnh); KQDD – phiếu đo đạc chỉnh lý; TLBD – trích lục; TDBD – trích đo; TachHop – bản
+     vẽ tách thửa, hợp thửa; mẫu khác: thư mục theo tên tệp mẫu. Thư mục chưa có thì tự tạo lần đầu, lần sau dùng lại.
+   - Thư mục mẹ HoSo: ô "Thư mục lưu" của bảng Hồ sơ thửa đất theo mẫu (thay ô Thư mục ILIS; cùng thiết lập Hệ thống →
+     Thiết lập → 5. Hồ sơ → Thư mục lưu hồ sơ); để trống: thư mục HoSo cạnh tệp bản đồ đang mở. Không tạo được thư mục cạnh
+     bản đồ (ổ chỉ đọc…) thì lưu vào Tài liệu\HoSo và báo trên dòng trạng thái.
+   - Xuất kết quả → Thực hiện (thửa đang chọn, Lưu ra tệp riêng) và nút Lưu ra tệp DGN: không hỏi tên tệp nữa, tự lưu
+     <tờ>-<thửa>.dgn (nhiều thửa chung một hồ sơ: <tờ>-<thửa 1>,<thửa 2>…) vào thư mục của loại; tệp cùng tên đã có thì
+     hỏi: Có – ghi đè, Không – lưu thành tệp mới "… (2).dgn", Huỷ – không lưu. Xuất nhiều thửa: hộp hỏi trước ghi rõ thư
+     mục lưu, tệp cùng tên được ghi đè như trước.
+   - Bộ mẫu cũ (chạy ngầm): sơ đồ in Giấy chứng nhận, phiếu chỉnh lý, trích lục, trích đo, bản vẽ tách / hợp thửa cũng vào
+     các thư mục con trên; sổ, bảng, đơn vẫn ở thư mục hồ sơ.
+   - Giữ các điểm mới của bản 2026.12.09.2 (mục dưới): bỏ ra lệnh bằng giọng nói.
+
+0-----------------------------------------------------------. BẢN 2026.12.09.2 – Bỏ ra lệnh bằng giọng nói
    - Bỏ chức năng ra lệnh bằng giọng nói (bản 2026.12.08.5, 2026.12.08.6) vì phức tạp, dễ nhầm lẫn: không còn nút micro
      trên thanh nút, mục Hệ thống → Giọng nói (micro, điện thoại)…, phím F9 ra lệnh, lệnh gõ M8PRO NOI, trang ra lệnh trên
      điện thoại. Mọi lệnh dùng như trước: menu, thanh nút của công cụ.
@@ -1408,8 +1428,11 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    nhớ vị trí, cỡ lần trước. Rê chuột lên nhãn, ô, nút để xem giải thích đầy đủ.
    - MẪU HỒ SƠ VÀ THÔNG SỐ: Mẫu hồ sơ (.dgn) – mẫu phiếu / trích lục / trích đo vẽ ở tỷ lệ 1:100 (1 m trên mẫu = 1 cm trên
      giấy); Thông số (.ini) cùng tên đặt cạnh tệp mẫu thì tự chọn. Tệp nền: tệp DGN trống làm nền khi lưu hồ sơ ra tệp
-     riêng (để trống: dùng bản sao trống của chính bản đồ đang mở – cùng đơn vị, cùng level). Thư mục ILIS: nơi lưu sơ đồ
-     ILIS (sơ đồ thửa đất nhập vào hệ thống thông tin đất đai để in Giấy chứng nhận – DGN, ảnh). Ô đường dẫn hẹp hiện phần
+     riêng (để trống: dùng bản sao trống của chính bản đồ đang mở – cùng đơn vị, cùng level). Thư mục lưu: thư mục mẹ HoSo
+     (để trống: thư mục HoSo cạnh tệp bản đồ đang mở; cùng thiết lập Hệ thống → Thiết lập → 5. Hồ sơ → Thư mục lưu hồ sơ) –
+     hồ sơ xuất ra tệp tự lưu vào thư mục con theo loại: SoDo-GCN (sơ đồ in Giấy chứng nhận, sơ đồ ILIS), KQDD (phiếu đo đạc
+     chỉnh lý), TLBD (trích lục), TDBD (trích đo), TachHop (bản vẽ tách thửa, hợp thửa), mẫu khác theo tên tệp mẫu; thư mục
+     chưa có thì tự tạo lần đầu. Ô đường dẫn hẹp hiện phần
      cuối (tên tệp), rê chuột lên ô để xem đủ đường dẫn. Mở bằng Kết xuất → Phiếu đo đạc / Trích lục / Trích đo / Bản vẽ
      tách thửa, hợp thửa / Giấy chứng nhận (mẫu DGN) thì bảng nhớ riêng mẫu, thông số đã chọn cho từng loại.
      Nội dung sơ đồ và cách đọc thông tin từ nhãn ghi trong tệp thông số: mục [SoDoHinhThe] – VeCanhThua, VeRauThua,
@@ -1472,8 +1495,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn của chương trình bản vẽ rồi bấm: đối
      tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu đường), phần vượt khung cắt theo
      khung; xoá cùng hồ sơ, lưu cùng tệp hồ sơ. Chưa lập hồ sơ (đối tượng không nằm trong khung sơ đồ nào): vùng / đường
-     khép kín đang chọn làm thửa lập hồ sơ. Lưu ra tệp DGN…: lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra
-     tệp DGN riêng, tên gợi ý <tờ>-<thửa>.dgn.
+     khép kín đang chọn làm thửa lập hồ sơ. Lưu ra tệp DGN: lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra
+     tệp DGN riêng <tờ>-<thửa>.dgn trong thư mục của loại hồ sơ (thư mục mẹ HoSo, tự tạo lần đầu); tệp đã có thì hỏi ghi đè
+     hay lưu thành tệp mới.
      Ẩn bản đồ / Hiện bản đồ (một nút bật tắt, chữ trên nút đổi theo trạng thái): công cụ chỉ bật lớp hồ sơ và các lớp bản
      đồ đang mở (đang hiện, không đóng băng) – Ẩn bản đồ nhớ các lớp đang mở của từng khung nhìn (theo tệp bản đồ – mở lại
      chương trình bản vẽ vẫn còn) rồi ẩn, chỉ còn lớp hồ sơ (tự làm sau khi lập hồ sơ); Hiện bản đồ hiện lại đúng các lớp
@@ -1485,14 +1509,16 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - XUẤT KẾT QUẢ (một thửa hay nhiều thửa chung một chỗ): Kết quả – Hồ sơ thửa đất (DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS
      (ảnh PNG). Thửa đang chọn (mẫu nhiều thửa: các thửa đã chạm – một hồ sơ chung), hoặc Số thửa: 12, 15, 20-25 (mỗi thửa
      một hồ sơ; khoảng ghi bằng gạch nối; số thửa tạm có gạch nối như 45-1 có trên bản đồ thì lấy đúng thửa đó). Lưu ra
-     tệp riêng (mỗi thửa một tệp – cho hồ sơ thửa đất): thửa đang chọn thì chọn tên tệp, lập hồ sơ tại thửa, lưu ra tệp
-     rồi xoá khỏi bản đồ trong một bước; nhiều thửa thì chọn thư mục, mỗi thửa một tệp <tờ>-<thửa>.dgn; bỏ tích thì vẽ hồ
+     tệp riêng (mỗi thửa một tệp – cho hồ sơ thửa đất): lập hồ sơ tại thửa, lưu ra tệp <tờ>-<thửa>.dgn trong thư mục của
+     loại hồ sơ (thư mục mẹ HoSo) rồi xoá khỏi bản đồ trong một bước – thửa đang chọn: tệp đã có thì hỏi ghi đè; nhiều thửa:
+     hộp hỏi trước ghi thư mục lưu, tệp cùng tên được ghi đè; bỏ tích thì vẽ hồ
      sơ lên bản đồ tại vị trí từng thửa. Sơ đồ ILIS: đúng toạ độ VN-2000, ranh thửa level 10, số thửa và gạch ngang level
      13, loại đất level 2, diện tích level 4 (gạch ngang dài đúng bằng chữ diện tích, vị trí như nhãn thửa địa chính),
      nhãn là ô N_THUA / N_LIENKE; sơ đồ thửa bên trái, bảng chiều dài cạnh "Đỉnh | Chiều dài (m)" bên phải (bật / tắt
      bằng BangChieuDai trong tệp thông số), khung trên level khung sơ đồ ([Levels] LevelKhungSoDoHinhThe); ảnh PNG 300 dpi
      đúng khổ khung (không viền). Sơ đồ ILIS luôn mỗi thửa một tệp <tờ>-<thửa> (thửa chính nếu đã chạm nhiều thửa), lưu
-     vào Thư mục ILIS. Bấm Thực hiện; đang chạy nhiều thửa thì bấm lần nữa (nút Dừng) để dừng. Menu Kết xuất → Sơ đồ ILIS
+     vào thư mục HoSo\SoDo-GCN. Chữ có dấu của bảng ghi theo phông đang dùng (phông .Vn: mã TCVN3; phông Unicode: Unicode).
+     Bấm Thực hiện; đang chạy nhiều thửa thì bấm lần nữa (nút Dừng) để dừng. Menu Kết xuất → Sơ đồ ILIS
      (DGN) / Sơ đồ ILIS (ảnh PNG) / Lập hồ sơ cho nhiều thửa mở bảng và chọn sẵn kết quả, cách chọn thửa.
    - An toàn: công cụ chỉ chép cả phần tử của mẫu (ô, khối chữ giữ nguyên, không sửa thành phần bên trong), đổi chữ của
      chữ rời. Nếu chương trình bản vẽ dừng giữa lúc vẽ hồ sơ, lần sau công cụ tự đổi sang cách chép thứ hai và ghi

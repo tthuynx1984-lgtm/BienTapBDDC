@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09.2",
+  "phienban": "2026.12.09.3",
   "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.2.exe",
-  "kichthuoc": 2276992,
-  "sha256": "cd47ead06b4297dc04a7f892014a6a4faad2f5024244af99d20513a931d7e48f",
+  "tep": "CaiDat_BienTapBDDC_2026.12.09.3.exe",
+  "kichthuoc": 2280497,
+  "sha256": "a7d867cb04695c7dcbb0deaf7ae17cb87da222156bb12f7c8c80bc7d728c76c6",
   "thaydoi": [
-    "Bỏ chức năng ra lệnh bằng giọng nói (nút micro, Hệ thống → Giọng nói…, phím F9, điện thoại ra lệnh) vì phức tạp, dễ nhầm lẫn – mọi lệnh dùng qua menu, thanh nút như trước.",
-    "Cập nhật tự xoá trình nghe giọng nói, gói tiếng Việt, gói giọng mẫu đã tải (khoảng 60 MB) và giọng mẫu đã ghi trên máy.",
-    "Giữ các điểm mới của bản 2026.12.09: nhãn thửa phông Arial không còn đè chữ, gạch ngang bằng chữ diện tích; nút Xoá hồ sơ xoá hết theo level, cảnh báo trùng level khi lập hồ sơ."
+    "Sơ đồ ILIS: chữ \"Đỉnh\", \"Chiều dài\" của bảng chiều dài cạnh hiện đúng – chữ có dấu ghi theo phông đang dùng (phông .Vn: mã TCVN3; Arial, Times New Roman…: Unicode).",
+    "Hồ sơ xuất ra tệp tự lưu vào thư mục HoSo theo loại: SoDo-GCN (sơ đồ in GCN, sơ đồ ILIS), KQDD (phiếu đo đạc), TLBD (trích lục), TDBD (trích đo), TachHop (bản vẽ tách, hợp thửa) – thư mục chưa có thì tự tạo lần đầu.",
+    "Thư mục HoSo nằm cạnh tệp bản đồ (đổi ở ô \"Thư mục lưu\" của bảng hồ sơ); không hỏi tên tệp nữa, tệp cùng tên đã có thì hỏi ghi đè hay lưu tên mới.",
+    "Giữ các điểm mới của bản 2026.12.09.2: bỏ ra lệnh bằng giọng nói; nhãn thửa phông Arial không đè chữ, xoá hồ sơ theo level."
   ]
 }
