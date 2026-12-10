@@ -1,15 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.11",
+  "phienban": "2026.12.10.12",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.11.exe",
-  "kichthuoc": 2347215,
-  "sha256": "e45d5aec6c7148a897aefea812c8e285f85dab99e08a52b8c55a7f7ecffddf6a",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.12.exe",
+  "kichthuoc": 2346855,
+  "sha256": "d9cd5fc443d6a99d744df314b3224d6904f9bf5398287edcfaebf292d3234f20",
   "thaydoi": [
-    "Trích đo nhiều thửa nhiều chủ: đánh số lần lượt từng thửa – \"1. Người sử dụng đất: …\" rồi dòng thửa đất của thửa đó (thửa cùng chủ vẫn ghi lại chủ)",
-    "Chữ, bảng trong ô thông tin trang 1 căn đều trong ô (lề trên bằng lề dưới, hai bên như nhau)",
-    "Thông tin không vừa ô: phần còn lại sang trang A4 dọc như ô thông tin trang 1 (một cột chữ, căn đều trong khung)",
-    "Các bảng tọa độ, kích thước cạnh còn lại xếp vào một trang A4 ngang (thu cho vừa một trang), khung bảng và tên trang căn giữa trang",
-    "Giữ các điểm mới của bản 2026.12.10.10: người sử dụng gắn với thửa, xưng hô \"Hộ ông …\", thanh công cụ, biểu tượng rõ nét"
+    "Trích đo nhiều thửa: trang thông tin A4 dọc ghi nối tiếp từ đầu trang (chữ bắt đầu ngay đầu khung, không đặt giữa khung)",
+    "Giữ các điểm mới của bản 2026.12.10.11: đánh số từng thửa \"1. Người sử dụng đất: …\", ô thông tin trang 1 căn đều, các bảng một trang A4 ngang căn giữa trang"
   ]
 }
