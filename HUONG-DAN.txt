@@ -1,8 +1,16 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.12) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.13) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.12) – Trích đo nhiều thửa: trang thông tin dọc ghi nối tiếp từ đầu trang
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.13) – Trích đo nhiều thửa: bảng tọa độ xếp tiếp vào chỗ trống trang 2
+   - BẢNG XẾP TIẾP Ở TRANG 2: trang thông tin A4 dọc còn chỗ trống dưới phần chữ thì các bảng tọa độ, kích thước cạnh xếp
+     tiếp ngay dưới dòng "- Tọa độ, kích thước cạnh" (trong khung, cỡ đủ, theo thứ tự thửa – cột trái từ trên xuống rồi
+     sang cột phải); bảng nào không đủ chỗ mới sang trang bảng A4 ngang. Đủ chỗ cho mọi bảng thì không cần trang 3.
+   - Dòng "- Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau (ví dụ "(thửa số 669, 171 xem trang sau)"); bảng ở trang
+     2 hết thì chỉ ghi "- Tọa độ, kích thước cạnh:".
+   - Giữ các điểm mới của bản 2026.12.10.12 (mục dưới): trang thông tin dọc ghi nối tiếp từ đầu trang.
+
+0-------------------------------------------------------------------------------. BẢN 2026.12.10.12 – Trích đo nhiều thửa: trang thông tin dọc ghi nối tiếp từ đầu trang
    - TRANG THÔNG TIN DỌC GHI NỐI TIẾP: phần thông tin không vừa ô trang 1 sang trang A4 dọc thì chữ bắt đầu ngay đầu khung
      (dưới tên trang, dòng kèm theo) – đọc nối tiếp từ trang 1, không còn đặt giữa khung. Khung, cỡ chữ, một cột như bản
      trước; dòng dài nhất vẫn cách hai mép khung như nhau.
@@ -292,7 +300,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      "+ Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau. Chữ, bảng trong ô thông tin căn đều trong ô.
      Các thửa của nhiều chủ: đánh số lần lượt từng thửa – "1. Người sử dụng đất: …" rồi dòng "+ Thửa đất số …" của thửa
      đó (theo tệp thuộc tính), thửa khác địa chỉ ghi địa chỉ ở dòng từng thửa; chữ không vừa ô thì phần còn lại sang trang
-     A4 dọc ("(xem tiếp trang sau)"; chữ nối tiếp từ đầu khung), các bảng ở trang A4 ngang sau đó.
+     A4 dọc ("(xem tiếp trang sau)"; chữ nối tiếp từ đầu khung, bảng xếp tiếp vào chỗ trống dưới chữ), bảng không đủ chỗ
+     ở trang A4 ngang sau đó.
    - Muốn sửa mẫu (cỡ chữ, vị trí, thêm bớt chữ): chép cặp tệp .dgn + .ini sang thư mục riêng rồi sửa – bản cập nhật sau
      không chép đè tệp đã sửa trong MauHoSo, nhưng nên giữ bản riêng. Mục [KhoiThongTin], [KhungTrichDo] của tệp .ini: xem
      mục 5c. Mẫu trích đo khác (TrichDo-2025, trichDoThuaDat…) giữ nguyên cách lập như bản trước.
