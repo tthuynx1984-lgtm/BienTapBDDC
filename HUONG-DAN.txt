@@ -1,8 +1,25 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.9) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.10) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.9) – Trích đo nhiều thửa đủ bảng toạ độ, kích thước cạnh của mọi thửa
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.10) – Trích đo: người sử dụng gắn với thửa của mình; thanh công cụ, biểu tượng rõ nét
+   - NGƯỜI SỬ DỤNG GẮN VỚI TỪNG THỬA: trích đo nhiều thửa của nhiều chủ thì bản trước ghi mọi người sử dụng chung một
+     dòng, các thửa một nhóm riêng – không biết người nào sử dụng thửa nào. Nay ghi như tệp thuộc tính ghi cho từng thửa:
+     mỗi nhóm "- Người sử dụng đất: …" (họ tên, năm sinh, giấy tờ, địa chỉ thường trú) rồi ngay dưới là các dòng "+ Thửa
+     đất số …" của những người đó; các thửa cùng người sử dụng chung một nhóm. Các thửa khác địa chỉ (xứ đồng, thôn) thì
+     địa chỉ ghi ở dòng từng thửa. Một thửa, hoặc các thửa cùng một chủ: ghi như trước.
+   - THÔNG TIN KHÔNG VỪA Ô: ô thông tin ghi các nhóm đầu (không tách nhóm người sử dụng khỏi thửa của họ), cuối ô ghi
+     "(xem tiếp trang sau)"; phần còn lại vẽ ở trang 2 (tên "THÔNG TIN NGƯỜI SỬ DỤNG ĐẤT, THỬA ĐẤT (TIẾP THEO)", chữ cỡ đủ,
+     hai cột), các bảng tọa độ, kích thước cạnh ở dưới phần chữ, hết chỗ thì sang trang 3…
+   - XƯNG HÔ ĐÚNG khi tệp thuộc tính ghi chung hai vợ chồng một ô họ tên ("Nguyễn Văn A, Nguyễn Thị B"): theo người đứng
+     trước – "Hộ ông Nguyễn Văn A, Nguyễn Thị B" (bản trước ghi nhầm "Hộ bà").
+   - THANH CÔNG CỤ, BIỂU TƯỢNG RÕ NÉT: thanh menu và thanh công cụ nền xanh nhạt phẳng một màu; nút không còn ô bóng (di
+     chuột, bấm hoặc đang bật mới hiện ô viền mảnh); bộ biểu tượng mới 16 điểm ảnh vẽ từng điểm, màu phẳng, viền 1 điểm
+     ảnh – hiện đúng cỡ, không phóng nên nét sắc, cả ở menu thả. Nút 24 điểm ảnh nên thanh gọn hơn. Đổi màu chủ đề vẫn
+     được (thanh nhạt theo sắc màu đã chọn); Mặc định Windows: giao diện Windows, biểu tượng 16 điểm ảnh.
+   - Giữ các điểm mới của bản 2026.12.10.9 (mục dưới): bảng tọa độ không đủ chỗ trong ô thông tin vẽ ở trang 2.
+
+0----------------------------------------------------------------------------. BẢN 2026.12.10.9 – Trích đo nhiều thửa đủ bảng toạ độ, kích thước cạnh của mọi thửa
    - ĐỦ BẢNG CHO MỌI THỬA ĐÃ CHỌN: trích đo (Mẫu 01, Mẫu 02 Nghị định 49) chọn nhiều thửa mà ô thông tin không đủ chỗ thì
      bản trước chỉ ghi bảng toạ độ, kích thước cạnh của mấy thửa đầu (ví dụ chọn 4 thửa chỉ có bảng 2 thửa), các thửa còn
      lại bị bỏ. Nay ô thông tin vẫn ghi được bao nhiêu bảng thì ghi như trước (theo thứ tự thửa), các bảng còn lại vẽ ở
@@ -246,6 +263,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      thước cạnh ghi ở bảng. Chọn nhiều thửa (Chọn thửa → chạm lần lượt) thì khối thông tin ghi đủ các thửa, mỗi thửa một
      bảng; không đủ chỗ thì bảng tự thu nhỏ; vẫn không đủ thì các bảng còn lại vẽ ở trang 2 (cùng khổ, bên phải trang 1,
      có khung trang level 61 để in) – dòng "+ Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau.
+     Các thửa của nhiều chủ: mỗi nhóm "- Người sử dụng đất" ghi ngay trên các thửa của họ (theo tệp thuộc tính), thửa khác
+     địa chỉ ghi địa chỉ ở dòng từng thửa; chữ không vừa ô thì phần còn lại sang trang 2 ("(xem tiếp trang sau)").
    - Muốn sửa mẫu (cỡ chữ, vị trí, thêm bớt chữ): chép cặp tệp .dgn + .ini sang thư mục riêng rồi sửa – bản cập nhật sau
      không chép đè tệp đã sửa trong MauHoSo, nhưng nên giữ bản riêng. Mục [KhoiThongTin], [KhungTrichDo] của tệp .ini: xem
      mục 5c. Mẫu trích đo khác (TrichDo-2025, trichDoThuaDat…) giữ nguyên cách lập như bản trước.

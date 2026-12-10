@@ -1,14 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.9",
+  "phienban": "2026.12.10.10",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.9.exe",
-  "kichthuoc": 2356003,
-  "sha256": "c38c36f2279b6156e1f1000757c03fe78f3aa4320bfa08a1dd33f59a263f2df7",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.10.exe",
+  "kichthuoc": 2345264,
+  "sha256": "8f69cf8669619ac5fc23c33b24def44101cc6d55a16351592a032302106ebb10",
   "thaydoi": [
-    "Trích đo nhiều thửa: đủ bảng toạ độ, kích thước cạnh của mọi thửa đã chọn – ô thông tin không đủ chỗ thì các bảng còn lại vẽ ở trang 2 (bên phải trang 1, cùng khổ A4, có khung trang để in)",
-    "Trang 2 có tên bảng, dòng kèm theo trích đo (số thửa, tờ); bảng dài thì chia cột (tiếp), nhiều thửa thì thêm trang",
-    "Trang 1 ghi \"+ Tọa độ, kích thước cạnh (thửa số … xem trang sau)\"; trích đo đủ chỗ trong ô thông tin giữ nguyên như trước",
-    "Giữ các điểm mới của bản 2026.12.10.8: nút Xoá của hồ sơ xoá luôn, không hỏi lại"
+    "Trích đo nhiều thửa nhiều chủ: mỗi nhóm \"Người sử dụng đất\" ghi ngay trên các thửa của họ (như tệp thuộc tính) – biết rõ người nào sử dụng thửa nào; thửa khác địa chỉ ghi địa chỉ ở dòng từng thửa",
+    "Thông tin không vừa ô thông tin: các nhóm còn lại sang trang 2 (hai cột chữ, cuối ô ghi \"xem tiếp trang sau\"), bảng tọa độ ở dưới",
+    "Xưng hô đúng khi tệp ghi chung hai vợ chồng một ô họ tên: \"Hộ ông Nguyễn Văn A, Nguyễn Thị B\"",
+    "Thanh menu, thanh công cụ kiểu phẳng xanh nhạt; bộ biểu tượng mới 16 điểm ảnh rõ nét (không còn ô bóng quanh nút), cả ở menu thả",
+    "Giữ các điểm mới của bản 2026.12.10.9: bảng tọa độ không đủ chỗ trong ô thông tin vẽ ở trang 2"
   ]
 }
