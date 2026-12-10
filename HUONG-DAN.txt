@@ -1,8 +1,22 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.9) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.8) – Nút Xoá của hồ sơ xoá luôn, không hỏi lại
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.9) – Trích đo nhiều thửa đủ bảng toạ độ, kích thước cạnh của mọi thửa
+   - ĐỦ BẢNG CHO MỌI THỬA ĐÃ CHỌN: trích đo (Mẫu 01, Mẫu 02 Nghị định 49) chọn nhiều thửa mà ô thông tin không đủ chỗ thì
+     bản trước chỉ ghi bảng toạ độ, kích thước cạnh của mấy thửa đầu (ví dụ chọn 4 thửa chỉ có bảng 2 thửa), các thửa còn
+     lại bị bỏ. Nay ô thông tin vẫn ghi được bao nhiêu bảng thì ghi như trước (theo thứ tự thửa), các bảng còn lại vẽ ở
+     TRANG 2: cùng khổ A4 ngang, đặt bên phải trang 1 (cách 1 cm), có khung trang (level 61) – in theo khung trang như trang 1.
+   - Trang 2 có tên "BẢNG TỌA ĐỘ ĐỈNH, KÍCH THƯỚC CẠNH THỬA ĐẤT", dòng "(Kèm theo trích đo bản đồ địa chính thửa đất số …,
+     tờ bản đồ số …)", các bảng cỡ chữ đủ (không thu nhỏ) xếp thành cột trong khung; số hiệu đỉnh đúng như sơ đồ, đỉnh chung
+     một số. Dòng "+ Tọa độ, kích thước cạnh" ở trang 1 ghi thửa nào xem trang sau.
+   - Thửa nhiều đỉnh (bảng dài hơn một cột) thì bảng chia sang cột bên cạnh, tiêu đề "Thửa số … (tiếp)", đỉnh cuối phần
+     trước nhắc lại ở đầu phần sau – đủ kích thước mọi cạnh; nhiều thửa quá một trang thì thêm trang 3 (TIẾP THEO)…
+   - Khi chọn vị trí đặt bản vẽ, khung trang 2 đi theo con trỏ cùng trang mẫu; Lưu hồ sơ, Xuất kết quả, nút Xoá (Trang mẫu)
+     gồm cả trang 2. Trích đo đủ chỗ trong ô thông tin thì giữ nguyên như bản trước (một trang).
+   - Giữ các điểm mới của bản 2026.12.10.8 (mục dưới): nút Xoá của hồ sơ xoá luôn, không hỏi lại.
+
+0---------------------------------------------------------------------------. BẢN 2026.12.10.8 – Nút Xoá của hồ sơ xoá luôn, không hỏi lại
    - NÚT XOÁ KHÔNG HIỆN HỘP HỎI: bấm Xoá cạnh ô Trang mẫu / Sơ đồ thửa là xoá ngay, không còn hộp "Xoá … phần tử?" phải
      bấm Yes. Dòng trạng thái ghi số phần tử đã xoá từng loại (do công cụ vẽ, tạo sau khi lập hồ sơ trong vùng trang, phần
      tử khác trên level hồ sơ); nhật ký log.txt cũng ghi.
@@ -230,7 +244,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      thì không in.
    - Sơ đồ như mẫu: cạnh thửa, nhãn thửa (loại đất, số thửa / diện tích), số hiệu đỉnh (đúng số trong bảng toạ độ); kích
      thước cạnh ghi ở bảng. Chọn nhiều thửa (Chọn thửa → chạm lần lượt) thì khối thông tin ghi đủ các thửa, mỗi thửa một
-     bảng; không đủ chỗ thì bảng tự thu nhỏ, vẫn thiếu thì báo thửa chưa ghi bảng.
+     bảng; không đủ chỗ thì bảng tự thu nhỏ; vẫn không đủ thì các bảng còn lại vẽ ở trang 2 (cùng khổ, bên phải trang 1,
+     có khung trang level 61 để in) – dòng "+ Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau.
    - Muốn sửa mẫu (cỡ chữ, vị trí, thêm bớt chữ): chép cặp tệp .dgn + .ini sang thư mục riêng rồi sửa – bản cập nhật sau
      không chép đè tệp đã sửa trong MauHoSo, nhưng nên giữ bản riêng. Mục [KhoiThongTin], [KhungTrichDo] của tệp .ini: xem
      mục 5c. Mẫu trích đo khác (TrichDo-2025, trichDoThuaDat…) giữ nguyên cách lập như bản trước.
@@ -1758,7 +1773,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      [KhoiThongTin]: NguoiSuDung (người sử dụng đất; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh; NgayCapGiayTo; NoiCapGiayTo
      – mặc định False; DiaChiChu – dòng "Địa chỉ thường trú"), ThongTinThua (dòng thửa đất số, tờ, diện tích; MucDich,
      ThoiHan, NguonGoc), DiaChi, BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong,
-     CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level. [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
+     CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level – bảng không đủ chỗ trong ô thì vẽ ở trang sau (bên phải
+     trang 1, cỡ bảng theo các số trên, chưa thu nhỏ). [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
      (không lấy theo mẫu trích lục) – hai mẫu Nghị định 49 vẽ số hiệu đỉnh, mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch
      chân, nhãn thửa; [NhanThua] KhoangLoaiDat – khoảng hở giữa chữ loại đất và số thửa / diện tích (lần cao chữ; mẫu ghi
      0,45 – không chồng chữ); chữ trong hai mẫu phông Times New Roman.

@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.8",
+  "phienban": "2026.12.10.9",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.8.exe",
-  "kichthuoc": 2352535,
-  "sha256": "5212d22c5fa8c31fe82dd1c43e37677664b3ead15c4886d64cbb069f54e0536e",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.9.exe",
+  "kichthuoc": 2356003,
+  "sha256": "c38c36f2279b6156e1f1000757c03fe78f3aa4320bfa08a1dd33f59a263f2df7",
   "thaydoi": [
-    "Nút Xoá cạnh ô Trang mẫu / Sơ đồ thửa xoá luôn, không còn hộp hỏi lại – dòng trạng thái ghi số phần tử đã xoá từng loại",
-    "Vẫn không xoá nhầm nội dung bản đồ: trên level quy định chỉ xoá phần tử công cụ vẽ và phần tử tạo sau khi lập hồ sơ trong vùng trang",
-    "Giữ các điểm mới của bản 2026.12.10.7: trang mẫu hiện đủ khi chọn vị trí đặt bản vẽ hồ sơ (cả sau khi mở lại bản đồ)"
+    "Trích đo nhiều thửa: đủ bảng toạ độ, kích thước cạnh của mọi thửa đã chọn – ô thông tin không đủ chỗ thì các bảng còn lại vẽ ở trang 2 (bên phải trang 1, cùng khổ A4, có khung trang để in)",
+    "Trang 2 có tên bảng, dòng kèm theo trích đo (số thửa, tờ); bảng dài thì chia cột (tiếp), nhiều thửa thì thêm trang",
+    "Trang 1 ghi \"+ Tọa độ, kích thước cạnh (thửa số … xem trang sau)\"; trích đo đủ chỗ trong ô thông tin giữ nguyên như trước",
+    "Giữ các điểm mới của bản 2026.12.10.8: nút Xoá của hồ sơ xoá luôn, không hỏi lại"
   ]
 }
