@@ -1,8 +1,19 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.6) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.6) – Bản đồ chính không thêm level quá 63; level + 100 chỉ có trong tệp hồ sơ lưu ra
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.7) – Sửa lỗi trang mẫu không hiện đủ khi chọn vị trí đặt bản vẽ hồ sơ
+   - TRANG MẪU HIỆN ĐỦ KHI ĐẶT HỒ SƠ: bấm Lập hồ sơ, cả trang mẫu (chữ mẫu, bảng, khung) đi theo con trỏ để chọn vị trí.
+     Bản trước: sau khi mở tệp khác (ví dụ mở tệp hồ sơ vừa lưu) rồi mở lại bản đồ, hoặc đóng, mở lại bản đồ cùng tên, công
+     cụ vẫn dùng các phần tử mẫu đã nhớ của lần mở trước – chương trình bản vẽ không nhân bản được nữa (lỗi 0x80040C21), nên
+     khi chọn vị trí chỉ còn khung nhỏ đi theo con trỏ, không thấy trang mẫu. Nay gặp trường hợp đó công cụ tự chép lại
+     trang mẫu xem trước (vài giây) rồi hiện đủ như lần đầu.
+   - Vẫn không dựng được trang xem trước thì dòng trạng thái báo lý do, chỉ hiện khung trang, khung sơ đồ như trước – bấm
+     vẫn lập hồ sơ bình thường.
+   - Giữ các điểm mới của bản 2026.12.10.6 (mục dưới): bản đồ chính không thêm level quá 63, level + 100 chỉ có trong tệp
+     hồ sơ lưu ra; nút Xoá không xoá nhầm nội dung bản đồ; Lưu hồ sơ lấy đủ đối tượng chép.
+
+0-------------------------------------------------------------------------. BẢN 2026.12.10.6 – Bản đồ chính không thêm level quá 63; level + 100 chỉ có trong tệp hồ sơ lưu ra
    - BẢN ĐỒ CHÍNH GIỮ ĐÚNG LEVEL CỦA NÓ: bản 2026.12.10.4 – .5 vẽ hồ sơ lên bản đồ chính trên level cộng 100 (124, 156,
      161…) nên bản đồ chính đang mở bị thêm các level quá 63. Nay trên bản đồ chính hồ sơ (trích đo, phiếu, trích lục,
      bản vẽ tách / hợp thửa, Giấy chứng nhận) vẽ theo level của mẫu như bản 2026.12.10.3 (khung trang 61, chữ 56, khung

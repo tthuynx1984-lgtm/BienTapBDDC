@@ -1,15 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.6",
+  "phienban": "2026.12.10.7",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.6.exe",
-  "kichthuoc": 2352388,
-  "sha256": "f3c44ace0f436572dd2ec5282da6fc5ea2c5c2733b55d4bb2c54ce32001454b4",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.7.exe",
+  "kichthuoc": 2352489,
+  "sha256": "f5fc3aa0ec2423c71e977827dd274adc585f430d5c1a66130e5d8721eb8ae91e",
   "thaydoi": [
-    "Bản đồ chính không còn bị thêm level quá 63: hồ sơ vẽ lên bản đồ theo level của mẫu như trước (61, 56, 57, 58, 59, 63, 37, 38…), không thêm level nào",
-    "Level + 100 (61 → 161, 56 → 156, 37 → 137…) chỉ có trong tệp hồ sơ lưu ra (Lưu hồ sơ, Xuất kết quả) – đổi theo bảng level, chữ có dấu giữ nguyên; sơ đồ ILIS giữ level 10, 13, 2, 4",
-    "Nút Xoá vẫn không xoá nhầm nội dung bản đồ: trên level quy định chỉ xoá phần tử công cụ vẽ và phần tử tạo sau khi lập hồ sơ nằm trong vùng trang (có hỏi lại); Lưu hồ sơ lấy cả đối tượng chép lên các level đó",
-    "Level + 100 mà bản 2026.12.10.4 – .5 đã thêm vào bản đồ chính tự bỏ khi không còn phần tử (lập hồ sơ mới, sau khi bấm Xoá); ô level đã lưu 124,156,161… tự đổi về 24,56,61…",
-    "Giữ các điểm mới của bản 2026.12.10.5: Lưu hồ sơ lấy cả đối tượng chép lên lớp vẽ hồ sơ; toạ độ góc khung trích đo như mẫu"
+    "Sửa lỗi trang mẫu hồ sơ không hiện đủ khi chọn vị trí đặt bản vẽ (chỉ còn khung nhỏ đi theo con trỏ) – xảy ra sau khi mở tệp khác rồi mở lại bản đồ: nay công cụ tự chép lại trang mẫu xem trước, hiện đủ chữ mẫu, bảng, khung",
+    "Không dựng được trang xem trước thì dòng trạng thái báo lý do (chỉ hiện khung trang, khung sơ đồ)",
+    "Giữ các điểm mới của bản 2026.12.10.6: bản đồ chính không thêm level quá 63, level + 100 chỉ trong tệp hồ sơ lưu ra; nút Xoá không xoá nhầm nội dung bản đồ; Lưu hồ sơ lấy đủ đối tượng chép"
   ]
 }
