@@ -1,15 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.10",
+  "phienban": "2026.12.10.11",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.10.exe",
-  "kichthuoc": 2345264,
-  "sha256": "8f69cf8669619ac5fc23c33b24def44101cc6d55a16351592a032302106ebb10",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.11.exe",
+  "kichthuoc": 2347215,
+  "sha256": "e45d5aec6c7148a897aefea812c8e285f85dab99e08a52b8c55a7f7ecffddf6a",
   "thaydoi": [
-    "Trích đo nhiều thửa nhiều chủ: mỗi nhóm \"Người sử dụng đất\" ghi ngay trên các thửa của họ (như tệp thuộc tính) – biết rõ người nào sử dụng thửa nào; thửa khác địa chỉ ghi địa chỉ ở dòng từng thửa",
-    "Thông tin không vừa ô thông tin: các nhóm còn lại sang trang 2 (hai cột chữ, cuối ô ghi \"xem tiếp trang sau\"), bảng tọa độ ở dưới",
-    "Xưng hô đúng khi tệp ghi chung hai vợ chồng một ô họ tên: \"Hộ ông Nguyễn Văn A, Nguyễn Thị B\"",
-    "Thanh menu, thanh công cụ kiểu phẳng xanh nhạt; bộ biểu tượng mới 16 điểm ảnh rõ nét (không còn ô bóng quanh nút), cả ở menu thả",
-    "Giữ các điểm mới của bản 2026.12.10.9: bảng tọa độ không đủ chỗ trong ô thông tin vẽ ở trang 2"
+    "Trích đo nhiều thửa nhiều chủ: đánh số lần lượt từng thửa – \"1. Người sử dụng đất: …\" rồi dòng thửa đất của thửa đó (thửa cùng chủ vẫn ghi lại chủ)",
+    "Chữ, bảng trong ô thông tin trang 1 căn đều trong ô (lề trên bằng lề dưới, hai bên như nhau)",
+    "Thông tin không vừa ô: phần còn lại sang trang A4 dọc như ô thông tin trang 1 (một cột chữ, căn đều trong khung)",
+    "Các bảng tọa độ, kích thước cạnh còn lại xếp vào một trang A4 ngang (thu cho vừa một trang), khung bảng và tên trang căn giữa trang",
+    "Giữ các điểm mới của bản 2026.12.10.10: người sử dụng gắn với thửa, xưng hô \"Hộ ông …\", thanh công cụ, biểu tượng rõ nét"
   ]
 }

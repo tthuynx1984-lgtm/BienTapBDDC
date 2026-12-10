@@ -1,8 +1,27 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.10) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.11) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.10) – Trích đo: người sử dụng gắn với thửa của mình; thanh công cụ, biểu tượng rõ nét
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.11) – Trích đo nhiều thửa: đánh số từng thửa, trang thông tin dọc, trang bảng ngang, căn đều
+   - ĐÁNH SỐ LẦN LƯỢT TỪNG THỬA: trích đo nhiều thửa của nhiều người sử dụng, phần thông tin ghi theo thứ tự đã chọn
+     thửa, mỗi thửa một mục: "1. Người sử dụng đất: …", "Địa chỉ thường trú: …", "+ Thửa đất số …"; "2. Người sử dụng
+     đất: …" cho thửa thứ hai… Thửa cùng người sử dụng với thửa khác vẫn ghi lại người sử dụng (số mục ứng đúng một
+     thửa). Một thửa, hoặc các thửa cùng một chủ: ghi như trước.
+   - PHẦN THÔNG TIN CĂN ĐỀU TRONG KHUNG: chữ, bảng trong ô thông tin trang 1 đặt giữa ô – lề trên bằng lề dưới, dòng dài
+     nhất cách hai mép như nhau (trước đây dồn lên trên, dưới trống).
+   - TRANG THÔNG TIN DỌC: thông tin không vừa ô thì phần còn lại sang trang 2 khổ A4 DỌC (bên phải trang 1, cùng mép
+     dưới) như ô thông tin trang 1: tên "THÔNG TIN NGƯỜI SỬ DỤNG ĐẤT, THỬA ĐẤT (TIẾP THEO)", dòng kèm theo, khung tới lề
+     dưới trang, một cột chữ cỡ đủ của mẫu căn đều trong khung; mục không bị tách giữa hai trang; dòng cuối "- Tọa độ,
+     kích thước cạnh: xem trang sau".
+   - TRANG BẢNG NGANG: các bảng tọa độ, kích thước cạnh còn lại xếp vào MỘT trang A4 NGANG – theo thứ tự thửa, cột trái
+     từ trên xuống rồi sang cột phải, các cột cao gần bằng nhau; bảng cỡ đủ, nhiều bảng quá thì thu dần (nhỏ nhất 70 %)
+     cho vừa một trang; khung ôm các bảng và tên trang là một khối căn giữa trang A4 (trên dưới, trái phải đều nhau).
+     Thửa nhiều đỉnh: bảng chia hai phần dài bằng nhau ("Thửa số … (tiếp)", đỉnh cuối phần trước nhắc lại).
+   - In: trang 1 và trang bảng in khổ A4 ngang, trang thông tin in khổ A4 dọc (hàng rào theo khung trang level 61).
+   - Giữ các điểm mới của bản 2026.12.10.10 (mục dưới): người sử dụng gắn với thửa, xưng hô "Hộ ông …", thanh công cụ,
+     biểu tượng rõ nét.
+
+0-----------------------------------------------------------------------------. BẢN 2026.12.10.10 – Trích đo: người sử dụng gắn với thửa của mình; thanh công cụ, biểu tượng rõ nét
    - NGƯỜI SỬ DỤNG GẮN VỚI TỪNG THỬA: trích đo nhiều thửa của nhiều chủ thì bản trước ghi mọi người sử dụng chung một
      dòng, các thửa một nhóm riêng – không biết người nào sử dụng thửa nào. Nay ghi như tệp thuộc tính ghi cho từng thửa:
      mỗi nhóm "- Người sử dụng đất: …" (họ tên, năm sinh, giấy tờ, địa chỉ thường trú) rồi ngay dưới là các dòng "+ Thửa
@@ -261,10 +280,12 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      thì không in.
    - Sơ đồ như mẫu: cạnh thửa, nhãn thửa (loại đất, số thửa / diện tích), số hiệu đỉnh (đúng số trong bảng toạ độ); kích
      thước cạnh ghi ở bảng. Chọn nhiều thửa (Chọn thửa → chạm lần lượt) thì khối thông tin ghi đủ các thửa, mỗi thửa một
-     bảng; không đủ chỗ thì bảng tự thu nhỏ; vẫn không đủ thì các bảng còn lại vẽ ở trang 2 (cùng khổ, bên phải trang 1,
-     có khung trang level 61 để in) – dòng "+ Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau.
-     Các thửa của nhiều chủ: mỗi nhóm "- Người sử dụng đất" ghi ngay trên các thửa của họ (theo tệp thuộc tính), thửa khác
-     địa chỉ ghi địa chỉ ở dòng từng thửa; chữ không vừa ô thì phần còn lại sang trang 2 ("(xem tiếp trang sau)").
+     bảng; không đủ chỗ thì bảng tự thu nhỏ; vẫn không đủ thì các bảng còn lại vẽ ở một trang A4 ngang riêng (bên phải
+     trang 1, có khung trang level 61 để in; xếp cột, thu cho vừa một trang, khối tên trang + khung căn giữa trang) – dòng
+     "+ Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau. Chữ, bảng trong ô thông tin căn đều trong ô.
+     Các thửa của nhiều chủ: đánh số lần lượt từng thửa – "1. Người sử dụng đất: …" rồi dòng "+ Thửa đất số …" của thửa
+     đó (theo tệp thuộc tính), thửa khác địa chỉ ghi địa chỉ ở dòng từng thửa; chữ không vừa ô thì phần còn lại sang trang
+     A4 dọc ("(xem tiếp trang sau)"), các bảng ở trang A4 ngang sau đó.
    - Muốn sửa mẫu (cỡ chữ, vị trí, thêm bớt chữ): chép cặp tệp .dgn + .ini sang thư mục riêng rồi sửa – bản cập nhật sau
      không chép đè tệp đã sửa trong MauHoSo, nhưng nên giữ bản riêng. Mục [KhoiThongTin], [KhungTrichDo] của tệp .ini: xem
      mục 5c. Mẫu trích đo khác (TrichDo-2025, trichDoThuaDat…) giữ nguyên cách lập như bản trước.
@@ -1792,8 +1813,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      [KhoiThongTin]: NguoiSuDung (người sử dụng đất; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh; NgayCapGiayTo; NoiCapGiayTo
      – mặc định False; DiaChiChu – dòng "Địa chỉ thường trú"), ThongTinThua (dòng thửa đất số, tờ, diện tích; MucDich,
      ThoiHan, NguonGoc), DiaChi, BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong,
-     CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level – bảng không đủ chỗ trong ô thì vẽ ở trang sau (bên phải
-     trang 1, cỡ bảng theo các số trên, chưa thu nhỏ). [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
+     CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level – bảng không đủ chỗ trong ô thì vẽ ở trang bảng A4 ngang
+     (bên phải trang 1, cỡ bảng theo các số trên, thu dần tới 70 % cho vừa một trang); chữ không vừa ô thì phần còn lại ở
+     trang A4 dọc (cỡ chữ ChieuCaoChu). [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
      (không lấy theo mẫu trích lục) – hai mẫu Nghị định 49 vẽ số hiệu đỉnh, mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch
      chân, nhãn thửa; [NhanThua] KhoangLoaiDat – khoảng hở giữa chữ loại đất và số thửa / diện tích (lần cao chữ; mẫu ghi
      0,45 – không chồng chữ); chữ trong hai mẫu phông Times New Roman.
