@@ -1,16 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.2",
+  "phienban": "2026.12.10.3",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.2.exe",
-  "kichthuoc": 2342244,
-  "sha256": "cf73fa44ae41bed5ea631e3704cd4b6ba7802a8bee18f570f32b87746ffecd88",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.3.exe",
+  "kichthuoc": 2344007,
+  "sha256": "a4fa6f9209ebb7ecaada9ab52492cce8dce88f0fcbf05f4e81aa799d9f6221ad",
   "thaydoi": [
-    "Thanh Biên Tập tự gắn vào mép trên cửa sổ chương trình bản vẽ như một thanh công cụ – hết bề ngang, không che bản vẽ; kéo ra nổi hoặc gắn lại ở mép trên / dưới được (bản 2026.12.10 kéo vào mép vẫn không gắn)",
-    "Trích đo Nghị định 49: dấu + của lưới toạ độ nhỏ lại (mỗi nét 5 mm trên giấy)",
-    "Trích đo: lưới toạ độ cách 10 cm trên giấy (1:500 → 50 m, 1:1000 → 100 m) – in đúng tỷ lệ đo được 10 cm; khung luôn có dấu +",
-    "Trích đo: người sử dụng đất, thửa đất ghi đủ theo tệp thuộc tính – Ông / Bà (hộ gia đình), năm sinh, CCCD cấp ngày, địa chỉ thường trú; mục đích sử dụng, thời hạn, nguồn gốc (cả Mẫu 02)",
-    "Trích đo: bỏ ghi chú cuối trang và dấu (*), (**); trang đúng khổ A4, lề đều, nội dung giữa trang",
-    "Giữ các điểm mới của bản 2026.12.10: thanh không phóng to; trích đo có mốc, râu, tứ cận gạch chân, góc khung số tròn, mục ký theo khung, Times New Roman"
+    "Thanh Biên Tập gắn ở mép như hộp công cụ của chương trình bản vẽ: dài vừa đủ thanh menu và hàng nút, không chiếm hết bề ngang (chừa chỗ cho hộp công cụ khác)",
+    "Kéo thanh ra ngoài: cửa sổ nổi tự co vừa đúng đủ thanh menu và hàng nút; kéo hẹp lại thì tự cao thêm cho thấy đủ các hàng, kéo rộng hoặc cao thừa thì tự co lại",
+    "Muốn thanh gắn dài hết bề ngang như bản trước: Thiết lập → 6. Khởi động → bật “Thanh gắn ở mép trên / dưới dài hết bề ngang”",
+    "Giữ các điểm mới của bản 2026.12.10.2: thanh tự gắn vào mép trên; trích đo Nghị định 49 dấu + nhỏ, lưới 10 cm, thông tin chủ và thửa đủ, đúng khổ A4"
   ]
 }

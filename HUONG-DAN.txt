@@ -1,8 +1,22 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.2) – Thanh Biên Tập gắn vào mép trên cửa sổ chương trình bản vẽ; trích đo Nghị định 49: dấu + nhỏ, lưới 10 cm, thông tin chủ và thửa đủ theo tệp thuộc tính, bỏ ghi chú, đúng khổ A4
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.3) – Thanh Biên Tập gắn như hộp công cụ của chương trình bản vẽ: dài vừa nội dung; kéo ra nổi tự co vừa đúng đủ
+   - THANH GẮN Ở MÉP NHƯ HỘP CÔNG CỤ: bản 2026.12.10.2 gắn thanh Biên Tập (thanh menu và hàng nút) dài hết bề ngang cửa
+     sổ chương trình bản vẽ. Nay thanh gắn ở mép trên / mép dưới như các hộp công cụ của chương trình bản vẽ – dài vừa đủ
+     thanh menu và hàng nút trên một hàng, chừa chỗ cho hộp công cụ khác cùng hàng; cửa sổ chương trình bản vẽ hẹp hơn
+     thì thanh dài hết chỗ và xếp thêm hàng, cao vừa đủ.
+   - KÉO RA NGOÀI (CỬA SỔ NỔI) TỰ CO VỪA ĐÚNG ĐỦ: kéo thanh ra khỏi mép thì cửa sổ nổi co vừa đúng thanh menu và hàng nút
+     (bản trước cửa sổ nổi vẫn rộng cả màn hình). Kéo cạnh cửa sổ nổi cho hẹp lại: thôi kéo thì cửa sổ tự cao thêm cho
+     thấy đủ các hàng nút xuống dòng (bản trước hàng xuống dòng bị che); kéo rộng hoặc cao thừa thì tự co lại vừa nội dung.
+     Kéo vào sát mép trên / mép dưới cửa sổ chương trình bản vẽ để gắn lại.
+   - Muốn thanh gắn dài hết bề ngang như bản 2026.12.10.2: Hệ thống → Thiết lập → 6. Khởi động → bật "Thanh gắn ở mép
+     trên / dưới dài hết bề ngang".
+   - Giữ các điểm mới của bản 2026.12.10.2 (mục dưới): thanh tự gắn vào mép trên; trích đo Nghị định 49 dấu + nhỏ, lưới
+     10 cm, thông tin chủ và thửa đủ theo tệp thuộc tính, bỏ ghi chú, đúng khổ A4.
+
+0---------------------------------------------------------------------. BẢN 2026.12.10.2 – Thanh Biên Tập gắn vào mép trên cửa sổ chương trình bản vẽ; trích đo Nghị định 49: dấu + nhỏ, lưới 10 cm, thông tin chủ và thửa đủ theo tệp thuộc tính, bỏ ghi chú, đúng khổ A4
    - THANH BIÊN TẬP GẮN VÀO MÉP TRÊN CỬA SỔ CHƯƠNG TRÌNH BẢN VẼ: bản 2026.12.10 chỉ cho thanh "gắn được" nhưng kéo vào mép
      vẫn không gắn. Nay khi mở, thanh Biên Tập (thanh menu và hàng nút) tự gắn vào mép trên cửa sổ chương trình bản vẽ như
      một thanh công cụ – hết bề ngang, không che bản vẽ; cửa sổ chương trình bản vẽ hẹp lại thì thanh xếp thêm hàng, cao
@@ -1259,9 +1273,11 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      MicroStation và bản đồ không bị ảnh hưởng. Kết nối lại: menu Biên tập BĐĐC → Kết nối lại, Hệ thống → Kết nối
      MicroStation (tên tệp bản đồ hiện trên tiêu đề cửa sổ Biên Tập khi đang kết nối).
    - Muốn khi nạp chỉ hiện menu, không bật cửa sổ: Thiết lập → 6. Khởi động → tắt "Mở cửa sổ…".
-   - Thanh Biên Tập tự gắn vào mép trên cửa sổ chương trình bản vẽ như một thanh công cụ (kéo ra nổi hoặc gắn lại ở mép trên /
-     mép dưới được); muốn thanh là cửa sổ nổi: Thiết lập → 6. Khởi động → tắt "Gắn thanh Biên Tập vào mép trên cửa sổ
-     chương trình bản vẽ" (mở lại công cụ để áp dụng). Thanh đang nổi bị đóng (X): mở lại từ menu Biên tập BĐĐC.
+   - Thanh Biên Tập tự gắn vào mép trên cửa sổ chương trình bản vẽ như một hộp công cụ – dài vừa thanh menu và hàng nút
+     (kéo ra nổi hoặc gắn lại ở mép trên / mép dưới được; cửa sổ nổi tự co vừa đúng đủ các hàng); muốn thanh gắn dài hết bề
+     ngang: Thiết lập → 6. Khởi động → bật "Thanh gắn ở mép trên / dưới dài hết bề ngang"; muốn thanh là cửa sổ nổi: tắt
+     "Gắn thanh Biên Tập vào mép trên cửa sổ chương trình bản vẽ" (mở lại công cụ để áp dụng). Thanh đang nổi bị đóng (X):
+     mở lại từ menu Biên tập BĐĐC.
    - Gỡ khỏi phiên làm việc: mdl unload M8ProDiaChinh
 
    LỆNH GÕ (dùng trong ô Key-in, hoặc gắn vào menu / nút / phím F của MicroStation):
@@ -1317,7 +1333,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
 3. THANH MENU CỦA CÔNG CỤ
    (Thẻ menu chỉ có chữ, không ô, không biểu tượng. Kéo hẹp cửa sổ Biên Tập thì thẻ menu và nút lệnh tự xuống hàng, cửa sổ
     cao theo số hàng. Thanh không phóng to – kéo lên mép trên màn hình không che chương trình bản vẽ; kéo sát mép
-    trên hoặc mép dưới cửa sổ chương trình bản vẽ thì thanh gắn vào đó như thanh công cụ – Thiết lập → 6. Khởi động.)
+    trên hoặc mép dưới cửa sổ chương trình bản vẽ thì thanh gắn vào đó như hộp công cụ – dài vừa nội dung; kéo ra nổi thì
+    cửa sổ tự co vừa đúng đủ các hàng – Thiết lập → 6. Khởi động.)
    HỆ THỐNG  Kết nối · Ngắt kết nối · Kết nối tệp thuộc tính · Kết nối tệp thuộc tính độc lập – mọi tờ,
              không theo bản đồ (mục 7) · Ngắt kết nối tệp thuộc tính ·
              Chuyển số tờ trong tệp thuộc tính theo tên tờ bản đồ · Gộp CSDL bản đồ và thuộc tính toàn xã
