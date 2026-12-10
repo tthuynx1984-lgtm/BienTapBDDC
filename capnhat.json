@@ -1,17 +1,16 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10",
+  "phienban": "2026.12.10.2",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.exe",
-  "kichthuoc": 2337575,
-  "sha256": "4f58244ac1205c9b19c8ea2f7d80d007ddc1737fa315f56fd75e900d0ce31464",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.2.exe",
+  "kichthuoc": 2342244,
+  "sha256": "cf73fa44ae41bed5ea631e3704cd4b6ba7802a8bee18f570f32b87746ffecd88",
   "thaydoi": [
-    "Thanh Biên Tập không còn phóng to che thanh tiêu đề, menu, thanh công cụ của chương trình bản vẽ khi kéo lên mép trên màn hình (bỏ nút phóng to)",
-    "Thanh Biên Tập gắn được vào mép trên hoặc mép dưới cửa sổ chương trình bản vẽ như thanh công cụ, nhớ chỗ đặt (Thiết lập → 6. Khởi động)",
-    "Trích đo Nghị định 49 (Mẫu 01, 02): sơ đồ có mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch chân; chữ loại đất không còn chồng số thửa, diện tích",
-    "Trích đo: toạ độ góc trên trái, góc dưới phải của khung là số tròn theo tỷ lệ (1:500 bội 10 m, 1:1000 bội 20 m), khung thu vừa số tròn, thửa giữa khung",
-    "Trích đo: trong khung có lưới toạ độ dấu +; mục ký xác nhận, thước tỷ lệ, ô thông tin đặt theo khung trích đo (Mẫu 02: dưới khung, trong bề rộng khung)",
-    "Trích đo: chữ trong mẫu và sơ đồ phông Times New Roman",
-    "Giữ các điểm mới của bản 2026.12.09.10: nền màu loại đất, viền đen luôn hiện khi bật (tự bật lớp Default); viền đen nét mảnh"
+    "Thanh Biên Tập tự gắn vào mép trên cửa sổ chương trình bản vẽ như một thanh công cụ – hết bề ngang, không che bản vẽ; kéo ra nổi hoặc gắn lại ở mép trên / dưới được (bản 2026.12.10 kéo vào mép vẫn không gắn)",
+    "Trích đo Nghị định 49: dấu + của lưới toạ độ nhỏ lại (mỗi nét 5 mm trên giấy)",
+    "Trích đo: lưới toạ độ cách 10 cm trên giấy (1:500 → 50 m, 1:1000 → 100 m) – in đúng tỷ lệ đo được 10 cm; khung luôn có dấu +",
+    "Trích đo: người sử dụng đất, thửa đất ghi đủ theo tệp thuộc tính – Ông / Bà (hộ gia đình), năm sinh, CCCD cấp ngày, địa chỉ thường trú; mục đích sử dụng, thời hạn, nguồn gốc (cả Mẫu 02)",
+    "Trích đo: bỏ ghi chú cuối trang và dấu (*), (**); trang đúng khổ A4, lề đều, nội dung giữa trang",
+    "Giữ các điểm mới của bản 2026.12.10: thanh không phóng to; trích đo có mốc, râu, tứ cận gạch chân, góc khung số tròn, mục ký theo khung, Times New Roman"
   ]
 }

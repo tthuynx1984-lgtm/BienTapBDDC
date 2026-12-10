@@ -1,8 +1,39 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10) – Thanh Biên Tập không phóng to che chương trình bản vẽ, gắn được vào mép cửa sổ; trích đo Nghị định 49: mốc, râu, tứ cận, góc khung số tròn, lưới dấu +, Times New Roman
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.2) – Thanh Biên Tập gắn vào mép trên cửa sổ chương trình bản vẽ; trích đo Nghị định 49: dấu + nhỏ, lưới 10 cm, thông tin chủ và thửa đủ theo tệp thuộc tính, bỏ ghi chú, đúng khổ A4
+   - THANH BIÊN TẬP GẮN VÀO MÉP TRÊN CỬA SỔ CHƯƠNG TRÌNH BẢN VẼ: bản 2026.12.10 chỉ cho thanh "gắn được" nhưng kéo vào mép
+     vẫn không gắn. Nay khi mở, thanh Biên Tập (thanh menu và hàng nút) tự gắn vào mép trên cửa sổ chương trình bản vẽ như
+     một thanh công cụ – hết bề ngang, không che bản vẽ; cửa sổ chương trình bản vẽ hẹp lại thì thanh xếp thêm hàng, cao
+     vừa đủ. Kéo thanh ra thành cửa sổ nổi hoặc gắn lại ở mép trên / mép dưới như các thanh công cụ khác của chương trình
+     bản vẽ (không gắn mép trái / phải). Thanh đang nổi mà bấm X: tệp thuộc tính đang sửa dở thì công cụ hỏi lưu; mở lại
+     thanh từ menu Biên tập BĐĐC → Mở Biên Tập BĐĐC. Muốn thanh là cửa sổ nổi như trước: Hệ thống → Thiết lập →
+     6. Khởi động → tắt "Gắn thanh Biên Tập vào mép trên cửa sổ chương trình bản vẽ" (mở lại công cụ để áp dụng).
+   - TRÍCH ĐO NGHỊ ĐỊNH 49 (Mẫu 01/TĐBĐ, 02/TĐBĐ):
+     + Dấu + của lưới toạ độ nhỏ lại: mỗi nét dài 5 mm trên giấy (bản trước 1 cm) như mẫu của Nghị định.
+     + Lưới toạ độ cách 10 cm trên giấy như lưới bản đồ địa chính: 1:200 → 20 m, 1:500 → 50 m, 1:1000 → 100 m (tỷ lệ khác:
+       số tỷ lệ chia 10, ví dụ 1:400 → 40 m) – in đúng tỷ lệ thì ô lưới đo được 10 cm; không còn chia nhỏ lưới khi khung
+       nhỏ. Dấu + tại mọi giao điểm lưới trong khung; góc khung rơi đúng đường lưới mà khung chỉ cao (rộng) một ô lưới thì
+       công cụ chọn góc tròn bên cạnh hoặc bước tròn nhỏ hơn để khung luôn có dấu +.
+     + Thông tin chủ và thửa đất đủ các nhóm thông tin của tệp thuộc tính: "- Người sử dụng đất: Ông / Bà (Hộ ông / Hộ bà
+       khi là hộ gia đình) họ tên, sinh năm …, CCCD (CMND) số …, cấp ngày …" (mỗi người một lượt, cả vợ / chồng), dòng "Địa
+       chỉ thường trú: …"; mỗi thửa một dòng "+ Thửa đất số …, tờ bản đồ số …, diện tích … m²; mục đích sử dụng: tên loại
+       đất (ký hiệu) – nhiều mục đích thì kèm diện tích từng mục đích; thời hạn sử dụng: …; nguồn gốc sử dụng: …" (thời hạn,
+       nguồn gốc khi tệp có ghi) – cả Mẫu 02 (bản trước Mẫu 02 không có dòng này). Chữ nhiều thì chữ và bảng toạ độ thu nhỏ
+       dần cho vừa ô. Bớt nhóm nào thì sửa tệp .ini của mẫu, mục [KhoiThongTin] (mục 5c).
+     + Bỏ phần ghi chú cuối trang và dấu (*), (**) ở mục ký.
+     + Đúng khổ giấy A4: khung trang (level 61) 29,7 × 21 cm; lề trái, phải 1,25 cm, lề trên, dưới khoảng 1 cm, chỗ ký rộng
+       hơn. Khung trích đo thu lại cho góc số tròn thì khung trang dời theo nửa đoạn thu – nội dung luôn giữa trang A4.
+     + In đúng tỷ lệ: in khổ A4 ngang, vùng in là khung trang của hồ sơ (hàng rào – fence – theo khung trang), tỷ lệ in
+       đúng tỷ lệ trích đo (1 cm trên giấy bằng số mét ghi dưới chữ TỈ LỆ) – không chọn in vừa trang, không để khổ Letter
+       (8,5 × 11 inch): in vừa trang khổ Letter thì cả trang thu còn khoảng 94 %, thước tỷ lệ và ô lưới không còn đúng.
+     Khi cập nhật, hai tệp mẫu Nghị định 49 trong thư mục cài đặt\MauHoSo được thay bằng mẫu mới; mẫu trích đo khác của bạn
+     không đổi.
+   - Giữ các điểm mới của bản 2026.12.10 (mục dưới): thanh Biên Tập không phóng to; trích đo Nghị định 49 có mốc đỉnh, râu
+     thửa, tứ cận gạch chân, góc khung số tròn, mục ký và thước tỷ lệ theo khung trích đo, phông Times New Roman.
+
+0--------------------------------------------------------------------. BẢN 2026.12.10 – Thanh Biên Tập không phóng to che chương trình bản vẽ, gắn được vào mép cửa sổ; trích đo Nghị định 49: mốc, râu, tứ cận, góc khung số tròn, lưới dấu +, Times New Roman
    - THANH BIÊN TẬP KHÔNG CÒN PHÓNG TO CHE CHƯƠNG TRÌNH BẢN VẼ: bản trước kéo thanh Biên Tập (thanh menu và hàng nút) lên
      sát mép trên màn hình thì Windows phóng to thanh ra hết bề ngang màn hình, che thanh tiêu đề, thanh menu, thanh công
      cụ của chương trình bản vẽ và không gắn vào đâu được. Nay thanh không có nút phóng to; kéo lên mép trên màn hình hay
@@ -1228,8 +1259,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      MicroStation và bản đồ không bị ảnh hưởng. Kết nối lại: menu Biên tập BĐĐC → Kết nối lại, Hệ thống → Kết nối
      MicroStation (tên tệp bản đồ hiện trên tiêu đề cửa sổ Biên Tập khi đang kết nối).
    - Muốn khi nạp chỉ hiện menu, không bật cửa sổ: Thiết lập → 6. Khởi động → tắt "Mở cửa sổ…".
-   - Thanh Biên Tập gắn vào mép trên / mép dưới cửa sổ chương trình bản vẽ (kéo sát mép); không muốn gắn: Thiết lập →
-     6. Khởi động → tắt "Thanh Biên Tập gắn được vào mép cửa sổ chương trình bản vẽ" (mở lại công cụ để áp dụng).
+   - Thanh Biên Tập tự gắn vào mép trên cửa sổ chương trình bản vẽ như một thanh công cụ (kéo ra nổi hoặc gắn lại ở mép trên /
+     mép dưới được); muốn thanh là cửa sổ nổi: Thiết lập → 6. Khởi động → tắt "Gắn thanh Biên Tập vào mép trên cửa sổ
+     chương trình bản vẽ" (mở lại công cụ để áp dụng). Thanh đang nổi bị đóng (X): mở lại từ menu Biên tập BĐĐC.
    - Gỡ khỏi phiên làm việc: mdl unload M8ProDiaChinh
 
    LỆNH GÕ (dùng trong ô Key-in, hoặc gắn vào menu / nút / phím F của MicroStation):
@@ -1612,15 +1644,19 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Mẫu trích đo Nghị định 49 (thư mục cài đặt\MauHoSo): trường namLap (năm lập), tinhVietTat (TP. Hà Nội / Tỉnh Phú Thọ),
      phienHieuManh (phiên hiệu mảnh chuẩn chứa thửa), tyLeVN (1:1.000), tyLeMet (số mét ứng với 1 cm), nguoiSuDung (tên,
      CCCD); khung trong / khung ngoài (LevelKhungTrong, LevelKhungNgoai – lưới toạ độ theo mục [KhungTrichDo]: VeVachLuoiKhung,
-     VeToaDoGocKhung, VeDauChuThap = True / False, BuocLuoi – cm giấy, ChieuDaiDauChuThap, CaoSo, CaoSoKm, Level; LuoiItNhat –
-     khung có ít đường lưới hơn số này mỗi chiều thì khoảng lưới chia đôi, không dưới 2,5 cm giấy; GocTron=True – toạ độ góc
-     trên trái, góc dưới phải của khung trong là số tròn: bội của BuocGoc cm giấy theo tỷ lệ, làm tròn 1, 2, 5 × 10ⁿ m – khung
-     thu lại dưới một bước, thửa ở giữa khung, chữ trên khung, mục ký, thước tỷ lệ, ghi chú dưới khung, ô thông tin bên phải
-     dời theo khung – dưới khung xếp theo cột: mỗi khối ký, thước tỷ lệ dời nguyên khối, khoảng trống giữa các khối co theo
-     cùng tỉ lệ); khung khối thông tin (LevelKhungThongTin – thường 26): phần minh hoạ trong khung này không vẽ, công cụ
-     viết theo tệp thuộc tính – mục [KhoiThongTin]: NguoiSuDung, ThongTinThua (dòng thửa đất số, tờ, diện tích, loại đất),
-     DiaChi, BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong, CotDinh, CotX, CotY,
-     CotCanh, KhoangCachBang (cm giấy), Level. [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
+     VeToaDoGocKhung, VeDauChuThap = True / False, BuocLuoi – khoảng lưới, cm giấy (mặc định 10: 1:500 → 50 m; ra số mét lẻ thì
+     lấy khoảng tròn 1, 2, 2,5, 5 × 10ⁿ m gần nhất), ChieuDaiDauChuThap – mỗi nét dấu +, cm giấy (mẫu ghi 0,5), CaoSo, CaoSoKm,
+     Level; LuoiItNhat – khung có ít đường lưới hơn số này mỗi chiều thì khoảng lưới chia đôi, không dưới 2,5 cm giấy (hai mẫu
+     ghi 0: không chia – lưới đúng 10 cm); GocTron=True – toạ độ góc trên trái, góc dưới phải của khung trong là số tròn: bội
+     của BuocGoc cm giấy theo tỷ lệ, làm tròn 1, 2, 5 × 10ⁿ m – khung thu lại dưới một bước, thửa ở giữa khung, chữ trên
+     khung, mục ký, thước tỷ lệ dưới khung, ô thông tin bên phải dời theo khung – dưới khung xếp theo cột: mỗi khối ký,
+     thước tỷ lệ dời nguyên khối, khoảng trống giữa các khối co theo cùng tỉ lệ; khung trang dời nửa đoạn thu cho nội dung
+     giữa trang; có dấu + mà khung không có giao điểm lưới thì chọn góc tròn khác / bước nhỏ hơn); khung khối thông tin
+     (LevelKhungThongTin – thường 26): phần minh hoạ trong khung này không vẽ, công cụ viết theo tệp thuộc tính – mục
+     [KhoiThongTin]: NguoiSuDung (người sử dụng đất; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh; NgayCapGiayTo; NoiCapGiayTo
+     – mặc định False; DiaChiChu – dòng "Địa chỉ thường trú"), ThongTinThua (dòng thửa đất số, tờ, diện tích; MucDich,
+     ThoiHan, NguonGoc), DiaChi, BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong,
+     CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level. [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
      (không lấy theo mẫu trích lục) – hai mẫu Nghị định 49 vẽ số hiệu đỉnh, mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch
      chân, nhãn thửa; [NhanThua] KhoangLoaiDat – khoảng hở giữa chữ loại đất và số thửa / diện tích (lần cao chữ; mẫu ghi
      0,45 – không chồng chữ); chữ trong hai mẫu phông Times New Roman.
