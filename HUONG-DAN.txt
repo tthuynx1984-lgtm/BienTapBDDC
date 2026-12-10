@@ -1,8 +1,37 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.3) – Thanh Biên Tập gắn như hộp công cụ của chương trình bản vẽ: dài vừa nội dung; kéo ra nổi tự co vừa đúng đủ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.4) – Hồ sơ vẽ trên level riêng, không trùng level quy định của bản đồ địa chính; toạ độ góc khung trích đo như mẫu
+   - LEVEL HỒ SƠ TRÁNH LEVEL QUY ĐỊNH CỦA BẢN ĐỒ: theo Thông tư 26/2024/TT-BTNMT (sửa đổi, bổ sung bởi Thông tư
+     23/2025/TT-BNNMT), Phụ lục số 21 "Bảng phân lớp, phân loại đối tượng bản đồ địa chính", level 1–59, 61, 63 dành cho
+     nội dung bản đồ (60, 62 không quy định). Các mẫu hồ sơ (phiếu, trích lục, trích đo, bản vẽ tách thửa / hợp thửa,
+     Giấy chứng nhận) trước vẽ lên chính các level này – trích đo Nghị định 49: khung trang 61, khung trong 57, khung ngoài
+     58, lưới toạ độ 59, khối thông tin 63, chữ 56, khung sơ đồ 24; sơ đồ thửa 37, 38, 30 – nên nút Xoá của bảng hồ sơ có
+     thể xoá nhầm nội dung bản đồ trên các level đó (ranh giới thửa theo giấy tờ 61, khung bản đồ 63, đê 37, 38…). Nay
+     mọi level hồ sơ trùng level quy định chuyển sang level cộng 100: 61 → 161, 57 → 157, 58 → 158, 59 → 159, 63 → 163,
+     56 → 156, 24 → 124, 26 → 126, 37 → 137, 38 → 138, 30 → 130… (60, 62 giữ nguyên). Phần chép từ tệp mẫu (khung, chữ,
+     bảng của mẫu) cũng sang level mới: công cụ chép từ bản sao của tệp mẫu đã đổi tên level (tệp mẫu gốc không sửa).
+     Bản sao không đổi được (chương trình bản vẽ không ghi được bảng level) thì hồ sơ vẫn vẽ như trước và công cụ báo
+     các level quy định còn có phần tử hồ sơ.
+   - Ô Trang mẫu / Sơ đồ thửa của bảng hồ sơ hiện level hồ sơ mới (cấu hình cũ 24,56,60,61,62… tự đổi thành
+     124,156,60,161,62…); nút Xoá, Ẩn / Hiện hồ sơ, Ẩn / Hiện bản đồ, Lưu hồ sơ theo level mới. Trên level quy định của
+     bản đồ, nút Xoá chỉ xoá phần tử công cụ đã vẽ (kể cả hồ sơ lập ở bản trước) – không xoá hết phần tử trên level đó.
+   - Level bản đồ đang dùng trong Thiết lập (ranh thửa, chữ nhãn, tâm thửa, nhãn cũ, số thửa, diện tích, loại đất, quy
+     hoạch…) cũng được tránh. Bảng level quy định sửa được ở Hệ thống → Thiết lập → 5. Hồ sơ → "Level quy định của bản đồ
+     – hồ sơ không vẽ lên" (mặc định 1-59,61,63; để trống: theo Thông tư 26/2024).
+   - Sơ đồ ILIS xuất ra tệp riêng (nhập hệ thống thông tin đất đai) giữ level 10, 13, 2, 4 như quy định để hệ thống đọc
+     đúng.
+   - TOẠ ĐỘ GÓC KHUNG TRÍCH ĐO NHƯ MẪU: cạnh khung trong kéo dài tới khung ngoài thành ô vuông ở bốn góc khung; trong ô
+     góc, hàng sát khung ngoài ghi toạ độ Y của cạnh đứng – số km nhỏ bên trái, ba số mét lớn bên phải cạnh đứng, cùng
+     chân chữ (ví dụ "565 | 500"); hai hàng sát khung trong ghi toạ độ X của cạnh ngang – số km nhỏ ở trên, ba số mét lớn
+     ở dưới ("2337" / "500"). Số là toạ độ thật VN-2000 của góc khung trong trên bản đồ. Vạch lưới ở dải trên, dải dưới
+     ghi ba số mét bên phải vạch, cùng hàng với toạ độ Y của góc. Chữ số mét cao 1,5 mm, số km 1 mm (tệp .ini của mẫu, mục
+     [KhungTrichDo] CaoSo, CaoSoKm), không chạm nét khung; ô góc nhỏ thì chữ tự thu.
+   - Giữ các điểm mới của bản 2026.12.10.3 (mục dưới): thanh Biên Tập gắn như hộp công cụ của chương trình bản vẽ, kéo ra
+     nổi tự co vừa đúng đủ.
+
+0----------------------------------------------------------------------. BẢN 2026.12.10.3 – Thanh Biên Tập gắn như hộp công cụ của chương trình bản vẽ: dài vừa nội dung; kéo ra nổi tự co vừa đúng đủ
    - THANH GẮN Ở MÉP NHƯ HỘP CÔNG CỤ: bản 2026.12.10.2 gắn thanh Biên Tập (thanh menu và hàng nút) dài hết bề ngang cửa
      sổ chương trình bản vẽ. Nay thanh gắn ở mép trên / mép dưới như các hộp công cụ của chương trình bản vẽ – dài vừa đủ
      thanh menu và hàng nút trên một hàng, chừa chỗ cho hộp công cụ khác cùng hàng; cửa sổ chương trình bản vẽ hẹp hơn
@@ -1703,8 +1732,11 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      tròn tô đặc), số hiệu đỉnh, nhãn thửa, số thửa liền kề trên level RauThua (38) khi tệp thông số có [Levels]
      ChuyenLevel=True (phiếu đo đạc chỉnh lý, trích lục) hoặc không ghi ChuyenLevel (trích đo 2025) – không vẽ lên level
      nhãn của bản đồ (6, 7, 3) nên ẩn bản đồ là ẩn hết nhãn bản đồ; chiều dài cạnh trên level NhanChieuDaiCanhThua (30).
-     Chỉ tệp thông số ghi ChuyenLevel=False mới vẽ theo level từng mục. Level trùng level ranh / nhãn / tâm thửa của bản
-     đồ (Thiết lập) thì sơ đồ tự vẽ sang level hồ sơ khác (37, 38…) và ô Sơ đồ thửa ghi đúng level đó.
+     Chỉ tệp thông số ghi ChuyenLevel=False mới vẽ theo level từng mục. Mọi level hồ sơ (trang mẫu, sơ đồ, khung, lưới,
+     khối thông tin) trùng level quy định của bản đồ địa chính (Thông tư 26/2024, Phụ lục số 21: 1–59, 61, 63) hoặc level
+     bản đồ trong Thiết lập (ranh, nhãn, tâm thửa…) tự vẽ sang level cộng 100 (37 → 137, 38 → 138, 30 → 130, 24 → 124,
+     56 → 156, 61 → 161…; 60, 62 giữ) – cả phần chép từ tệp mẫu (bản sao tệp mẫu đổi level) – và ô Trang mẫu, Sơ đồ thửa
+     ghi đúng level đó (mục 0, bản 2026.12.10.4).
      Mẫu có khung sơ đồ thứ hai (LevelKhungSoDoHinhTheCopy – bản vẽ tách thửa, hợp thửa Nghị định 101): khung chính vẽ các
      thửa đã chạm, khung thứ hai vẽ thửa tổng (VeTachThua=True: thửa gốc trước khi tách; không: thửa sau hợp, ranh chung cũ
      nét đứt); VeDauPhayTachThua / VeDauPhayHopThua: số hiệu đỉnh sơ đồ sau có dấu phẩy; bảng chỉ có tt (đoạn) và cd cùng
@@ -1721,11 +1753,13 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      lưu), tên <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được, nút Mở thư mục; bấm Lưu (Enter) thì lưu, hộp tự
      đóng (Esc: không lưu; tệp đã có thì hỏi ghi đè hay lưu tên mới).
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
-     Ô Trang mẫu / Sơ đồ thửa (các level của trang mẫu và của sơ đồ thửa, mặc định theo tệp thông số, ví dụ 24,56,60,61,62
-     và 37,38,30) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút
-     Xoá xoá hết mọi phần tử trên các level của ô đó – phần tử công cụ vẽ và cả phần tử chép lại, ô (cell) có mọi thành
-     phần trên các level đó; phần tử bản đồ ở level khác không bị đụng tới. Chỉ có phần tử công cụ vẽ thì xoá luôn, có phần
-     tử khác thì hỏi lại kèm số phần tử. Hai ô tích chọn nhóm phần tử khi Lưu hồ sơ.
+     Ô Trang mẫu / Sơ đồ thửa (các level của trang mẫu và của sơ đồ thửa, mặc định theo tệp thông số, đã đổi sang level hồ
+     sơ – ví dụ 124,156,60,161,62 và 137,138,130) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global
+     Freeze – thì công cụ tự mở); nút Xoá xoá hết mọi phần tử trên các level của ô đó – phần tử công cụ vẽ và cả phần tử
+     chép lại, ô (cell) có mọi thành phần trên các level đó; phần tử bản đồ ở level khác không bị đụng tới. Level quy định
+     của bản đồ (ô ghi 61, 56… – cấu hình cũ): nút Xoá chỉ xoá phần tử công cụ đã vẽ trên level đó, không xoá hết. Chỉ có
+     phần tử công cụ vẽ thì xoá luôn, có phần tử khác thì hỏi lại kèm số phần tử. Hai ô tích chọn nhóm phần tử khi Lưu
+     hồ sơ.
      Thêm đối tượng (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn các đối tượng cần đưa vào sơ đồ (ranh
      cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn của chương trình bản vẽ rồi bấm: đối
      tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu đường), phần vượt khung cắt theo
