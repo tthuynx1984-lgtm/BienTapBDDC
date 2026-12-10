@@ -1,15 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.4",
+  "phienban": "2026.12.10.5",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.4.exe",
-  "kichthuoc": 2348795,
-  "sha256": "f6c1d5d829c7f42a5e1a60ef54c3060a6cce3569287c2e6854a1cb0fa9dfe124",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.5.exe",
+  "kichthuoc": 2350402,
+  "sha256": "d14b1ed250ff59f38395aaed28c249f7bf434e3f7cf08e1e49fa824294ff6e47",
   "thaydoi": [
-    "Hồ sơ (trích đo, phiếu, trích lục, bản vẽ tách / hợp thửa, Giấy chứng nhận) vẽ trên level riêng, không trùng level quy định của bản đồ địa chính (Thông tư 26/2024, Phụ lục số 21: level 1–59, 61, 63): 61 → 161, 57 → 157, 56 → 156, 37 → 137… (60, 62 giữ) – nút Xoá không còn xoá nhầm nội dung bản đồ",
-    "Phần chép từ tệp mẫu (khung, chữ, bảng) cũng sang level hồ sơ mới; trên level quy định của bản đồ nút Xoá chỉ xoá phần tử công cụ đã vẽ",
-    "Bảng level quy định sửa được: Thiết lập → 5. Hồ sơ → “Level quy định của bản đồ – hồ sơ không vẽ lên” (mặc định 1-59,61,63); sơ đồ ILIS xuất tệp riêng giữ level 10, 13, 2, 4",
-    "Trích đo: toạ độ góc khung như mẫu – ô góc (cạnh khung trong kéo tới khung ngoài), “565 | 500” sát khung ngoài, “2337” / “500” sát khung trong, đúng toạ độ thật của góc khung",
-    "Giữ các điểm mới của bản 2026.12.10.3: thanh Biên Tập gắn như hộp công cụ, kéo ra nổi tự co vừa đúng đủ"
+    "Lưu hồ sơ lấy cả các đối tượng bạn chép (Copy) hoặc vẽ thêm lên lớp vẽ hồ sơ (level của ô Trang mẫu / Sơ đồ thửa) trong vùng trang hồ sơ đang lưu – bản trước chỉ lưu phần tử công cụ đã vẽ",
+    "Không lấy nội dung bản đồ, phần tử của hồ sơ khác, đối tượng ngoài vùng trang hồ sơ, đối tượng chép lên level quy định của bản đồ; dòng trạng thái báo số đối tượng chép đã lưu",
+    "Giữ các điểm mới của bản 2026.12.10.4: hồ sơ vẽ trên level riêng tránh level quy định của bản đồ (61 → 161…), nút Xoá không xoá nhầm nội dung bản đồ; toạ độ góc khung trích đo như mẫu"
   ]
 }

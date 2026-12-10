@@ -1,8 +1,21 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.4) – Hồ sơ vẽ trên level riêng, không trùng level quy định của bản đồ địa chính; toạ độ góc khung trích đo như mẫu
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.5) – Lưu hồ sơ lấy cả các đối tượng đã chép lên lớp vẽ hồ sơ
+   - LƯU HỒ SƠ ĐỦ ĐỐI TƯỢNG CHÉP: bản trước nút Lưu hồ sơ chỉ lưu phần tử công cụ đã vẽ – các đối tượng bạn chép (Copy)
+     hoặc vẽ thêm lên lớp vẽ hồ sơ bằng công cụ của chương trình bản vẽ không có trong tệp hồ sơ đã lưu. Nay Lưu hồ sơ
+     lấy cả mọi phần tử nằm trên các level của ô Trang mẫu / Sơ đồ thửa (theo nhóm lớp đang chọn) trong vùng trang hồ sơ
+     đang lưu (khung trang, khung sơ đồ): chữ, đường, ô (cell) có mọi thành phần trên các level đó – như nút Xoá.
+     Lưu tất cả hồ sơ: lấy đối tượng chép trong vùng từng hồ sơ. Dòng trạng thái báo số đối tượng chép đã lưu.
+   - Không lấy: nội dung bản đồ trên level khác, phần tử công cụ đã vẽ cho hồ sơ khác, đối tượng nằm ngoài vùng trang
+     hồ sơ, đối tượng chép lên level quy định của bản đồ (1–59, 61, 63 – không phân biệt được với nội dung bản đồ; hồ sơ
+     lập từ bản 2026.12.10.4 đã nằm trên level hồ sơ riêng 1xx). Muốn chép đối tượng của bản đồ vào sơ đồ hồ sơ: dùng nút
+     Thêm đối tượng (tự đưa sang level sơ đồ, cắt theo khung) hoặc đổi level bản chép sang level hồ sơ.
+   - Giữ các điểm mới của bản 2026.12.10.4 (mục dưới): hồ sơ vẽ trên level riêng tránh level quy định của bản đồ, nút
+     Xoá không xoá nhầm nội dung bản đồ; toạ độ góc khung trích đo như mẫu.
+
+0-----------------------------------------------------------------------. BẢN 2026.12.10.4 – Hồ sơ vẽ trên level riêng, không trùng level quy định của bản đồ địa chính; toạ độ góc khung trích đo như mẫu
    - LEVEL HỒ SƠ TRÁNH LEVEL QUY ĐỊNH CỦA BẢN ĐỒ: theo Thông tư 26/2024/TT-BTNMT (sửa đổi, bổ sung bởi Thông tư
      23/2025/TT-BNNMT), Phụ lục số 21 "Bảng phân lớp, phân loại đối tượng bản đồ địa chính", level 1–59, 61, 63 dành cho
      nội dung bản đồ (60, 62 không quy định). Các mẫu hồ sơ (phiếu, trích lục, trích đo, bản vẽ tách thửa / hợp thửa,
@@ -1749,7 +1762,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      tới, bỏ điểm thẳng hàng. Bảng toạ độ điền bảng trang 1, dài hơn thì điền tiếp các bảng trang 2 (dòng đầu bảng sau
      nhắc lại đỉnh cuối bảng trước để đủ chiều dài cạnh). Chữ dài vượt mép trang tự thu hẹp bề rộng.
      Lưu hồ sơ (nút cạnh Lập hồ sơ): lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, theo nhóm
-     lớp Trang mẫu / Sơ đồ thửa đang chọn – hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (thư mục mẹ HoSo, tạo lần đầu khi
+     lớp Trang mẫu / Sơ đồ thửa đang chọn – gồm phần tử công cụ vẽ và cả đối tượng chép / vẽ thêm trên các level của nhóm
+     lớp đó trong vùng trang hồ sơ (không lấy level quy định của bản đồ, phần tử của hồ sơ khác) – hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (thư mục mẹ HoSo, tạo lần đầu khi
      lưu), tên <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được, nút Mở thư mục; bấm Lưu (Enter) thì lưu, hộp tự
      đóng (Esc: không lưu; tệp đã có thì hỏi ghi đè hay lưu tên mới).
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
