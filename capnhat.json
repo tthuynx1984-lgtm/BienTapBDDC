@@ -1,13 +1,13 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.7",
+  "phienban": "2026.12.10.8",
   "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.7.exe",
-  "kichthuoc": 2352489,
-  "sha256": "f5fc3aa0ec2423c71e977827dd274adc585f430d5c1a66130e5d8721eb8ae91e",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.8.exe",
+  "kichthuoc": 2352535,
+  "sha256": "5212d22c5fa8c31fe82dd1c43e37677664b3ead15c4886d64cbb069f54e0536e",
   "thaydoi": [
-    "Sửa lỗi trang mẫu hồ sơ không hiện đủ khi chọn vị trí đặt bản vẽ (chỉ còn khung nhỏ đi theo con trỏ) – xảy ra sau khi mở tệp khác rồi mở lại bản đồ: nay công cụ tự chép lại trang mẫu xem trước, hiện đủ chữ mẫu, bảng, khung",
-    "Không dựng được trang xem trước thì dòng trạng thái báo lý do (chỉ hiện khung trang, khung sơ đồ)",
-    "Giữ các điểm mới của bản 2026.12.10.6: bản đồ chính không thêm level quá 63, level + 100 chỉ trong tệp hồ sơ lưu ra; nút Xoá không xoá nhầm nội dung bản đồ; Lưu hồ sơ lấy đủ đối tượng chép"
+    "Nút Xoá cạnh ô Trang mẫu / Sơ đồ thửa xoá luôn, không còn hộp hỏi lại – dòng trạng thái ghi số phần tử đã xoá từng loại",
+    "Vẫn không xoá nhầm nội dung bản đồ: trên level quy định chỉ xoá phần tử công cụ vẽ và phần tử tạo sau khi lập hồ sơ trong vùng trang",
+    "Giữ các điểm mới của bản 2026.12.10.7: trang mẫu hiện đủ khi chọn vị trí đặt bản vẽ hồ sơ (cả sau khi mở lại bản đồ)"
   ]
 }

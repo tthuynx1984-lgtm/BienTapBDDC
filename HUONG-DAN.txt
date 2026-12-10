@@ -1,8 +1,17 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.7) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 10/12/2026 (2026.12.10.8) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.7) – Sửa lỗi trang mẫu không hiện đủ khi chọn vị trí đặt bản vẽ hồ sơ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.8) – Nút Xoá của hồ sơ xoá luôn, không hỏi lại
+   - NÚT XOÁ KHÔNG HIỆN HỘP HỎI: bấm Xoá cạnh ô Trang mẫu / Sơ đồ thửa là xoá ngay, không còn hộp "Xoá … phần tử?" phải
+     bấm Yes. Dòng trạng thái ghi số phần tử đã xoá từng loại (do công cụ vẽ, tạo sau khi lập hồ sơ trong vùng trang, phần
+     tử khác trên level hồ sơ); nhật ký log.txt cũng ghi.
+   - Vẫn không xoá nhầm nội dung bản đồ: trên level quy định của bản đồ (61, 56, 37…) chỉ xoá phần tử công cụ vẽ và phần
+     tử tạo sau khi lập hồ sơ nằm trọn trong vùng trang hồ sơ; nội dung bản đồ có trước không bị đụng.
+   - Giữ các điểm mới của bản 2026.12.10.7 (mục dưới): trang mẫu hiện đủ khi chọn vị trí đặt bản vẽ hồ sơ (cả sau khi mở
+     lại bản đồ).
+
+0--------------------------------------------------------------------------. BẢN 2026.12.10.7 – Sửa lỗi trang mẫu không hiện đủ khi chọn vị trí đặt bản vẽ hồ sơ
    - TRANG MẪU HIỆN ĐỦ KHI ĐẶT HỒ SƠ: bấm Lập hồ sơ, cả trang mẫu (chữ mẫu, bảng, khung) đi theo con trỏ để chọn vị trí.
      Bản trước: sau khi mở tệp khác (ví dụ mở tệp hồ sơ vừa lưu) rồi mở lại bản đồ, hoặc đóng, mở lại bản đồ cùng tên, công
      cụ vẫn dùng các phần tử mẫu đã nhớ của lần mở trước – chương trình bản vẽ không nhân bản được nữa (lỗi 0x80040C21), nên
@@ -1808,7 +1817,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Xoá xoá hết mọi phần tử trên các level của ô đó – phần tử công cụ vẽ và cả phần tử chép lại, ô (cell) có mọi thành
      phần trên các level đó; phần tử bản đồ ở level khác không bị đụng tới. Level quy định của bản đồ (61, 56, 37…): nút
      Xoá chỉ xoá phần tử công cụ đã vẽ và phần tử tạo sau khi lập hồ sơ nằm trọn trong vùng trang hồ sơ – nội dung bản đồ
-     có trước không bị xoá. Chỉ có phần tử công cụ vẽ thì xoá luôn, có phần tử khác thì hỏi lại kèm số phần tử. Level
+     có trước không bị xoá. Bấm là xoá luôn, không hỏi lại – dòng trạng thái ghi số phần tử từng loại. Level
      cộng 100 do bản 2026.12.10.4 – .5 thêm vào bản đồ chính tự bỏ khi không còn phần tử. Hai ô tích chọn nhóm phần tử
      khi Lưu hồ sơ.
      Thêm đối tượng (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn các đối tượng cần đưa vào sơ đồ (ranh
