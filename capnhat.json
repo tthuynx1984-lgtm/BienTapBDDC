@@ -1,13 +1,17 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.09.10",
-  "ngay": "09/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.09.10.exe",
-  "kichthuoc": 2332147,
-  "sha256": "9913f58b5e5380e5e77a5ed760f1f2611aff2922e5b8f1737eed7502cafd66e6",
+  "phienban": "2026.12.10",
+  "ngay": "10/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.10.exe",
+  "kichthuoc": 2337575,
+  "sha256": "4f58244ac1205c9b19c8ea2f7d80d007ddc1737fa315f56fd75e900d0ce31464",
   "thaydoi": [
-    "Nền màu loại đất và viền đen luôn hiện khi bật: lớp hiển thị của nền (Default) đang tắt trong khung nhìn thì công cụ tự bật lên (trước đây bật nền mà bản đồ không có màu)",
-    "Viền đen từng thửa của nền màu loại đất nét mảnh (lực nét 0) như ranh thửa – bản trước quá đậm",
-    "Giữ các điểm mới của bản 2026.12.09.9: thửa chọn giữ tô sáng ranh tới khi lập hồ sơ xong; chỉ tô sáng ranh, không tô, không chọn nhãn; viền đen từng thửa cùng nút nền màu"
+    "Thanh Biên Tập không còn phóng to che thanh tiêu đề, menu, thanh công cụ của chương trình bản vẽ khi kéo lên mép trên màn hình (bỏ nút phóng to)",
+    "Thanh Biên Tập gắn được vào mép trên hoặc mép dưới cửa sổ chương trình bản vẽ như thanh công cụ, nhớ chỗ đặt (Thiết lập → 6. Khởi động)",
+    "Trích đo Nghị định 49 (Mẫu 01, 02): sơ đồ có mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch chân; chữ loại đất không còn chồng số thửa, diện tích",
+    "Trích đo: toạ độ góc trên trái, góc dưới phải của khung là số tròn theo tỷ lệ (1:500 bội 10 m, 1:1000 bội 20 m), khung thu vừa số tròn, thửa giữa khung",
+    "Trích đo: trong khung có lưới toạ độ dấu +; mục ký xác nhận, thước tỷ lệ, ô thông tin đặt theo khung trích đo (Mẫu 02: dưới khung, trong bề rộng khung)",
+    "Trích đo: chữ trong mẫu và sơ đồ phông Times New Roman",
+    "Giữ các điểm mới của bản 2026.12.09.10: nền màu loại đất, viền đen luôn hiện khi bật (tự bật lớp Default); viền đen nét mảnh"
   ]
 }
