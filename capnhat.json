@@ -1,14 +1,15 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.11.2",
+  "phienban": "2026.12.11.3",
   "ngay": "11/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.11.2.exe",
-  "kichthuoc": 2355374,
-  "sha256": "870eee5bfd61d2062e6732ceb7baeedcfb12061c4dfed554219ccd3679db70af",
+  "tep": "CaiDat_BienTapBDDC_2026.12.11.3.exe",
+  "kichthuoc": 2356972,
+  "sha256": "65bf7e7f032377354665b6a72bd39b4e7add2eba62ae81affc3fb13bc5abf504",
   "thaydoi": [
-    "Hồ sơ theo mẫu (phiếu, trích lục, trích đo, bản vẽ tách / hợp thửa, Giấy chứng nhận) vẽ trên 4 level trống của bản đồ địa chính (Thông tư 26/2024 sửa đổi bởi Thông tư 23/2025): 44 thửa, 45 râu thửa, 60 số hiệu đỉnh và mốc đỉnh, 62 khối thông tin – không còn trùng level bản đồ",
-    "Áp dụng cả trên bản đồ chính và tệp hồ sơ lưu ra; ô Trang mẫu (62), Sơ đồ thửa (44,45,60) ghi sẵn; đổi bộ level ở Thiết lập → 5. Hồ sơ (để trống: theo level của mẫu như trước)",
-    "Sơ đồ ILIS: vẽ thẳng vào tệp lưu ra, bản đồ đang mở không thêm gì; tệp chỉ có 4 level 10, 13, 2, 4 (bỏ khung, bảng chiều dài, số hiệu đỉnh, mốc), mở tệp là hiện đủ",
-    "Giữ các điểm mới của bản 2026.12.11: khối thông tin trích đo mỗi người một dòng, thửa ba dòng, tên bảng \"Thửa số …: họ tên\""
+    "Sửa sơ đồ ILIS xuất ra tệp không có đối tượng: vẽ tạm trên bản đồ, chép sang tệp, xoá ngay – tệp có đủ ranh, số thửa, loại đất, diện tích (4 level 10, 13, 2, 4), bản đồ không còn gì",
+    "Thêm Sơ đồ in GCN (DGN): đủ ranh, nhãn, khung, bảng chiều dài cạnh, số hiệu đỉnh, mốc – tệp <tờ>-<thửa>_GCN.dgn trong HoSo\\SoDo-GCN (Kết xuất → Sơ đồ in GCN)",
+    "Tỷ lệ mặc định: trích đo 1:1000, các hồ sơ còn lại vừa khung (đặt lại khi mở bảng từ menu Kết xuất, khi chọn mẫu khác)",
+    "Tệp hồ sơ lưu ra dùng màu nền (bảng màu) của bản đồ đang mở",
+    "Giữ các điểm mới của bản 2026.12.11.2: hồ sơ vẽ trên level 44 thửa, 45 râu thửa, 60 số hiệu đỉnh – mốc đỉnh, 62 khối thông tin"
   ]
 }

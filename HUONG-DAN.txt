@@ -1,8 +1,28 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 11/12/2026 (2026.12.11.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 11/12/2026 (2026.12.11.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.2) – Chuẩn hoá level hồ sơ; sơ đồ ILIS chỉ lưu ở tệp, đúng 4 level
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.3) – Sửa sơ đồ ILIS rỗng; thêm sơ đồ in GCN; tỷ lệ mặc định; màu nền tệp hồ sơ
+   - SỬA SƠ ĐỒ ILIS XUẤT RA KHÔNG CÓ ĐỐI TƯỢNG (lỗi báo 11/12/2026 – tệp 208-246.dgn, 208-621.dgn rỗng): bản 2026.12.11.2
+     vẽ thẳng vào tệp lưu ra, chương trình bản vẽ không cho gán level của tệp đó cho phần tử mới (nhật ký báo "Bad
+     modelRef") nên tệp không có phần tử nào. Nay trở lại cách đã chạy được: vẽ tạm trên bản đồ, chép sang tệp lưu ra,
+     xoá ngay – xuất xong bản đồ không còn phần tử nào của sơ đồ, level nào vừa thêm (nếu có) cũng tự bỏ. Sơ đồ ILIS là
+     sơ đồ hình thể: đúng 4 level – ranh thửa và râu (10), số thửa, gạch ngang, số thửa liền kề (13), loại đất (2), diện
+     tích (4); các level này bật hiển thị trong tệp. Tệp lưu ra không chép được phần tử nào thì báo lỗi, không lưu tệp
+     rỗng.
+   - THÊM SƠ ĐỒ IN GCN (DGN): Kết xuất → Sơ đồ in GCN (DGN)…, hoặc ô Kết quả của bảng Hồ sơ thửa đất theo mẫu – sơ đồ in
+     Giấy chứng nhận đầy đủ đối tượng như các bản trước 2026.12.11.2: ranh, nhãn thửa, số thửa liền kề, khung sơ đồ, bảng
+     chiều dài cạnh, số hiệu đỉnh, mốc; đúng toạ độ VN-2000; tệp <tờ>-<thửa>_GCN.dgn trong thư mục HoSo\SoDo-GCN (không
+     ghi đè tệp sơ đồ ILIS <tờ>-<thửa>.dgn). Ảnh sơ đồ (PNG) vẽ như bản trước.
+   - TỶ LỆ MẶC ĐỊNH: trích đo mặc định tỷ lệ 1:1000; các hồ sơ còn lại (phiếu đo đạc chỉnh lý, trích lục, bản vẽ tách thửa /
+     hợp thửa, Giấy chứng nhận, sơ đồ ILIS, sơ đồ in GCN) mặc định Vừa khung sơ đồ. Ô Tỷ lệ đặt lại khi mở bảng từ menu Kết
+     xuất, khi chọn mẫu khác; vẫn chọn hoặc gõ tỷ lệ khác được trước khi bấm Lập hồ sơ / Thực hiện.
+   - MÀU NỀN TỆP HỒ SƠ THEO BẢN ĐỒ CHÍNH: tệp hồ sơ lưu ra (Lưu hồ sơ, Lưu ra tệp riêng, sơ đồ ILIS, sơ đồ in GCN) dùng bảng
+     màu của bản đồ đang mở – màu nền và màu các đối tượng như khi xem trên bản đồ, dù tệp nền chọn riêng có bảng màu khác.
+   - Giữ các điểm mới của bản 2026.12.11.2 (mục dưới): level hồ sơ chuẩn 44, 45, 60, 62; sơ đồ ILIS chỉ lưu ở tệp, đúng 4
+     level.
+
+0----------------------------------------------------------------------------------. BẢN 2026.12.11.2 – Chuẩn hoá level hồ sơ; sơ đồ ILIS chỉ lưu ở tệp, đúng 4 level
    - LEVEL HỒ SƠ CHUẨN: Thông tư 26/2024/TT-BTNMT, Phụ lục số 21 dành level 1–59, 61, 63 cho nội dung bản đồ địa chính;
      Thông tư 23/2025/TT-BNNMT (hiệu lực 01/7/2025, điểm b khoản 8 Điều 10) bãi bỏ địa giới huyện (level 44) và mốc địa
      giới huyện (level 45) trong phụ lục đó. Trong 63 level còn trống đúng 4 level: 44, 45, 60, 62. Mọi loại hồ sơ theo
@@ -1566,7 +1586,7 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
              Bảng tổng hợp PL16 · Danh sách thửa và thống kê (Excel) – toàn xã, lập từ tệp .gtp (mục 5b).
    KẾT XUẤT  Hồ sơ thửa đất theo mẫu… (mục 5c) · Phiếu đo đạc chỉnh lý thửa đất (mẫu DGN) · Trích lục bản đồ
              địa chính (mẫu DGN) · Trích đo bản đồ địa chính (mẫu DGN) · Bản vẽ tách thửa, hợp thửa đất (mẫu DGN) ·
-             Giấy chứng nhận (mẫu DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS (ảnh PNG) ·
+             Giấy chứng nhận (mẫu DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS (ảnh PNG) · Sơ đồ in GCN (DGN) ·
              Lập hồ sơ cho nhiều thửa · Shapefile (VN-2000) · GeoJSON (WGS84) · Toạ độ đỉnh thửa (thửa đang chọn / các
              thửa / cả tờ ra Excel .csv: tờ, thửa, loại đất, diện tích, điểm, X, Y, cạnh tới điểm sau; Google Earth .kml:
              ranh thửa toạ độ WGS84, thêm điểm đỉnh nếu chọn) ·
@@ -1889,8 +1909,9 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - LẬP HỒ SƠ THỬA ĐẤT: dòng đầu nhóm ghi thửa đang chọn (số thửa, tờ, diện tích, loại đất; nhiều thửa: các số thửa và
      thửa chính).
      Tỷ lệ (tỷ lệ sơ đồ, một ô): Vừa khung sơ đồ (thửa chiếm khoảng 2/3 khung sơ đồ) · Tỷ lệ chuẩn gần nhất (100, 200, 250,
-     500, 1000…, lấy tỷ lệ chuẩn nhỏ nhất vừa khung) · 1:N chọn trong danh sách hoặc gõ tỷ lệ khác (1:350 hoặc 350). Đang
-     dùng tỷ lệ cố định mà chọn tệp thông số khác thì ô lấy theo [TyLe] của tệp.
+     500, 1000…, lấy tỷ lệ chuẩn nhỏ nhất vừa khung) · 1:N chọn trong danh sách hoặc gõ tỷ lệ khác (1:350 hoặc 350). Mặc
+     định: trích đo 1:1000, các hồ sơ khác Vừa khung sơ đồ – đặt lại khi mở bảng từ menu Kết xuất, khi chọn mẫu khác.
+     Đang dùng tỷ lệ cố định mà chỉ chọn tệp thông số khác thì ô lấy theo [TyLe] của tệp.
      Vẽ toàn bộ thửa trong khung: vẽ mọi ranh thửa, nhãn các thửa trong khung (như mảnh trích đo); bỏ chọn (nên dùng):
      chỉ thửa lập hồ sơ – cạnh, mốc, số hiệu đỉnh, râu thửa, số thửa liền kề, nhãn thửa. Vẽ ranh quy hoạch: vẽ thêm
      đường quy hoạch (level [QuyHoach] của tệp thông số) cắt trong khung sơ đồ – dùng cho lập hồ sơ một thửa, nhiều thửa
@@ -1960,20 +1981,23 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      trên bản đồ mà không có phần tử bản đồ (khung trong, khung ngoài, level tên riêng của mẫu trích đo…). Ẩn hồ sơ / Hiện
      hồ sơ: ẩn / hiện các lớp hồ sơ theo từng khung nhìn (như hộp Level Display chế độ View Display).
    - XUẤT KẾT QUẢ (một thửa hay nhiều thửa chung một chỗ): Kết quả – Hồ sơ thửa đất (DGN) · Sơ đồ ILIS (DGN) · Sơ đồ ILIS
-     (ảnh PNG). Thửa đang chọn (mẫu nhiều thửa: các thửa đã chạm – một hồ sơ chung), hoặc Số thửa: 12, 15, 20-25 (mỗi thửa
+     (ảnh PNG) · Sơ đồ in GCN (DGN). Thửa đang chọn (mẫu nhiều thửa: các thửa đã chạm – một hồ sơ chung), hoặc Số thửa: 12, 15, 20-25 (mỗi thửa
      một hồ sơ; khoảng ghi bằng gạch nối; số thửa tạm có gạch nối như 45-1 có trên bản đồ thì lấy đúng thửa đó). Lưu ra
      tệp riêng (mỗi thửa một tệp – cho hồ sơ thửa đất): lập hồ sơ tại thửa, lưu ra tệp <tờ>-<thửa>.dgn trong thư mục của
      loại hồ sơ (thư mục mẹ HoSo) rồi xoá khỏi bản đồ trong một bước – thửa đang chọn: tệp đã có thì hỏi ghi đè; nhiều thửa:
      hộp hỏi trước ghi thư mục lưu, tệp cùng tên được ghi đè; bỏ tích thì vẽ hồ
      sơ lên bản đồ tại vị trí từng thửa. Sơ đồ ILIS: đúng toạ độ VN-2000, ranh thửa level 10, số thửa và gạch ngang level
      13, loại đất level 2, diện tích level 4 (gạch ngang dài đúng bằng chữ diện tích, vị trí như nhãn thửa địa chính),
-     nhãn là ô N_THUA / N_LIENKE. Tệp DGN chỉ có 4 level đó (vẽ thẳng vào tệp, bản đồ đang mở không thêm gì; 4 level
-     bật hiển thị trong tệp) – không có khung, bảng chiều dài cạnh, số hiệu đỉnh, mốc. Ảnh PNG 300 dpi đúng khổ khung
+     nhãn là ô N_THUA / N_LIENKE. Tệp DGN chỉ có 4 level đó (sơ đồ hình thể: vẽ tạm, chép sang tệp, xoá ngay – bản đồ
+     đang mở không còn gì; 4 level bật hiển thị trong tệp) – không có khung, bảng chiều dài cạnh, số hiệu đỉnh, mốc. Sơ đồ
+     in GCN (DGN): đủ đối tượng – ranh, nhãn, khung sơ đồ, bảng chiều dài cạnh, số hiệu đỉnh, mốc (level như sơ đồ trong
+     tệp thông số), tệp <tờ>-<thửa>_GCN.dgn. Ảnh PNG 300 dpi đúng khổ khung
      (không viền): sơ đồ thửa bên trái, bảng chiều dài cạnh "Đỉnh | Chiều dài (m)" bên phải (bật / tắt bằng BangChieuDai
-     trong tệp thông số). Sơ đồ ILIS luôn mỗi thửa một tệp <tờ>-<thửa> (thửa chính nếu đã chạm nhiều thửa), lưu
-     vào thư mục HoSo\SoDo-GCN. Chữ có dấu của bảng ghi theo phông đang dùng (phông .Vn: mã TCVN3; phông Unicode: Unicode).
+     trong tệp thông số). Sơ đồ ILIS, sơ đồ in GCN luôn mỗi thửa một tệp <tờ>-<thửa> (thửa chính nếu đã chạm nhiều thửa),
+     lưu vào thư mục HoSo\SoDo-GCN. Tệp DGN lưu ra dùng bảng màu (màu nền) của bản đồ đang mở. Chữ có dấu của bảng ghi theo phông đang dùng (phông .Vn: mã TCVN3; phông Unicode: Unicode).
      Bấm Thực hiện; đang chạy nhiều thửa thì bấm lần nữa (nút Dừng) để dừng. Menu Kết xuất → Sơ đồ ILIS
-     (DGN) / Sơ đồ ILIS (ảnh PNG) / Lập hồ sơ cho nhiều thửa mở bảng và chọn sẵn kết quả, cách chọn thửa.
+     (DGN) / Sơ đồ ILIS (ảnh PNG) / Sơ đồ in GCN (DGN) / Lập hồ sơ cho nhiều thửa mở bảng và chọn sẵn kết quả, cách chọn
+     thửa (sơ đồ: tỷ lệ Vừa khung sơ đồ).
    - An toàn: công cụ chỉ chép cả phần tử của mẫu (ô, khối chữ giữ nguyên, không sửa thành phần bên trong), đổi chữ của
      chữ rời. Nếu chương trình bản vẽ dừng giữa lúc vẽ hồ sơ, lần sau công cụ tự đổi sang cách chép thứ hai và ghi
      nhật ký vào log.txt (gửi bằng Hệ thống → Báo lỗi cần sửa).
