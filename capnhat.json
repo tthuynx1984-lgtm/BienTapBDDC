@@ -1,14 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.11",
+  "phienban": "2026.12.11.2",
   "ngay": "11/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.11.exe",
-  "kichthuoc": 2350056,
-  "sha256": "a32d1c6994da55dc39c841c32a12ddca4dbe701921b0767c4f2abe16305c661a",
+  "tep": "CaiDat_BienTapBDDC_2026.12.11.2.exe",
+  "kichthuoc": 2355374,
+  "sha256": "870eee5bfd61d2062e6732ceb7baeedcfb12061c4dfed554219ccd3679db70af",
   "thaydoi": [
-    "Trích đo: người sử dụng đất mỗi người một dòng – họ tên, năm sinh, loại giấy tờ, số giấy tờ; vợ chồng, nhiều chủ mỗi người một dòng, dòng tiếp theo là địa chỉ thường trú",
-    "Trích đo: thông tin thửa đất ba dòng – số tờ, số thửa, diện tích; mục đích sử dụng ghi diện tích từng loại đất; địa chỉ thửa đất",
-    "Trích đo: tên bảng tọa độ ghi \"Thửa số …: họ tên người sử dụng\" đúng như phần thông tin; trang 1 không đủ chỗ thì sang trang 2, bảng xếp tiếp chỗ trống trang 2 rồi trang 3",
-    "Giữ các điểm mới của bản 2026.12.10.13: bảng tọa độ xếp tiếp vào chỗ trống trang 2"
+    "Hồ sơ theo mẫu (phiếu, trích lục, trích đo, bản vẽ tách / hợp thửa, Giấy chứng nhận) vẽ trên 4 level trống của bản đồ địa chính (Thông tư 26/2024 sửa đổi bởi Thông tư 23/2025): 44 thửa, 45 râu thửa, 60 số hiệu đỉnh và mốc đỉnh, 62 khối thông tin – không còn trùng level bản đồ",
+    "Áp dụng cả trên bản đồ chính và tệp hồ sơ lưu ra; ô Trang mẫu (62), Sơ đồ thửa (44,45,60) ghi sẵn; đổi bộ level ở Thiết lập → 5. Hồ sơ (để trống: theo level của mẫu như trước)",
+    "Sơ đồ ILIS: vẽ thẳng vào tệp lưu ra, bản đồ đang mở không thêm gì; tệp chỉ có 4 level 10, 13, 2, 4 (bỏ khung, bảng chiều dài, số hiệu đỉnh, mốc), mở tệp là hiện đủ",
+    "Giữ các điểm mới của bản 2026.12.11: khối thông tin trích đo mỗi người một dòng, thửa ba dòng, tên bảng \"Thửa số …: họ tên\""
   ]
 }

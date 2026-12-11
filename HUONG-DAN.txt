@@ -1,8 +1,41 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 11/12/2026 (2026.12.11) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 11/12/2026 (2026.12.11.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11) – Trích đo: chuẩn hoá khối thông tin người sử dụng đất, thửa đất
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.2) – Chuẩn hoá level hồ sơ; sơ đồ ILIS chỉ lưu ở tệp, đúng 4 level
+   - LEVEL HỒ SƠ CHUẨN: Thông tư 26/2024/TT-BTNMT, Phụ lục số 21 dành level 1–59, 61, 63 cho nội dung bản đồ địa chính;
+     Thông tư 23/2025/TT-BNNMT (hiệu lực 01/7/2025, điểm b khoản 8 Điều 10) bãi bỏ địa giới huyện (level 44) và mốc địa
+     giới huyện (level 45) trong phụ lục đó. Trong 63 level còn trống đúng 4 level: 44, 45, 60, 62. Mọi loại hồ sơ theo
+     mẫu DGN (phiếu đo đạc chỉnh lý, trích lục, trích đo, bản vẽ tách thửa / hợp thửa, Giấy chứng nhận) vẽ trên 4 level
+     này, mỗi nhóm một level riêng:
+       + Level 44 – THỬA: cạnh thửa, nhãn thửa (số thửa, gạch ngang, loại đất, diện tích), chiều dài cạnh, ranh cũ khi
+         hợp thửa.
+       + Level 45 – RÂU THỬA: râu thửa, số thửa liền kề, ranh và nhãn thửa khác trong khung (vẽ toàn bộ thửa trong khung),
+         ranh quy hoạch trên sơ đồ, đối tượng lấy vào sơ đồ (nút Thêm đối tượng).
+       + Level 60 – SỐ HIỆU ĐỈNH VÀ MỐC ĐỈNH.
+       + Level 62 – KHỐI THÔNG TIN: khung, chữ, nội dung điền của trang mẫu; thông tin người sử dụng đất, thửa đất; bảng
+         toạ độ, kích thước cạnh; khung, lưới toạ độ của mảnh trích đo.
+     Áp dụng cả trên bản đồ chính đang mở lẫn tệp hồ sơ lưu ra (không còn đổi level cộng 100, không thêm level nào quá 63).
+     Ô Trang mẫu (62) và Sơ đồ thửa (44,45,60) của bảng hồ sơ ghi sẵn, chỉ đọc; nút Xoá, Lưu hồ sơ, Ẩn / Hiện hồ sơ,
+     Ẩn / Hiện bản đồ theo các level này. Bản đồ có sẵn phần tử trên level 44, 45, 60, 62 (ví dụ địa giới huyện cũ trên
+     bản đồ lập trước 7/2025) thì công cụ cảnh báo trước khi lập hồ sơ như trước – chuyển các phần tử đó sang level khác.
+   - Đổi bộ level ở Hệ thống → Thiết lập → 5. Hồ sơ → "Level hồ sơ: thửa, râu thửa, đỉnh, thông tin" (ghi đủ 4 level theo
+     thứ tự: thửa, râu thửa, số hiệu đỉnh và mốc đỉnh, khối thông tin – mặc định 44,45,60,62); để trống thì vẽ theo level của từng mẫu như bản trước. Bảng
+     "Level quy định của bản đồ" mặc định mới 1-43,46-59,61,63 (thiết lập còn ghi mặc định cũ 1-59,61,63 tự đổi).
+   - Phần tử của trang mẫu chép sang level 62 rồi đọc lại chữ: chữ có dấu bị hỏng khi đổi level (chương trình bản vẽ dùng
+     phông 8 bit) thì đặt lại phần tử đó ở level của mẫu; ô (cell), khối chữ của mẫu giữ level của mẫu (đổi thành phần tại
+     chỗ làm chương trình bản vẽ dừng đột ngột). Level của mẫu mà chương trình bản vẽ thêm vào bản đồ khi chép mẫu (Level
+     56, hsktTemplate…) không còn phần tử thì tự bỏ – bản đồ chính chỉ có level của nó và 4 level hồ sơ.
+   - SƠ ĐỒ ILIS CHỈ LƯU Ở TỆP, ĐÚNG 4 LEVEL CŨ: sơ đồ ILIS (DGN) vẽ thẳng vào tệp lưu ra trong HoSo\SoDo-GCN – bản đồ đang mở
+     không thêm phần tử, không thêm level nào (bản trước vẽ tạm lên bản đồ rồi chép sang tệp, xoá). Tệp ILIS chỉ có ranh
+     thửa và râu (level 10), số thửa và gạch ngang (13, cả số thửa liền kề), loại đất (2), diện tích (4) để đồng bộ với
+     phần mềm ILIS – không còn khung sơ đồ, bảng chiều dài cạnh, số hiệu đỉnh, mốc. Trong tệp ILIS 4 level này bật hiển
+     thị, mở băng (tệp nền là bản sao trống của bản đồ – level bản đồ đang tắt khi chép thì nay vẫn hiện) – mở tệp là thấy
+     đủ sơ đồ. Ảnh sơ đồ ILIS (PNG) vẽ như bản trước.
+   - Giữ các điểm mới của bản 2026.12.11 (mục dưới): khối thông tin trích đo mỗi người một dòng, thửa ba dòng, tên bảng
+     "Thửa số …: họ tên".
+
+0---------------------------------------------------------------------------------. BẢN 2026.12.11 – Trích đo: chuẩn hoá khối thông tin người sử dụng đất, thửa đất
    - NGƯỜI SỬ DỤNG ĐẤT MỖI NGƯỜI MỘT DÒNG: mỗi mục ghi họ tên, năm sinh, loại giấy tờ và số giấy tờ (ví dụ "Hộ ông Nguyễn
      Văn A, sinh năm 1960, CCCD số …"); nhiều chủ hoặc vợ chồng thì mỗi người một dòng – tệp ghi chung hai vợ chồng một ô
      họ tên ("A, B" hoặc "A và B") cũng tách thành hai dòng; dòng tiếp theo là địa chỉ thường trú. Không ghi ngày cấp, nơi
@@ -1898,13 +1931,14 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      Lưu hồ sơ (nút cạnh Lập hồ sơ): lưu hồ sơ vừa lập (hoặc tất cả hồ sơ đang có trên bản đồ) ra tệp DGN riêng, theo nhóm
      lớp Trang mẫu / Sơ đồ thửa đang chọn – gồm phần tử công cụ vẽ và cả đối tượng chép / vẽ thêm trên các level của nhóm
      lớp đó trong vùng trang hồ sơ (level quy định của bản đồ: đối tượng tạo sau khi lập hồ sơ nằm trọn trong vùng trang;
-     không lấy nội dung bản đồ có trước, phần tử của hồ sơ khác); trong tệp lưu ra level trùng level quy định đổi sang
-     level cộng 100 (61 → 161…) – hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (thư mục mẹ HoSo, tạo lần đầu khi
+     không lấy nội dung bản đồ có trước, phần tử của hồ sơ khác); tệp lưu ra giữ level hồ sơ chuẩn 44, 45, 60, 62 (phần
+     tử còn trên level quy định của bản đồ – ô, khối chữ của mẫu – trong tệp đổi sang level cộng 100: 61 → 161…) – hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (thư mục mẹ HoSo, tạo lần đầu khi
      lưu), tên <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được, nút Mở thư mục; bấm Lưu (Enter) thì lưu, hộp tự
      đóng (Esc: không lưu; tệp đã có thì hỏi ghi đè hay lưu tên mới).
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
-     Ô Trang mẫu / Sơ đồ thửa (các level của trang mẫu và của sơ đồ thửa, mặc định theo tệp thông số, ví dụ 24,56,60,61,62
-     và 37,38,30) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút
+     Ô Trang mẫu / Sơ đồ thửa (level hồ sơ chuẩn – Trang mẫu 62 khối thông tin, Sơ đồ thửa 44 thửa, 45 râu thửa, 60 số hiệu
+     đỉnh và mốc, chỉ đọc, đổi ở Thiết lập 5. Hồ sơ; Thiết lập để trống level hồ sơ thì các level của trang mẫu và của sơ
+     đồ thửa theo tệp thông số, ví dụ 24,56,60,61,62 và 37,38,30) – các lớp này luôn hiện khi lập hồ sơ (đang tắt hay đóng băng – Global Freeze – thì công cụ tự mở); nút
      Xoá xoá hết mọi phần tử trên các level của ô đó – phần tử công cụ vẽ và cả phần tử chép lại, ô (cell) có mọi thành
      phần trên các level đó; phần tử bản đồ ở level khác không bị đụng tới. Level quy định của bản đồ (61, 56, 37…): nút
      Xoá chỉ xoá phần tử công cụ đã vẽ và phần tử tạo sau khi lập hồ sơ nằm trọn trong vùng trang hồ sơ – nội dung bản đồ
@@ -1913,7 +1947,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      khi Lưu hồ sơ.
      Thêm đối tượng (bổ sung sơ đồ cho đủ) – sau khi lập hồ sơ, bấm Hiện bản đồ, chọn các đối tượng cần đưa vào sơ đồ (ranh
      cũ, mương, đường, chữ ghi chú… – có thể chọn nhiều, giữ Ctrl) bằng công cụ chọn của chương trình bản vẽ rồi bấm: đối
-     tượng trong khung sơ đồ được chép sang level sơ đồ (RauThua, giữ màu, nét, kiểu đường), phần vượt khung cắt theo
+     tượng trong khung sơ đồ được chép sang level râu thửa (45 – level hồ sơ chuẩn; Thiết lập để trống: RauThua của tệp thông
+     số), giữ màu, nét, kiểu đường, phần vượt khung cắt theo
      khung; xoá cùng hồ sơ, lưu cùng tệp hồ sơ. Chưa lập hồ sơ (đối tượng không nằm trong khung sơ đồ nào): vùng / đường
      khép kín đang chọn làm thửa lập hồ sơ.
      Ẩn bản đồ / Hiện bản đồ (một nút bật tắt, chữ trên nút đổi theo trạng thái): công cụ chỉ bật lớp hồ sơ và các lớp bản
@@ -1932,9 +1967,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      hộp hỏi trước ghi thư mục lưu, tệp cùng tên được ghi đè; bỏ tích thì vẽ hồ
      sơ lên bản đồ tại vị trí từng thửa. Sơ đồ ILIS: đúng toạ độ VN-2000, ranh thửa level 10, số thửa và gạch ngang level
      13, loại đất level 2, diện tích level 4 (gạch ngang dài đúng bằng chữ diện tích, vị trí như nhãn thửa địa chính),
-     nhãn là ô N_THUA / N_LIENKE; sơ đồ thửa bên trái, bảng chiều dài cạnh "Đỉnh | Chiều dài (m)" bên phải (bật / tắt
-     bằng BangChieuDai trong tệp thông số), khung trên level khung sơ đồ ([Levels] LevelKhungSoDoHinhThe); ảnh PNG 300 dpi
-     đúng khổ khung (không viền). Sơ đồ ILIS luôn mỗi thửa một tệp <tờ>-<thửa> (thửa chính nếu đã chạm nhiều thửa), lưu
+     nhãn là ô N_THUA / N_LIENKE. Tệp DGN chỉ có 4 level đó (vẽ thẳng vào tệp, bản đồ đang mở không thêm gì; 4 level
+     bật hiển thị trong tệp) – không có khung, bảng chiều dài cạnh, số hiệu đỉnh, mốc. Ảnh PNG 300 dpi đúng khổ khung
+     (không viền): sơ đồ thửa bên trái, bảng chiều dài cạnh "Đỉnh | Chiều dài (m)" bên phải (bật / tắt bằng BangChieuDai
+     trong tệp thông số). Sơ đồ ILIS luôn mỗi thửa một tệp <tờ>-<thửa> (thửa chính nếu đã chạm nhiều thửa), lưu
      vào thư mục HoSo\SoDo-GCN. Chữ có dấu của bảng ghi theo phông đang dùng (phông .Vn: mã TCVN3; phông Unicode: Unicode).
      Bấm Thực hiện; đang chạy nhiều thửa thì bấm lần nữa (nút Dừng) để dừng. Menu Kết xuất → Sơ đồ ILIS
      (DGN) / Sơ đồ ILIS (ảnh PNG) / Lập hồ sơ cho nhiều thửa mở bảng và chọn sẵn kết quả, cách chọn thửa.
