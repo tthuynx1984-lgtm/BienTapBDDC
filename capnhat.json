@@ -1,13 +1,14 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.10.13",
-  "ngay": "10/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.10.13.exe",
-  "kichthuoc": 2348205,
-  "sha256": "3626f04d96fa99ad8e3edcc8397378eb25813922cd80ed4da396a075c803f951",
+  "phienban": "2026.12.11",
+  "ngay": "11/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.11.exe",
+  "kichthuoc": 2350056,
+  "sha256": "a32d1c6994da55dc39c841c32a12ddca4dbe701921b0767c4f2abe16305c661a",
   "thaydoi": [
-    "Trích đo nhiều thửa: bảng tọa độ, kích thước cạnh xếp tiếp vào chỗ trống dưới phần chữ của trang thông tin A4 dọc, bảng không đủ chỗ mới sang trang A4 ngang",
-    "Dòng \"- Tọa độ, kích thước cạnh\" ghi thửa nào xem trang sau",
-    "Giữ các điểm mới của bản 2026.12.10.12: trang thông tin A4 dọc ghi nối tiếp từ đầu trang"
+    "Trích đo: người sử dụng đất mỗi người một dòng – họ tên, năm sinh, loại giấy tờ, số giấy tờ; vợ chồng, nhiều chủ mỗi người một dòng, dòng tiếp theo là địa chỉ thường trú",
+    "Trích đo: thông tin thửa đất ba dòng – số tờ, số thửa, diện tích; mục đích sử dụng ghi diện tích từng loại đất; địa chỉ thửa đất",
+    "Trích đo: tên bảng tọa độ ghi \"Thửa số …: họ tên người sử dụng\" đúng như phần thông tin; trang 1 không đủ chỗ thì sang trang 2, bảng xếp tiếp chỗ trống trang 2 rồi trang 3",
+    "Giữ các điểm mới của bản 2026.12.10.13: bảng tọa độ xếp tiếp vào chỗ trống trang 2"
   ]
 }

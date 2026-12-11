@@ -1,8 +1,25 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 10/12/2026 (2026.12.10.13) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 11/12/2026 (2026.12.11) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.10.13) – Trích đo nhiều thửa: bảng tọa độ xếp tiếp vào chỗ trống trang 2
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11) – Trích đo: chuẩn hoá khối thông tin người sử dụng đất, thửa đất
+   - NGƯỜI SỬ DỤNG ĐẤT MỖI NGƯỜI MỘT DÒNG: mỗi mục ghi họ tên, năm sinh, loại giấy tờ và số giấy tờ (ví dụ "Hộ ông Nguyễn
+     Văn A, sinh năm 1960, CCCD số …"); nhiều chủ hoặc vợ chồng thì mỗi người một dòng – tệp ghi chung hai vợ chồng một ô
+     họ tên ("A, B" hoặc "A và B") cũng tách thành hai dòng; dòng tiếp theo là địa chỉ thường trú. Không ghi ngày cấp, nơi
+     cấp giấy tờ (muốn ghi thì đặt NgayCapGiayTo, NoiCapGiayTo = True trong tệp .ini của mẫu, mục [KhoiThongTin]).
+   - THỬA ĐẤT BA DÒNG: "+ Tờ bản đồ số …, thửa đất số …, diện tích … m²"; "Mục đích sử dụng: … (ký hiệu) … m²" ghi diện
+     tích từng loại đất (một loại đất: diện tích thửa); "Địa chỉ thửa đất: …". Thời hạn, nguồn gốc sử dụng không ghi (đặt
+     ThoiHan, NguonGoc = True thì thêm dòng).
+   - TÊN BẢNG GHI NGƯỜI SỬ DỤNG: mỗi bảng tọa độ, kích thước cạnh ghi "Thửa số 123: Nguyễn Văn A" – họ tên đúng như phần
+     thông tin ở trang 1, 2 (vợ chồng, nhiều chủ: các họ tên cách dấu phẩy; tên dài thì xuống dòng, họ tên không bị tách).
+   - Thông tin ghi ở trang 1, không đủ chỗ thì chuyển sang trang 2; bảng tọa độ xếp tiếp chỗ trống trang 2, không đủ thì
+     sang trang 3 (như bản trước). Ít bảng thì các cột bảng ở trang 2 đặt giữa khung. Họ tên, "sinh năm …", "xã …", "tỉnh …"
+     không bị tách giữa hai dòng.
+   - Mẫu trích đo Nghị định 49 có sẵn (thư mục MauHoSo) cập nhật tệp .ini theo cách ghi mới. Mẫu bạn đã chép ra nơi khác
+     thì sửa mục [KhoiThongTin]: NgayCapGiayTo=False, ThoiHan=False, NguonGoc=False.
+   - Giữ các điểm mới của bản 2026.12.10.13 (mục dưới): bảng tọa độ xếp tiếp vào chỗ trống trang 2.
+
+0--------------------------------------------------------------------------------. BẢN 2026.12.10.13 – Trích đo nhiều thửa: bảng tọa độ xếp tiếp vào chỗ trống trang 2
    - BẢNG XẾP TIẾP Ở TRANG 2: trang thông tin A4 dọc còn chỗ trống dưới phần chữ thì các bảng tọa độ, kích thước cạnh xếp
      tiếp ngay dưới dòng "- Tọa độ, kích thước cạnh" (trong khung, cỡ đủ, theo thứ tự thửa – cột trái từ trên xuống rồi
      sang cột phải); bảng nào không đủ chỗ mới sang trang bảng A4 ngang. Đủ chỗ cho mọi bảng thì không cần trang 3.
@@ -1826,9 +1843,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      thước tỷ lệ dời nguyên khối, khoảng trống giữa các khối co theo cùng tỉ lệ; khung trang dời nửa đoạn thu cho nội dung
      giữa trang; có dấu + mà khung không có giao điểm lưới thì chọn góc tròn khác / bước nhỏ hơn); khung khối thông tin
      (LevelKhungThongTin – thường 26): phần minh hoạ trong khung này không vẽ, công cụ viết theo tệp thuộc tính – mục
-     [KhoiThongTin]: NguoiSuDung (người sử dụng đất; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh; NgayCapGiayTo; NoiCapGiayTo
-     – mặc định False; DiaChiChu – dòng "Địa chỉ thường trú"), ThongTinThua (dòng thửa đất số, tờ, diện tích; MucDich,
-     ThoiHan, NguonGoc), DiaChi, BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong,
+     [KhoiThongTin]: NguoiSuDung (người sử dụng đất, mỗi người một dòng; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh;
+     NgayCapGiayTo, NoiCapGiayTo – mặc định False; DiaChiChu – dòng "Địa chỉ thường trú" sau các người), ThongTinThua (mỗi thửa
+     ba dòng: tờ, số thửa, diện tích – MucDich: mục đích sử dụng ghi diện tích từng loại đất – DiaChi: địa chỉ thửa đất;
+     ThoiHan, NguonGoc – mặc định False), BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong,
      CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level – bảng không đủ chỗ trong ô thì vẽ ở trang bảng A4 ngang
      (bên phải trang 1, cỡ bảng theo các số trên, thu dần tới 70 % cho vừa một trang); chữ không vừa ô thì phần còn lại ở
      trang A4 dọc (cỡ chữ ChieuCaoChu). [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
