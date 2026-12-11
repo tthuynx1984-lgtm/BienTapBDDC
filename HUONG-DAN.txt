@@ -1,8 +1,36 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 11/12/2026 (2026.12.11.3) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 11/12/2026 (2026.12.11.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.3) – Sửa sơ đồ ILIS rỗng; thêm sơ đồ in GCN; tỷ lệ mặc định; màu nền tệp hồ sơ
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.4) – Sửa 4 lỗi báo: màu nền hồ sơ, sơ đồ ILIS, trích đo; tạo tệp thuộc tính mới; tìm nhanh xã
+   - MÀU NỀN TỆP HỒ SƠ THEO BẢN ĐỒ ĐỊA CHÍNH (lỗi báo 11/12/2026 – hồ sơ xuất ra vẫn nền đen): bản 2026.12.11.3 gắn bảng màu
+     của bản đồ vào tệp đang mở ngầm nhưng chương trình bản vẽ không ghi bảng màu đó xuống tệp. Nay tệp nền chọn riêng (ví
+     dụ tệp nền của mẫu tách / hợp thửa) có màu nền hoặc bảng màu khác bản đồ thì hồ sơ lưu bằng bản sao trống của bản đồ
+     đang mở – đúng màu nền, bảng màu của bản đồ. Áp dụng cho Lưu hồ sơ, Lưu ra tệp riêng, sơ đồ ILIS, sơ đồ in GCN; dòng
+     trạng thái, nhật ký ghi "tệp nền … màu nền #… khác bản đồ #… – lưu bằng bản sao trống của bản đồ".
+   - LƯU HỒ SƠ CHỌN ĐƯỢC NƠI LƯU: hộp Lưu hồ sơ thêm nút "Chọn nơi lưu…" (hộp lưu tệp của Windows) – chọn thư mục, tên tệp
+     tuỳ ý; thư mục chọn chưa có thì tạo khi lưu. Không chọn thì lưu vào thư mục của loại hồ sơ như trước.
+   - SƠ ĐỒ ILIS: bỏ râu thửa lân cận, bỏ số thửa lân cận – tệp chỉ còn ranh thửa (level 10) và nhãn thửa: số thửa, gạch
+     ngang (13), loại đất (2), diện tích (4). Ảnh sơ đồ ILIS (PNG) giữ như trước.
+   - TRÍCH ĐO – TRANG BẢNG (trang 2, 3…): khung bao các bảng cả trang A4, lề đều bốn cạnh (1,25 cm), không co theo số bảng;
+     tên trang, dòng "(Kèm theo trích đo …)" ở đầu khung, các bảng trong khung. Khung in trang 2, 3 cùng level với khung in
+     trang 1 (level khung trang của mẫu; level hồ sơ chuẩn: 62). Trừ khung trích đo, các khung khác (khung bao bảng, khung
+     khối thông tin vẽ lại) nét mảnh.
+   - TRÍCH ĐO – NGƯỜI SỬ DỤNG ĐẤT: hộ gia đình, vợ chồng chỉ ghi một người đại diện, ưu tiên người chồng (chủ hộ) – ví dụ
+     "Hộ ông Nguyễn Văn A, sinh năm …, CCCD số …"; đồng sử dụng (nhiều người, nhiều bản ghi chủ) thì ghi đủ từng người,
+     mỗi người một dòng. Tên chủ ghi đầy đủ, không cắt ký tự, tự xuống dòng theo bề rộng khung; tên bảng toạ độ "Thửa số …:
+     <người đại diện>". Lưu ý: tệp thuộc tính cũ có ô họ tên dài đúng 30 ký tự (dữ liệu nhập trước đã bị cắt) – công cụ
+     chọn người có tên đầy đủ trong ô đó.
+   - KẾT NỐI THUỘC TÍNH – TẠO TỆP MỚI: hộp "Kết nối tệp thuộc tính" thêm nút "Tạo tệp mới…" – tạo tệp .gtp mới đúng cấu trúc
+     (đủ các bảng, cột) và danh mục (loại đất, giấy tờ, địa chỉ…) theo một tệp .gtp có sẵn làm mẫu; dữ liệu thửa, chủ, giấy
+     chứng nhận để trống, giữ đơn vị hành chính của tệp mẫu, số tờ theo tờ đang mở. Tạo xong bấm Kết nối để dùng (mục 2b).
+   - THIẾT LẬP ĐƠN VỊ HÀNH CHÍNH THEO CHÍNH QUYỀN 2 CẤP: danh sách 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu (cập nhật
+     đến 20/9/2026); ô Xã / phường / đặc khu sổ xuống các xã của tỉnh đang chọn – gõ vài chữ (không dấu cũng được) hoặc mã
+     xã để tìm nhanh; chọn một xã thì tự ghi mã xã, bỏ trống huyện (mục 2c).
+   - Giữ các điểm mới của bản 2026.12.11.3 (mục dưới): sơ đồ in GCN đủ đối tượng; tỷ lệ mặc định trích đo 1:1000, hồ sơ
+     khác vừa khung; sơ đồ ILIS vẽ tạm, chép sang tệp, xoá ngay.
+
+0-----------------------------------------------------------------------------------. BẢN 2026.12.11.3 – Sửa sơ đồ ILIS rỗng; thêm sơ đồ in GCN; tỷ lệ mặc định; màu nền tệp hồ sơ
    - SỬA SƠ ĐỒ ILIS XUẤT RA KHÔNG CÓ ĐỐI TƯỢNG (lỗi báo 11/12/2026 – tệp 208-246.dgn, 208-621.dgn rỗng): bản 2026.12.11.2
      vẽ thẳng vào tệp lưu ra, chương trình bản vẽ không cho gán level của tệp đó cho phần tử mới (nhật ký báo "Bad
      modelRef") nên tệp không có phần tử nào. Nay trở lại cách đã chạy được: vẽ tạm trên bản đồ, chép sang tệp lưu ra,
@@ -1541,6 +1569,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Lựa chọn được nhớ riêng cho từng tờ bản đồ; lần sau bảng chọn sẵn tệp đó. Bỏ dấu "Hỏi lại mỗi khi mở
      tờ bản đồ" thì lần sau công cụ tự kết nối tệp đã chọn (hoặc tệp cùng tên), không hỏi; bật lại trong
      Thiết lập → 7. Tệp thuộc tính → "Hỏi kết nối tệp thuộc tính khi mở bản đồ".
+   - Nút "Tạo tệp mới…": tạo tệp thuộc tính .gtp mới đúng cấu trúc (đủ các bảng, cột) và danh mục (loại đất, giấy tờ, địa
+     chỉ…) theo tệp .gtp đang chọn trong bảng (chưa chọn tệp nào thì chọn một tệp làm mẫu); dữ liệu thửa, chủ, giấy chứng
+     nhận để trống; giữ đơn vị hành chính của tệp mẫu, số tờ theo tờ đang mở. Tạo xong tệp mới được chọn sẵn – bấm Kết nối
+     để dùng. Không ghi đè tệp đang kết nối; ghi đè tệp khác thì tệp cũ giữ lại thành <tên>.gtp.bak.
    - Chuyển sang tờ khác: tệp thuộc tính của tờ trước được lưu (theo thiết lập lưu thẳng) và ngắt, để không nối
      nhầm thửa. Tệp có nhiều tờ: công cụ hỏi tờ ứng với bản đồ đang mở.
    - Đơn vị hành chính tự lấy theo tệp thuộc tính khi kết nối (tên xã, huyện, tỉnh, mã xã) nếu tệp thuộc xã khác
@@ -1552,6 +1584,11 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
    - Tỉnh / thành phố (chọn trong danh sách 34 đơn vị cấp tỉnh hoặc gõ), Huyện / quận (để trống nếu không còn
      dùng – từ 01/7/2025 chính quyền địa phương 2 cấp), Xã / phường / đặc khu, Mã đơn vị hành chính cấp xã,
      Tờ bản đồ số (của tờ đang mở), Tỷ lệ, Kinh tuyến trục, Cơ quan in trên hồ sơ.
+   - Tìm nhanh xã: danh sách 34 tỉnh, thành phố và 3.321 xã, phường, đặc khu theo chính quyền địa phương 2 cấp (cập nhật đến
+     20/9/2026). Chọn tỉnh, ô Xã / phường / đặc khu sổ xuống các xã của tỉnh đó – gõ vài chữ tên (không dấu cũng được) hoặc
+     mã xã thì danh sách lọc ngay; chọn một dòng thì ghi tên xã, mã xã, bỏ trống huyện. Chưa chọn tỉnh (hoặc tên tỉnh không
+     có trong danh sách): tìm trong cả nước, dòng ghi kèm tên tỉnh, chọn thì điền luôn tỉnh. Danh sách lấy theo bộ dữ liệu
+     mở vietnamese-provinces-database (ThangLeQuoc, giấy phép MIT).
    - Nút "Lấy theo tệp thuộc tính": điền tên xã, huyện, tỉnh, mã xã, số tờ theo tệp .gtp đang kết nối.
    - Gõ thiếu cấp (ví dụ "Hợp Thịnh") công cụ tự thêm ("xã Hợp Thịnh"). Tên đơn vị dùng để vẽ khung bản đồ,
      in sổ sách và in trên các mẫu hồ sơ (ô Đơn vị hành chính, Cơ quan).
@@ -1896,12 +1933,14 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      thước tỷ lệ dời nguyên khối, khoảng trống giữa các khối co theo cùng tỉ lệ; khung trang dời nửa đoạn thu cho nội dung
      giữa trang; có dấu + mà khung không có giao điểm lưới thì chọn góc tròn khác / bước nhỏ hơn); khung khối thông tin
      (LevelKhungThongTin – thường 26): phần minh hoạ trong khung này không vẽ, công cụ viết theo tệp thuộc tính – mục
-     [KhoiThongTin]: NguoiSuDung (người sử dụng đất, mỗi người một dòng; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh;
+     [KhoiThongTin]: NguoiSuDung (người sử dụng đất: hộ gia đình, vợ chồng ghi một người đại diện – ưu tiên người chồng, chủ
+     hộ; đồng sử dụng ghi đủ, mỗi người một dòng; tên ghi đầy đủ, không cắt; XungHo – Ông / Bà, Hộ ông / Hộ bà; NamSinh;
      NgayCapGiayTo, NoiCapGiayTo – mặc định False; DiaChiChu – dòng "Địa chỉ thường trú" sau các người), ThongTinThua (mỗi thửa
      ba dòng: tờ, số thửa, diện tích – MucDich: mục đích sử dụng ghi diện tích từng loại đất – DiaChi: địa chỉ thửa đất;
      ThoiHan, NguonGoc – mặc định False), BangToaDo = True / False; ChieuCaoChu, GianDong, ChieuCaoChuBang, CaoDongTieuDe, CaoDong,
      CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level – bảng không đủ chỗ trong ô thì vẽ ở trang bảng A4 ngang
-     (bên phải trang 1, cỡ bảng theo các số trên, thu dần tới 70 % cho vừa một trang); chữ không vừa ô thì phần còn lại ở
+     (bên phải trang 1, cỡ bảng theo các số trên, thu dần tới 70 % cho vừa một trang; khung bao các bảng cả trang A4, lề đều
+     bốn cạnh, nét mảnh); chữ không vừa ô thì phần còn lại ở
      trang A4 dọc (cỡ chữ ChieuCaoChu). [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
      (không lấy theo mẫu trích lục) – hai mẫu Nghị định 49 vẽ số hiệu đỉnh, mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch
      chân, nhãn thửa; [NhanThua] KhoangLoaiDat – khoảng hở giữa chữ loại đất và số thửa / diện tích (lần cao chữ; mẫu ghi
@@ -1954,7 +1993,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      lớp đó trong vùng trang hồ sơ (level quy định của bản đồ: đối tượng tạo sau khi lập hồ sơ nằm trọn trong vùng trang;
      không lấy nội dung bản đồ có trước, phần tử của hồ sơ khác); tệp lưu ra giữ level hồ sơ chuẩn 44, 45, 60, 62 (phần
      tử còn trên level quy định của bản đồ – ô, khối chữ của mẫu – trong tệp đổi sang level cộng 100: 61 → 161…) – hộp Lưu hồ sơ tìm sẵn thư mục của loại hồ sơ (thư mục mẹ HoSo, tạo lần đầu khi
-     lưu), tên <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được, nút Mở thư mục; bấm Lưu (Enter) thì lưu, hộp tự
+     lưu), tên <tờ>-<thửa>.dgn (sửa được), đường dẫn thư mục chọn, chép được, nút Mở thư mục, nút Chọn nơi lưu… (chọn thư mục, tên
+     tệp khác; thư mục chưa có thì tạo khi lưu); bấm Lưu (Enter) thì lưu, hộp tự
      đóng (Esc: không lưu; tệp đã có thì hỏi ghi đè hay lưu tên mới).
    - HỒ SƠ ĐÃ LẬP TRÊN BẢN ĐỒ:
      Ô Trang mẫu / Sơ đồ thửa (level hồ sơ chuẩn – Trang mẫu 62 khối thông tin, Sơ đồ thửa 44 thửa, 45 râu thửa, 60 số hiệu
@@ -1988,13 +2028,14 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      hộp hỏi trước ghi thư mục lưu, tệp cùng tên được ghi đè; bỏ tích thì vẽ hồ
      sơ lên bản đồ tại vị trí từng thửa. Sơ đồ ILIS: đúng toạ độ VN-2000, ranh thửa level 10, số thửa và gạch ngang level
      13, loại đất level 2, diện tích level 4 (gạch ngang dài đúng bằng chữ diện tích, vị trí như nhãn thửa địa chính),
-     nhãn là ô N_THUA / N_LIENKE. Tệp DGN chỉ có 4 level đó (sơ đồ hình thể: vẽ tạm, chép sang tệp, xoá ngay – bản đồ
+     nhãn là ô N_THUA; không vẽ râu thửa, số thửa lân cận. Tệp DGN chỉ có 4 level đó (sơ đồ hình thể: vẽ tạm, chép sang tệp, xoá ngay – bản đồ
      đang mở không còn gì; 4 level bật hiển thị trong tệp) – không có khung, bảng chiều dài cạnh, số hiệu đỉnh, mốc. Sơ đồ
      in GCN (DGN): đủ đối tượng – ranh, nhãn, khung sơ đồ, bảng chiều dài cạnh, số hiệu đỉnh, mốc (level như sơ đồ trong
      tệp thông số), tệp <tờ>-<thửa>_GCN.dgn. Ảnh PNG 300 dpi đúng khổ khung
      (không viền): sơ đồ thửa bên trái, bảng chiều dài cạnh "Đỉnh | Chiều dài (m)" bên phải (bật / tắt bằng BangChieuDai
      trong tệp thông số). Sơ đồ ILIS, sơ đồ in GCN luôn mỗi thửa một tệp <tờ>-<thửa> (thửa chính nếu đã chạm nhiều thửa),
-     lưu vào thư mục HoSo\SoDo-GCN. Tệp DGN lưu ra dùng bảng màu (màu nền) của bản đồ đang mở. Chữ có dấu của bảng ghi theo phông đang dùng (phông .Vn: mã TCVN3; phông Unicode: Unicode).
+     lưu vào thư mục HoSo\SoDo-GCN. Tệp DGN lưu ra dùng bảng màu (màu nền) của bản đồ đang mở (tệp nền chọn riêng khác màu: lưu
+     bằng bản sao trống của bản đồ). Chữ có dấu của bảng ghi theo phông đang dùng (phông .Vn: mã TCVN3; phông Unicode: Unicode).
      Bấm Thực hiện; đang chạy nhiều thửa thì bấm lần nữa (nút Dừng) để dừng. Menu Kết xuất → Sơ đồ ILIS
      (DGN) / Sơ đồ ILIS (ảnh PNG) / Sơ đồ in GCN (DGN) / Lập hồ sơ cho nhiều thửa mở bảng và chọn sẵn kết quả, cách chọn
      thửa (sơ đồ: tỷ lệ Vừa khung sơ đồ).
