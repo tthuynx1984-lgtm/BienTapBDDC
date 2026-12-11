@@ -1,8 +1,29 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 11/12/2026 (2026.12.11.4) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 11/12/2026 (2026.12.11.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.4) – Sửa 4 lỗi báo: màu nền hồ sơ, sơ đồ ILIS, trích đo; tạo tệp thuộc tính mới; tìm nhanh xã
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.5) – Ảnh vệ tinh mới nhất; khung in trang sau dạng Shape; trích đo Mẫu 01 bố trí lại khối thông tin
+   - ẢNH VỆ TINH MỚI NHẤT (lỗi báo 11/12/2026): ảnh mới nhất thường là ảnh Google (Map Tiles API). Nhật ký máy cho thấy Google
+     từ chối khoá đang nhập ("API keys are not supported by this API") – đó không phải khoá API của Google Maps Platform mà là
+     khoá gắn tài khoản dịch vụ (thường lấy cho Gemini / Vertex AI). Nay Thiết lập ảnh vệ tinh kiểm khoá ngay khi bấm Đồng ý:
+     gọi thử Google, báo "Khoá Google dùng được" hoặc nói rõ vì sao chưa dùng được và cách sửa (khoá không phải khoá Maps, khoá
+     sai, chưa bật Map Tiles API, chưa bật thanh toán, khoá giới hạn cho API khác…), cho nhập lại khoá. Khoá đúng bắt đầu bằng
+     AIza (mục 6a). Ảnh Esri ghi thêm NGÀY CHỤP ảnh tại giữa khung nhìn (ở góc ảnh và thanh trạng thái) – biết ảnh đang xem mới
+     hay cũ.
+   - TRÍCH ĐO – KHUNG IN TRANG 2, 3 DẠNG SHAPE: khung in mỗi trang thêm (trang chữ, trang bảng) là một hình kín (Shape) trên level
+     khung trang như khung in trang 1 – in theo khung tìm được đủ mọi trang. Không tạo được hình kín thì vẽ 4 đường như trước.
+   - TRÍCH ĐO – ĐỊA CHỈ KHÔNG RƠI "TỈNH …" XUỐNG DÒNG: dòng (địa chỉ thường trú, địa chỉ thửa đất…) dài hơn chỗ viết không quá
+     khoảng 10 % thì giữ một dòng, nén ngang chữ cho vừa; dài hơn nữa mới xuống dòng như trước (không tách giữa tên một cấp
+     hành chính).
+   - TRÍCH ĐO MẪU 01 (cột thông tin trong khung): bỏ nét ngăn cách giữa sơ đồ và thông tin; nhóm thông tin người sử dụng đất,
+     thửa đất đặt trong khung trước – cỡ chữ đủ (chỉ thu khi một mình phần chữ không vừa cột), không thu chữ để lấy chỗ cho
+     bảng; bảng toạ độ đặt vào cột dưới chữ, rồi vào chỗ trống trong khung (không chồng sơ đồ thửa, nhãn, số hiệu đỉnh, dấu +
+     lưới); không vừa thì sang trang 2 – dòng "Tọa độ, kích thước cạnh" ghi thửa nào xem trang sau. Đổi lại cách cũ: tệp thông
+     số Mẫu 01 – [KhoiThongTin] BangVaoChoTrong=False, [KhungTrichDo] BoNetNganCach=False.
+   - Giữ các điểm mới của bản 2026.12.11.4 (mục dưới): màu nền hồ sơ theo bản đồ, Lưu hồ sơ chọn nơi lưu, sơ đồ ILIS bỏ râu
+     và số thửa lân cận, tạo tệp thuộc tính mới, danh sách xã theo chính quyền 2 cấp.
+
+0------------------------------------------------------------------------------------. BẢN 2026.12.11.4 – Sửa 4 lỗi báo: màu nền hồ sơ, sơ đồ ILIS, trích đo; tạo tệp thuộc tính mới; tìm nhanh xã
    - MÀU NỀN TỆP HỒ SƠ THEO BẢN ĐỒ ĐỊA CHÍNH (lỗi báo 11/12/2026 – hồ sơ xuất ra vẫn nền đen): bản 2026.12.11.3 gắn bảng màu
      của bản đồ vào tệp đang mở ngầm nhưng chương trình bản vẽ không ghi bảng màu đó xuống tệp. Nay tệp nền chọn riêng (ví
      dụ tệp nền của mẫu tách / hợp thửa) có màu nền hoặc bảng màu khác bản đồ thì hồ sơ lưu bằng bản sao trống của bản đồ
@@ -1941,7 +1962,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      CotDinh, CotX, CotY, CotCanh, KhoangCachBang (cm giấy), Level – bảng không đủ chỗ trong ô thì vẽ ở trang bảng A4 ngang
      (bên phải trang 1, cỡ bảng theo các số trên, thu dần tới 70 % cho vừa một trang; khung bao các bảng cả trang A4, lề đều
      bốn cạnh, nét mảnh); chữ không vừa ô thì phần còn lại ở
-     trang A4 dọc (cỡ chữ ChieuCaoChu). [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
+     trang A4 dọc (cỡ chữ ChieuCaoChu). Mẫu có cột thông tin trong khung (Mẫu 01): BangVaoChoTrong=True – chữ cỡ lớn nhất vừa cột,
+     bảng vào cột rồi vào chỗ trống trong khung (không chồng sơ đồ), không vừa thì trang sau; [KhungTrichDo] BoNetNganCach=True – không
+     vẽ nét ngăn sơ đồ với cột thông tin. Dòng dài hơn chỗ viết không quá ~10 % thì nén ngang, không xuống dòng. Khung in các trang
+     thêm là hình kín (Shape) trên level khung trang. [SoDoHinhThe] TheoMauTrichLuc=False: sơ đồ theo đúng tệp thông số của mẫu
      (không lấy theo mẫu trích lục) – hai mẫu Nghị định 49 vẽ số hiệu đỉnh, mốc đỉnh thửa, râu thửa, số thửa tứ cận gạch
      chân, nhãn thửa; [NhanThua] KhoangLoaiDat – khoảng hở giữa chữ loại đất và số thửa / diện tích (lần cao chữ; mẫu ghi
      0,45 – không chồng chữ); chữ trong hai mẫu phông Times New Roman.
@@ -2104,8 +2128,13 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
        khoá dán vào ô "Khoá Google Maps Platform (Map Tiles API)". Nên giới hạn khoá: Edit API key → API
        restrictions → chỉ chọn Map Tiles API (không đặt giới hạn HTTP referrer – công cụ không chạy trong
        trình duyệt). Google miễn phí 100.000 ô ảnh 2D mỗi tháng, quá mức tính phí theo bảng giá Google; mỗi
-       lần dựng ảnh khoảng 30–150 ô, ô đã tải được dùng lại trong phiên làm việc. Khoá sai hoặc bị từ chối:
-       công cụ báo và tạm dùng ảnh Esri.
+       lần dựng ảnh khoảng 30–150 ô, ô đã tải được dùng lại trong phiên làm việc. Khoá đúng bắt đầu bằng AIza
+       (39 ký tự); khoá lấy cho Gemini / Vertex AI (Google AI Studio, khoá gắn tài khoản dịch vụ) không dùng
+       được – Google báo "API keys are not supported by this API". Bấm Đồng ý ở Thiết lập ảnh vệ tinh: công cụ
+       gọi thử Google, báo khoá dùng được hoặc vì sao chưa được và cách sửa, cho nhập lại khoá. Khoá bị từ
+       chối khi đang xem: thanh trạng thái báo lý do, tạm dùng ảnh Esri.
+     · Ảnh nào mới hơn: ảnh Google thường mới hơn ảnh Esri ở Việt Nam. Ảnh Esri ghi ngày chụp ảnh tại giữa khung
+       nhìn ("ảnh chụp dd/mm/yyyy (nguồn)") ở góc ảnh và thanh trạng thái – theo thông tin nguồn ảnh của Esri.
      · Ảnh Google chỉ để XEM, ĐỐI CHIẾU: điều khoản của Google không cho số hoá, vẽ ranh theo ảnh. Ảnh có chữ
        "Google Maps" và dòng bản quyền ở góc khung nhìn như Google yêu cầu.
    - CẦN MẠNG INTERNET. Mạng cơ quan chặn services.arcgisonline.com (Esri) hoặc tile.googleapis.com (Google)
