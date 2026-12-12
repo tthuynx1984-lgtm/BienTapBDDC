@@ -1,16 +1,17 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.11.5",
-  "ngay": "11/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.11.5.exe",
-  "kichthuoc": 2396815,
-  "sha256": "37c514ab25fafb538aa099f856a2c83fe68692526f84d781af3741738bb2ec87",
+  "phienban": "2026.12.12",
+  "ngay": "12/12/2026",
+  "tep": "CaiDat_BienTapBDDC_2026.12.12.exe",
+  "kichthuoc": 2413994,
+  "sha256": "cbf4cda692147e2ed92f2bc66a17ff857567da5512fc885c860db4a9a5263810",
   "thaydoi": [
-    "Ảnh vệ tinh: kiểm khoá Google ngay khi lưu, nói rõ vì sao khoá chưa dùng được và cách sửa (khoá đúng bắt đầu bằng AIza; khoá Gemini / Vertex AI không dùng được)",
-    "Ảnh vệ tinh Esri: ghi ngày chụp ảnh tại giữa khung nhìn – biết ảnh mới hay cũ",
-    "Trích đo: khung in trang 2, 3 vẽ dạng Shape như trang 1",
-    "Trích đo: địa chỉ dài hơn chỗ viết một chút thì nén ngang, không để \"tỉnh …\" rơi xuống dòng",
-    "Trích đo Mẫu 01: bỏ nét ngăn cách sơ đồ / thông tin; chữ cỡ đủ trong khung trước, bảng toạ độ vào chỗ trống trong khung, không vừa thì sang trang 2",
-    "Giữ các điểm mới của bản 2026.12.11.4: màu nền hồ sơ theo bản đồ, Lưu hồ sơ chọn nơi lưu, ILIS bỏ râu thửa lân cận, tạo .gtp mới, danh sách xã 2 cấp"
+    "Hồ sơ theo mẫu: bước chọn vị trí vẽ không bật level hồ sơ đang tắt trong bảng quản lý level (lỗi báo)",
+    "Tìm và sửa lỗi: bấm dòng lỗi thì phóng tới và đánh dấu đỏ đúng vị trí lỗi, không chỉ tô sáng cả thửa (lỗi báo)",
+    "Đăng ký, Hồ sơ, Hồ sơ toàn xã: bước xuất chọn định dạng lưu PDF / Word / Excel (chọn được nhiều)",
+    "Mọi thao tác lưu: thông báo nổi lưu thành công / không thành công, ghi rõ lý do lỗi",
+    "Thông tin thửa đất: nhập diện tích loại đất trước, loại đất sau tự điền phần diện tích còn lại (trừ dần)",
+    "Hồ sơ theo mẫu – Xuất kết quả: nút Mở thư mục, chọn sẵn hồ sơ vừa xuất",
+    "Giữ các điểm mới của bản 2026.12.11.5: kiểm khoá Google, ngày chụp ảnh Esri, khung in trang sau dạng Shape, trích đo Mẫu 01"
   ]
 }

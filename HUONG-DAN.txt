@@ -1,8 +1,38 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 11/12/2026 (2026.12.11.5) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 12/12/2026 (2026.12.12) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.11.5) – Ảnh vệ tinh mới nhất; khung in trang sau dạng Shape; trích đo Mẫu 01 bố trí lại khối thông tin
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.12) – Chọn PDF / Word / Excel khi xuất đơn, sổ, danh sách; thông báo lưu; sửa 2 lỗi báo
+   - HỒ SƠ THEO MẪU – BƯỚC CHỌN VỊ TRÍ KHÔNG BẬT LEVEL HỒ SƠ (lỗi báo 12/12/2026): lúc trang mẫu đi theo con trỏ để chọn vị
+     trí vẽ, các level hồ sơ (44, 45, 60, 62 và level của mẫu) giữ đúng như bảng quản lý level đang đặt – đang tắt thì không bật,
+     không làm hiện lại các hồ sơ đã vẽ trên bản đồ. Trang xem trước tự vẽ tạm trên level đang dùng (level đang hiện) nên vẫn
+     thấy. Bấm chuột trái chọn vị trí xong mới hiện lớp hồ sơ để thấy hồ sơ vừa vẽ; vẽ xong bản đồ tự ẩn như trước. "Hiện bản
+     đồ" (và chọn thửa khi bản đồ đang ẩn) chỉ bật lại các level bản đồ đã nhớ, không bật lại level hồ sơ bạn đã tắt.
+   - TÌM VÀ SỬA LỖI – TỚI ĐÚNG VỊ TRÍ LỖI (lỗi báo 12/12/2026): bấm từng dòng lỗi (hoặc ◀ ▶) thì khung nhìn đặt tâm đúng chỗ lỗi
+     và có DẤU ĐỎ (vòng tròn, chữ thập) tại đó: đầu đường hở, chỗ chưa cắt, chưa khớp, chồng nét – đúng điểm lỗi; lệch diện tích
+     – chữ diện tích của nhãn; trùng số thửa – chữ số thửa; thửa chưa có số, vùng rất nhỏ – điểm đặt nhãn trong thửa. Thửa
+     chứa lỗi vẫn tô sáng mảnh làm nền. Thanh trạng thái ghi toạ độ chỗ lỗi. Đóng hộp thì bỏ dấu.
+   - ĐĂNG KÝ, HỒ SƠ, HỒ SƠ TOÀN XÃ – CHỌN ĐỊNH DẠNG LƯU: bước xuất các đơn, sổ, danh sách có hộp "Lưu dạng" – PDF (in, ký),
+     Word .docx (sửa chữ: chữ, khung bảng đúng chỗ như trang PDF, bảng thành bảng Word, sơ đồ / quốc huy thành ảnh), Excel .xlsx
+     (sửa, lọc số liệu) – chọn được nhiều định dạng một lần, công cụ nhớ lựa chọn của từng mục. Áp dụng: Đơn đăng ký (Mẫu 15),
+     Danh sách công khai (06/ĐK), Bản mô tả ranh giới (PL 12), Bảng tổng hợp (PL 16), Sổ địa chính (01/ĐK), Sổ mục kê (PL 18),
+     Sổ cấp GCN (02/ĐK), Sổ đăng ký biến động, Bảng thống kê tọa độ (PL 14a), Danh sách thửa và thống kê, và các mục tương ứng
+     của Hồ sơ toàn xã. Kê khai đăng ký là mẫu Excel nhập phần mềm – giữ ô chọn .xls / .xlsx riêng.
+   - THÔNG BÁO KHI LƯU: mọi thao tác lưu (tệp hồ sơ, đơn, sổ, danh sách, sơ đồ ILIS / GCN, Lưu hồ sơ, tệp thuộc tính – cả lần tự
+     lưu sau khi sửa, Ghi thông tin thửa, xuất CSV / KML, tạo tệp thuộc tính mới, gộp toàn xã, danh mục, thiết lập) hiện thông báo
+     nổi ở góc dưới phải màn hình: thành công – tên tệp, thư mục, nút Mở tệp / Mở thư mục, tự ẩn sau 8 giây (lưu liền nhiều tệp
+     gộp một thông báo); không thành công – ghi rõ lý do (tệp đang mở ở chương trình khác, không có quyền ghi, ổ đĩa đầy, đường
+     dẫn quá dài, thư mục không còn…) và nguyên văn lỗi của hệ thống kèm mã lỗi, nút Chép lỗi; giữ tới khi bấm Đóng.
+   - THÔNG TIN THỬA ĐẤT – TỰ ĐIỀN DIỆN TÍCH CÒN LẠI: nhập diện tích loại đất đầu tiên thì loại đất thứ hai tự nhận diện tích
+     thửa trừ phần đã nhập; nhiều loại đất thì trừ dần – nhập lần lượt từ trên xuống, loại đất ngay sau luôn nhận phần còn lại
+     (diện tích thửa − các loại đất khác). Thêm loại đất mới cũng điền sẵn phần còn lại. Nhập vượt diện tích thửa thì loại sau
+     nhận 0 và dòng cộng báo "chưa khớp".
+   - HỒ SƠ THEO MẪU – XUẤT KẾT QUẢ: thêm nút "Mở thư mục" (dưới nút Thực hiện): mở thư mục chứa hồ sơ vừa xuất và chọn sẵn đúng
+     tệp đó (xuất nhiều thửa: tệp cuối); tên tệp vừa xuất ghi cạnh nút. Chưa xuất thì mở thư mục của loại hồ sơ đang chọn.
+   - Giữ các điểm mới của bản 2026.12.11.5 (mục dưới): kiểm khoá Google, ngày chụp ảnh Esri, khung in trang sau dạng Shape,
+     trích đo Mẫu 01 bố trí lại khối thông tin.
+
+0-------------------------------------------------------------------------------------. BẢN 2026.12.11.5 – Ảnh vệ tinh mới nhất; khung in trang sau dạng Shape; trích đo Mẫu 01 bố trí lại khối thông tin
    - ẢNH VỆ TINH MỚI NHẤT (lỗi báo 11/12/2026): ảnh mới nhất thường là ảnh Google (Map Tiles API). Nhật ký máy cho thấy Google
      từ chối khoá đang nhập ("API keys are not supported by this API") – đó không phải khoá API của Google Maps Platform mà là
      khoá gắn tài khoản dịch vụ (thường lấy cho Gemini / Vertex AI). Nay Thiết lập ảnh vệ tinh kiểm khoá ngay khi bấm Đồng ý:
@@ -1855,6 +1885,10 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      giây để khởi động; mở menu Đăng ký / Hồ sơ / Kết xuất là công cụ khởi động sẵn và nạp sẵn tờ bản đồ.
    - Hộp chọn của mẫu (phạm vi, định dạng, khổ giấy, cao chữ…) hiện bằng hộp thoại của công cụ. Chọn
      "Một thửa (chạm chọn thửa)" thì chạm thửa trên bản vẽ MicroStation.
+   - ĐỊNH DẠNG LƯU (từ bản 2026.12.12): các đơn, sổ, danh sách của menu Đăng ký, Hồ sơ, Hồ sơ toàn xã hỏi "Lưu dạng" trước khi
+     lập – PDF / Word (.docx) / Excel (.xlsx), tích được nhiều ô; lần sau hộp tích sẵn như lần trước của mục đó. Tệp Word giữ
+     đúng trang như PDF (chữ sửa được, bảng là bảng Word); tệp Excel của sổ, danh sách là số liệu từng dòng, của đơn / bản mô
+     tả là các dòng chữ và bảng của trang.
    - Phiếu đo đạc chỉnh lý (Mẫu 03/CLBĐ), Trích lục (PL19), Bản vẽ tách thửa (Mẫu 22): hỏi định dạng tệp – PDF để
      in, ký; DGN V8 mở bằng MicroStation, đúng toạ độ; DGN V7; DXF (như M8 Mobile).
    - TỆP KẾT QUẢ lưu vào thư mục HoSo cạnh tệp bản đồ (đổi ở Thiết lập → 5. Hồ sơ → Thư mục lưu hồ sơ),
