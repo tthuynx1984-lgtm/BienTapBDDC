@@ -1,17 +1,12 @@
 {
   "ten": "Biên Tập BĐĐC",
-  "phienban": "2026.12.12",
+  "phienban": "2026.12.12.2",
   "ngay": "12/12/2026",
-  "tep": "CaiDat_BienTapBDDC_2026.12.12.exe",
-  "kichthuoc": 2413994,
-  "sha256": "cbf4cda692147e2ed92f2bc66a17ff857567da5512fc885c860db4a9a5263810",
+  "tep": "CaiDat_BienTapBDDC_2026.12.12.2.exe",
+  "kichthuoc": 2414131,
+  "sha256": "8f5dfb3725c6e0080fad7e5710e7ddd73c66ad2a2dc81b58cba5176ece8a7005",
   "thaydoi": [
-    "Hồ sơ theo mẫu: bước chọn vị trí vẽ không bật level hồ sơ đang tắt trong bảng quản lý level (lỗi báo)",
-    "Tìm và sửa lỗi: bấm dòng lỗi thì phóng tới và đánh dấu đỏ đúng vị trí lỗi, không chỉ tô sáng cả thửa (lỗi báo)",
-    "Đăng ký, Hồ sơ, Hồ sơ toàn xã: bước xuất chọn định dạng lưu PDF / Word / Excel (chọn được nhiều)",
-    "Mọi thao tác lưu: thông báo nổi lưu thành công / không thành công, ghi rõ lý do lỗi",
-    "Thông tin thửa đất: nhập diện tích loại đất trước, loại đất sau tự điền phần diện tích còn lại (trừ dần)",
-    "Hồ sơ theo mẫu – Xuất kết quả: nút Mở thư mục, chọn sẵn hồ sơ vừa xuất",
-    "Giữ các điểm mới của bản 2026.12.11.5: kiểm khoá Google, ngày chụp ảnh Esri, khung in trang sau dạng Shape, trích đo Mẫu 01"
+    "Bản vẽ tách thửa, hợp thửa – hộp Thông tin: nhập diện tích loại đất trước, loại đất sau tự điền phần diện tích còn lại (trừ dần), như Thông tin thửa đất",
+    "Giữ các điểm mới của bản 2026.12.12: chọn PDF / Word / Excel khi xuất, thông báo nổi khi lưu, Thông tin thửa tự điền diện tích còn lại, nút Mở thư mục, sửa 2 lỗi báo"
   ]
 }

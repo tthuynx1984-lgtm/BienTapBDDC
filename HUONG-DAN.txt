@@ -1,8 +1,18 @@
 ﻿BIÊN TẬP BẢN ĐỒ ĐỊA CHÍNH – công cụ biên tập bản đồ địa chính chạy trong MicroStation V8i
-Phiên bản 12/12/2026 (2026.12.12) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
+Phiên bản 12/12/2026 (2026.12.12.2) · nền M8 Pro Địa chính, bộ mẫu hồ sơ kế thừa M8 Mobile
 Tác giả, bản quyền: Nguyễn Xuân Thủy
 
-0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.12) – Chọn PDF / Word / Excel khi xuất đơn, sổ, danh sách; thông báo lưu; sửa 2 lỗi báo
+0. ĐIỂM MỚI CỦA BẢN NÀY (2026.12.12.2) – Bản vẽ tách thửa, hợp thửa: loại đất sau tự nhận diện tích còn lại
+   - THÔNG TIN BẢN VẼ TÁCH THỬA, HỢP THỬA – TỰ ĐIỀN DIỆN TÍCH CÒN LẠI: ở nhóm "Mục đích sử dụng (loại đất chi tiết)" của từng
+     thửa sau tách (và thửa sau hợp), nhập diện tích loại đất đầu tiên thì loại đất thứ hai tự nhận diện tích thửa trừ phần đã
+     nhập; nhiều loại đất thì trừ dần – nhập lần lượt từ trên xuống, loại đất ngay sau luôn nhận phần còn lại (diện tích thửa
+     − các loại đất khác). Bấm + (thêm mục đích) cũng điền sẵn phần còn lại. Nhập vượt diện tích thửa thì loại sau nhận 0 và
+     dòng "Cộng mục đích" báo chưa khớp. Giống hộp Thông tin thửa đất (bản 2026.12.12). Diện tích từng thửa sau tách vẫn lấy
+     theo bản đồ như trước.
+   - Giữ các điểm mới của bản 2026.12.12 (mục dưới): chọn PDF / Word / Excel khi xuất đơn, sổ, danh sách; thông báo nổi khi
+     lưu; Thông tin thửa đất tự điền diện tích còn lại; nút Mở thư mục ở Xuất kết quả; sửa 2 lỗi báo.
+
+0--------------------------------------------------------------------------------------. BẢN 2026.12.12 – Chọn PDF / Word / Excel khi xuất đơn, sổ, danh sách; thông báo lưu; sửa 2 lỗi báo
    - HỒ SƠ THEO MẪU – BƯỚC CHỌN VỊ TRÍ KHÔNG BẬT LEVEL HỒ SƠ (lỗi báo 12/12/2026): lúc trang mẫu đi theo con trỏ để chọn vị
      trí vẽ, các level hồ sơ (44, 45, 60, 62 và level của mẫu) giữ đúng như bảng quản lý level đang đặt – đang tắt thì không bật,
      không làm hiện lại các hồ sơ đã vẽ trên bản đồ. Trang xem trước tự vẽ tạm trên level đang dùng (level đang hiện) nên vẫn
@@ -2040,7 +2050,8 @@ Tác giả, bản quyền: Nguyễn Xuân Thủy
      nét đứt); VeDauPhayTachThua / VeDauPhayHopThua: số hiệu đỉnh sơ đồ sau có dấu phẩy; bảng chỉ có tt (đoạn) và cd cùng
      dòng là bảng độ dài cạnh của sơ đồ sau. Lập hồ sơ (đã chạm từ 2 thửa) mở hộp Thông tin bản vẽ tách thửa / hợp thửa:
      Giấy chứng nhận của thửa gốc, mô tả mục III.1; thửa sau tách / hợp điền như hộp Thông tin thửa đất – số thửa tạm
-     (123-1…), diện tích, mục đích sử dụng từng loại đất (Thêm / Xoá mục đích, Chia đủ DT) – xem mục 0. Mục II viết lại
+     (123-1…), diện tích, mục đích sử dụng từng loại đất (Thêm / Xoá mục đích, Chia đủ DT; nhập diện tích một loại đất thì
+     loại đất ngay sau tự nhận phần còn lại) – xem mục 0. Mục II viết lại
      các dòng cách đều, thẳng lề theo mục; mục III.3 từ 3 thửa hai cột. Chữ viết thêm canh lề theo chữ mẫu. Chữ nội dung nhiều dòng (thongTinChu, thongTinThua của
      Giấy chứng nhận) vẽ dòng đầu vào chữ mẫu, các dòng sau ngay dưới, cùng canh lề, dòng dài tự xuống dòng trong bề rộng trang. Nhãn thửa chính là ô (cell) N_THUA (loại đất, số thửa, gạch ngang, diện tích), số thửa liền kề
      là ô N_LIENKE. Đỉnh thửa đánh số theo chiều kim đồng hồ từ đỉnh Tây Bắc; giữ đỉnh gãy và đỉnh có ranh thửa khác đi
